@@ -49,6 +49,15 @@ python crawler.py --only 產發署     # 只跑特定來源
   網站（taiwan_grant_matcher.html）開啟時會 fetch ./grants_rules.json，所以只要把這個檔案上傳到 repo 就會更新。
   注意：網站 repo 的 update_portal_data.py 會用 crawl_gov_grants.py 裡寫死的 48 筆重建 grants_rules.json，跑它會蓋掉更新。
 
+- GitHub（2026-11-30）：專案 wendy40317/dti-grant-crawler，公開網頁 https://wendy40317.github.io/dti-grant-crawler/（Pages 發布 main 的 /docs）。
+  GitHub Actions 主機在國外，29 個來源有 24 個被政府網站擋（403／連不上），所以 workflow 已停用。
+  改成在使用者 Windows 筆電執行：monthly_update.bat（git pull → crawler --no-save-html → site_sync review --no-open → build_public → 報告移到 報告/ → git push），
+  Windows 工作排程 DTI-grant-monthly 每月 1 日 10:00，錯過會在開機後補跑。紀錄在 update_log.txt。
+  build_public.py + public_template.html 產生公開網頁（補助公告／計畫總覽，計畫依標題去重，優先留產業競爭力發展中心總表那筆）。
+- 新來源（2026-11-30）：type=assist_table 產業競爭力發展中心輔導資源總表（約 160 筆，表格有推動類型、適用對象、產業、服務面向、懶人包）；
+  type=page 單一介紹頁（國科會、國發會地方創生、產業技術司科專、文策院、商發署 SIIR 等、數產署四個輔導頁、勞發署產投、產業競爭力輔導團），title 寫在 sources.json。
+  content_hash 不含聯絡人／電話／頁面更新日期，Email 會還原 Cloudflare 加密。
+
 ## 待辦
 - 驗證商發署 publicList/2 公告抓取（剛修正網址）
 - 截止日多在申請須知 PDF 裡，之後可考慮讀 PDF 文字（需安裝 pypdf）

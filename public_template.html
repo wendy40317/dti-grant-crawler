@@ -87,6 +87,8 @@
     <div class="filters">
       <input type="search" id="pq" placeholder="搜尋計畫名稱或機關" aria-label="搜尋計畫">
       <select id="pc" aria-label="分類"><option value="">全部分類</option></select>
+      <select id="pt" aria-label="資源類型"><option value="">全部類型</option></select>
+      <select id="pa" aria-label="適用對象"><option value="">不限對象</option><option>中小企業</option><option>大型企業</option></select>
     </div>
     <div id="plist"></div>
   </section>
@@ -113,6 +115,7 @@ function fillSelect(id, values) {
     .map(v => `<option>${esc(v)}</option>`).join("");
 }
 fillSelect("nc", N.map(n => n.category)); fillSelect("na", N.map(n => n.authority)); fillSelect("pc", P.map(p => p.category));
+fillSelect("pt", P.map(p => p.type));
 
 let shown = 30;
 function renderNotices() {
@@ -140,18 +143,24 @@ document.getElementById("nmore").addEventListener("click", () => { shown += 30; 
 ["nq", "nc", "na", "nx"].forEach(id => document.getElementById(id).addEventListener("input", () => { shown = 30; renderNotices(); }));
 
 function renderPrograms() {
-  const q = document.getElementById("pq").value.trim(), c = document.getElementById("pc").value;
-  const list = P.filter(p => (!c || p.category === c) && (!q || (p.title + p.authority).includes(q)));
+  const q = document.getElementById("pq").value.trim(), c = document.getElementById("pc").value,
+        t = document.getElementById("pt").value, a = document.getElementById("pa").value;
+  const list = P.filter(p => (!c || p.category === c) && (!t || p.type === t)
+      && (!a || !p.target || p.target.includes(a)) && (!q || (p.title + p.authority + p.facet).includes(q)));
   const groups = {};
   list.forEach(p => (groups[p.category || "其他"] ??= []).push(p));
   document.getElementById("plist").innerHTML = Object.keys(groups).sort().map(g => `<h2>${esc(g)}（${groups[g].length}）</h2>
     <div class="list">${groups[g].map(p => `<article class="item">
+      <div class="top"><span class="badge ${p.type === "補助" ? "b-open" : "b-see"}">${esc(p.type)}</span>
+        ${p.target ? `<span class="chip">${esc(p.target)}</span>` : ""}
+        ${p.facet ? p.facet.split("、").slice(0, 3).map(f => `<span class="chip">${esc(f)}</span>`).join("") : ""}</div>
       <a class="t" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
       <div class="meta">${esc(p.authority)}</div>
       ${p.desc ? `<div class="desc">${esc(p.desc)}</div>` : ""}
+      ${p.files.length ? `<div class="files">${p.files.map(f => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.name)}</a>`).join("")}</div>` : ""}
     </article>`).join("")}</div>`).join("") || `<p class="empty">沒有符合條件的計畫</p>`;
 }
-["pq", "pc"].forEach(id => document.getElementById(id).addEventListener("input", renderPrograms));
+["pq", "pc", "pt", "pa"].forEach(id => document.getElementById(id).addEventListener("input", renderPrograms));
 
 document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
   document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === t));

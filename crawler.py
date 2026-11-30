@@ -295,10 +295,10 @@ def clean_fragment(frag, base_url):
 def decode_cf_emails(frag):
     """政府網站用 Cloudflare 隱藏 email，這裡還原成真正的 email。"""
     def dec(m):
-        hexs = m.group(1)
+        hexs = m.group(2)
         key = int(hexs[:2], 16)
         return "".join(chr(int(hexs[i:i + 2], 16) ^ key) for i in range(2, len(hexs), 2))
-    return re.sub(r'(?is)<a[^>]*data-cfemail="([0-9a-f]+)"[^>]*>.*?</a>', dec, frag)
+    return re.sub(r'(?is)<(a|span)\b[^>]*data-cfemail="([0-9a-f]+)"[^>]*>.*?</\1>', dec, frag)
 
 
 def parse_dl_page(html, url):
@@ -335,6 +335,7 @@ def parse_dl_page(html, url):
 
 def parse_detail(html, url):
     """解析單一計畫頁，盡量把能抓的都抓下來。"""
+    html = decode_cf_emails(html)
     lines = html_to_lines(html)
     title = page_title(html)
 
@@ -480,6 +481,7 @@ def status_from(deadline_date, text):
 
 def parse_notice(html, url, list_title=""):
     """補助公告頁：在一般解析之外，再抓發布日期、附件、截止日。"""
+    html = decode_cf_emails(html)
     d = parse_detail(html, url)
     lines = html_to_lines(html)
     all_text = "\n".join(lines)
@@ -571,7 +573,103 @@ def extract_anchors(html, base_url):
     return out
 
 
+ASSIST_ROWS = {}    # 產業競爭力發展中心總表：計畫網址 -> 表格上的分類欄位
+ASSIST_TYPE = {"補助": "補助", "輔導": "輔導諮詢", "人培": "培訓課程", "融資": "貸款融資", "獎項": "獎項選拔"}
+
+
+def collect_assist_table(source):
+    """產業競爭力發展中心「輔導資源查詢」：表格每列已經分好推動類型、適用對象、產業、服務面向。"""
+    base = source["url"]
+    found = []
+    for page in range(1, source.get("max_pages", 20) + 1):
+        url = f"{base}&nowPage={page}&pagesize=15"
+        real_url, html = fetch(url)
+        if html is None:
+            if page == 1:
+                FETCH_ERRORS[base] = FETCH_ERRORS.get(url, "")
+            break
+        rows = re.findall(r"(?is)<tr>\s*(<td[^>]*data-title=.*?)</tr>", html)
+        new_rows = 0
+        for row in rows:
+            cells = {m.group(1): m.group(2) for m in
+                     re.finditer(r'(?is)<td[^>]*data-title="([^"]+)"[^>]*>(.*?)</td>', row)}
+            m = re.search(r'(?is)href="([^"]*xItem=\d+[^"]*)"', cells.get("計畫名稱", ""))
+            if not m:
+                continue
+            u = urllib.parse.urljoin(real_url, htmllib.unescape(m.group(1)))
+            if u in found:
+                continue
+            def cell(k):
+                parts = re.split(r"(?i)<br\s*/?>|,|，", cells.get(k, ""))
+                vals = [htmllib.unescape(re.sub(r"<[^>]+>", "", x)).strip() for x in parts]
+                return "、".join(v for v in vals if v)
+            att = []
+            tag = re.search(r"(?is)<a\b[^>]*>", cells.get("計畫懶人包", ""))
+            if tag:
+                href = re.search(r'href="([^"]+)"', tag.group(0))
+                name = re.search(r'title="([^"]*)"', tag.group(0))
+                if href:
+                    att = [{"name": htmllib.unescape(name.group(1)) if name else "計畫懶人包",
+                            "url": urllib.parse.urljoin(real_url, htmllib.unescape(href.group(1)))}]
+            ASSIST_ROWS[u] = {
+                "title": " ".join(html_to_lines(cells.get("計畫名稱", ""))),
+                "推動類型": cell("推動類型"), "適用對象": cell("適用對象"),
+                "適用產業": cell("適用產業"), "服務面向": cell("服務面向"),
+                "主辦單位": " ".join(html_to_lines(cells.get("主辦單位", ""))),
+                "attachments": att,
+            }
+            found.append(u)
+            new_rows += 1
+        if not new_rows:
+            break
+    return found
+
+
+def parse_assist(html, url, row):
+    """總表的計畫頁：表格上的分類欄位 + 計畫頁的說明文字。"""
+    html = decode_cf_emails(html)
+    lines = html_to_lines(html[html.lower().find("<body"):] if "<body" in html.lower() else html)
+    body, _ = body_after_title(lines, row["title"])
+    sections = {k: row[k] for k in ("推動類型", "適用對象", "適用產業", "服務面向") if row.get(k)}
+    if body:
+        sections["計畫說明"] = "\n".join(body)[:6000]
+    full = "\n".join(body)
+    return {
+        "title": row["title"], "url": url, "updateDate": "", "provider": row.get("主辦單位", ""),
+        "website": "", "sections": sections, "attachments": row.get("attachments", []),
+        "tags": [t for k in ("推動類型", "適用對象", "服務面向") for t in row.get(k, "").split("、") if t],
+        "assistType": ASSIST_TYPE.get(row.get("推動類型", "").split("、")[0], ""),
+        "authority": row.get("主辦單位", ""),
+        "deadlineHint": find_deadline(full), "amountHint": find_amount(full),
+        "statusHint": "需人工確認", "fullText": full[:6000],
+    }
+
+
+def parse_single_page(html, url, source):
+    """單一計畫介紹頁（type=page）：名稱用 sources.json 寫的，內容盡量抓正文。"""
+    d = parse_detail(html, url)
+    title = source.get("title") or d["title"]
+    junk = not d["sections"] or looks_like_menu(list(d["sections"].values()))
+    if junk:
+        bpos = html.lower().find("<body")
+        lines = html_to_lines(decode_cf_emails(html[bpos:] if bpos >= 0 else html))
+        for t in (best_title(html), title):
+            body, _ = body_after_title(lines, t)
+            if body:
+                d["sections"] = {"計畫說明": "\n".join(body)[:6000]}
+                d["fullText"] = "\n".join(body)[:6000]
+                break
+    d["title"] = title
+    if source.get("desc"):
+        d["sections"] = {"簡介": source["desc"], **d["sections"]}
+    return d
+
+
 def collect_detail_urls(source):
+    if source["type"] == "assist_table":
+        return collect_assist_table(source)
+    if source["type"] == "page":
+        return [source["url"]]
     """從列表頁（含分頁）找出所有計畫頁網址。
     公告類來源（type=notice_list）用 item_pattern 找連結，title_filter 過濾標題，max_pages 限制翻頁數。"""
     src_type = source["type"]
@@ -648,8 +746,14 @@ def open_db():
     return con
 
 
+CONTACT_KEYS = ("聯絡", "單位", "窗口", "電話", "E-mail", "Email", "承辦")
+
+
 def content_hash(d):
-    key = json.dumps({"t": d["title"], "s": d["sections"], "u": d["updateDate"]},
+    """只看標題、內容段落、截止日、附件名稱；聯絡人、電話、頁面更新日期改了不算「變動」。"""
+    secs = {k: v for k, v in (d.get("sections") or {}).items() if not any(c in k for c in CONTACT_KEYS)}
+    key = json.dumps({"t": d.get("title"), "s": secs, "dl": d.get("deadlineDate", ""),
+                      "a": sorted(a.get("name", "") for a in (d.get("attachments") or []))},
                      ensure_ascii=False, sort_keys=True)
     return hashlib.sha256(key.encode("utf-8")).hexdigest()
 
@@ -694,6 +798,7 @@ def run(args):
             m = url_meta.setdefault(u, {"authority": s.get("authority") or AUTHORITY_BY_TYPE.get(s["type"], ""),
                                         "kind": "notice" if s["type"] == "notice_list" else "program",
                                         "generic": s["type"] == "program_list",
+                                        "page_source": s if s["type"] == "page" else None,
                                         "sources": [], "categories": []})
             m["sources"].append(s["name"])
             if s.get("category") and s["category"] not in m["categories"]:
@@ -709,7 +814,15 @@ def run(args):
             failures.append(f"計畫頁抓不到：{u}（{FETCH_ERRORS.get(u, '原因不明')}）")
             continue
         list_title = ANCHOR_TEXT.get(u, "")
-        d = parse_notice(html, u, list_title) if meta["kind"] == "notice" else parse_detail(html, u)
+        if meta["kind"] == "notice":
+            d = parse_notice(html, u, list_title)
+        elif u in ASSIST_ROWS:
+            d = parse_assist(html, u, ASSIST_ROWS[u])
+            meta["authority"] = d["authority"] or meta["authority"]
+        elif meta.get("page_source"):
+            d = parse_single_page(html, u, meta["page_source"])
+        else:
+            d = parse_detail(html, u)
         if meta["kind"] == "program" and meta.get("generic"):
             # 其他機關的計畫列表（例如勞發署）：網頁標題常只有網站名稱，改用列表上的計畫名稱
             d["title"] = list_title or best_title(html) or d["title"]
@@ -724,7 +837,13 @@ def run(args):
         if not d["sections"] and meta["kind"] == "program":
             failures.append(f"計畫頁沒解析出任何欄位（請看 raw_html）：{u}")
         h = content_hash(d)
-        row = con.execute("SELECT content_hash FROM grants WHERE url=?", (u,)).fetchone()
+        row = con.execute("SELECT content_hash, data FROM grants WHERE url=?", (u,)).fetchone()
+        if row is not None:
+            # 用同一套規則重算舊資料的指紋，判斷規則改了也不會誤報「變動」
+            try:
+                row = (content_hash(json.loads(row[1])), row[1])
+            except Exception:
+                pass
         payload = (d["title"], meta["authority"],
                    json.dumps(meta["sources"], ensure_ascii=False),
                    json.dumps(meta["categories"], ensure_ascii=False),
@@ -783,7 +902,7 @@ def export_json(con, now):
             "category": cl["category"],
             "categoryLabel": cl["categoryLabel"],
             "secondaryCategories": cl["secondaryCategories"],
-            "resourceType": "補助公告" if d.get("kind") == "notice" else cl["resourceType"],
+            "resourceType": "補助公告" if d.get("kind") == "notice" else (d.get("assistType") or cl["resourceType"]),
             "kind": d.get("kind", "program"),
             "publishDate": d.get("publishDate", ""),
             "deadlineDate": d.get("deadlineDate", ""),

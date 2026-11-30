@@ -1,5 +1,5 @@
 {
-  "_說明": "要抓的網站清單。新增來源時，照下面格式加一筆即可。type 決定用哪一種方式解析：sme_list = 中企署列表頁、ida_list = 產發署列表頁、program_list = 其他機關的計畫列表（用 item_pattern 指定連結格式）。 notice_list = 補助公告列表；item_pattern 是公告連結的格式、title_filter 只收標題符合的、title_exclude 排除標題符合的、max_pages 最多翻幾頁。每年 1 月要把產發署的年度公告 cate 換成新年度（116年度的 cate 代碼看產發署網站）。",
+  "_說明": "要抓的網站清單。新增來源時，照下面格式加一筆即可。type 決定用哪一種方式解析：sme_list = 中企署列表頁、ida_list = 產發署列表頁、program_list = 其他機關的計畫列表（用 item_pattern 指定連結格式）。 notice_list = 補助公告列表；item_pattern 是公告連結的格式、title_filter 只收標題符合的、title_exclude 排除標題符合的、max_pages 最多翻幾頁。每年 1 月要把產發署的年度公告 cate 換成新年度（116年度的 cate 代碼看產發署網站）。 assist_table = 產業競爭力發展中心輔導資源總表（表格已分好推動類型、對象、產業）。page = 單一計畫介紹頁，title 是要顯示的計畫名稱。",
   "sources": [
     {
       "name": "中企署-數位轉型",
@@ -225,6 +225,138 @@
       "title_filter": "SBIR|受理|收件|申請|徵件|截止",
       "title_exclude": "核定|名單|獲獎|得獎|成果|徵才|工作坊|諮詢|說明會|課程|錄影",
       "max_pages": 1
+    },
+    {
+      "name": "產業競爭力發展中心-輔導資源總表",
+      "type": "assist_table",
+      "url": "https://assist.nat.gov.tw/wSite/lp?ctNode=150&mp=2",
+      "max_pages": 20
+    },
+    {
+      "name": "國科會-產學合作研究計畫",
+      "type": "page",
+      "authority": "國家科學技術委員會",
+      "title": "產學合作研究計畫（一般產學）",
+      "url": "https://www.nstc.gov.tw/spu/ch/list/03dbe285-8784-4be5-a5c9-1520f63676f5"
+    },
+    {
+      "name": "國發會-地方創生資源",
+      "type": "page",
+      "authority": "國家發展委員會",
+      "title": "地方創生資源",
+      "url": "https://www.twrr.ndc.gov.tw/"
+    },
+    {
+      "name": "產業技術司-業界科專",
+      "type": "page",
+      "authority": "經濟部產業技術司",
+      "title": "業界科技專案",
+      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=13392"
+    },
+    {
+      "name": "產業技術司-學界科專",
+      "type": "page",
+      "authority": "經濟部產業技術司",
+      "title": "學界科技專案",
+      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=13394"
+    },
+    {
+      "name": "產業技術司-法人科專",
+      "type": "page",
+      "authority": "經濟部產業技術司",
+      "title": "法人科技專案",
+      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=13395"
+    },
+    {
+      "name": "產業技術司-科專新創",
+      "type": "page",
+      "authority": "經濟部產業技術司",
+      "title": "科專新創",
+      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=32501"
+    },
+    {
+      "name": "文策院-投資服務",
+      "type": "page",
+      "authority": "文化部文化內容策進院",
+      "title": "文化內容投資服務",
+      "url": "https://taicca.tw/funds/investment_service/introduction"
+    },
+    {
+      "name": "文策院-融資服務",
+      "type": "page",
+      "authority": "文化部文化內容策進院",
+      "title": "文化內容融資服務",
+      "url": "https://taicca.tw/funds/financing_service/introduction"
+    },
+    {
+      "name": "文策院-支持方案",
+      "type": "page",
+      "authority": "文化部文化內容策進院",
+      "title": "文化內容支持方案",
+      "url": "https://taicca.tw/funds/support_plan/introduction"
+    },
+    {
+      "name": "商發署-服務業創新研發計畫",
+      "type": "page",
+      "authority": "經濟部商業發展署",
+      "title": "服務業創新研發計畫（SIIR）",
+      "url": "https://gcis.nat.gov.tw/neo-s/Web/InnovationResource.aspx"
+    },
+    {
+      "name": "商發署-商業服務智慧轉型專區",
+      "type": "page",
+      "authority": "經濟部商業發展署",
+      "title": "商業服務業智慧轉型專區",
+      "url": "https://www.smebiz.org.tw/project-tenacity_shop.php"
+    },
+    {
+      "name": "商發署-服務業AI人才培育",
+      "type": "page",
+      "authority": "經濟部商業發展署",
+      "title": "服務業 AI 人才培育",
+      "url": "https://serv.gcis.nat.gov.tw/AOCAI/"
+    },
+    {
+      "name": "數產署-通訊傳播輔導",
+      "type": "page",
+      "authority": "數位發展部數位產業署",
+      "title": "通訊傳播產業輔導",
+      "url": "https://moda.gov.tw/ADI/industry-counseling/communications/566"
+    },
+    {
+      "name": "數產署-平臺經濟輔導",
+      "type": "page",
+      "authority": "數位發展部數位產業署",
+      "title": "平臺經濟產業輔導",
+      "url": "https://moda.gov.tw/ADI/industry-counseling/platform-economy/568"
+    },
+    {
+      "name": "數產署-新興跨域輔導",
+      "type": "page",
+      "authority": "數位發展部數位產業署",
+      "title": "新興跨域產業輔導",
+      "url": "https://moda.gov.tw/ADI/industry-counseling/interdisciplinary/848"
+    },
+    {
+      "name": "數產署-數位服務輔導",
+      "type": "page",
+      "authority": "數位發展部數位產業署",
+      "title": "數位服務產業輔導",
+      "url": "https://moda.gov.tw/ADI/industry-counseling/digital-service/572"
+    },
+    {
+      "name": "勞發署-產業人才投資方案",
+      "type": "page",
+      "authority": "勞動部勞動力發展署",
+      "title": "產業人才投資方案（在職勞工個人培訓補助）",
+      "url": "https://ojt.wda.gov.tw/"
+    },
+    {
+      "name": "經濟部-產業競爭力輔導團",
+      "type": "page",
+      "authority": "經濟部",
+      "title": "經濟部產業競爭力輔導團",
+      "url": "https://eii.nat.gov.tw/moeai-plus/"
     }
   ]
 }
