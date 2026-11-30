@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>補助資料審核</title>
+<style>
+  :root {
+    --bg: #f5f6f8; --card: #ffffff; --ink: #1d2430; --muted: #657084; --line: #e2e6ec;
+    --accent: #1f6feb; --accent-soft: #e8f0fe;
+    --green: #127a46; --green-soft: #e6f5ec; --amber: #a15c00; --amber-soft: #fff3df;
+    --red: #b3261e; --red-soft: #fdecea; --gray-soft: #eef0f3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14171c; --card: #1d2128; --ink: #e7eaf0; --muted: #9aa4b5; --line: #2d333d;
+      --accent: #5b9dff; --accent-soft: #1b2a44;
+      --green: #5fd393; --green-soft: #143023; --amber: #f2b35b; --amber-soft: #352812;
+      --red: #ff8a80; --red-soft: #3a1a18; --gray-soft: #262b33;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.6 "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 120px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 24px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .stat .n { font-size: 28px; font-weight: 700; }
+  .stat .l { color: var(--muted); font-size: 13px; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+  .tab { border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 8px 14px;
+         border-radius: 999px; cursor: pointer; font: inherit; }
+  .tab.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  h2 { font-size: 18px; margin: 28px 0 4px; }
+  .hint { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 12px;
+          display: grid; grid-template-columns: 28px 1fr; gap: 12px; }
+  .card.on { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+  .card input[type=checkbox] { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--accent); cursor: pointer; }
+  .card.info { grid-template-columns: 1fr; }
+  .title { font-weight: 700; font-size: 16px; }
+  .meta { color: var(--muted); font-size: 13px; margin-top: 2px; word-break: break-all; }
+  .meta a { color: var(--accent); }
+  .diff { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+  .box { border-radius: 8px; padding: 8px 10px; font-size: 14px; }
+  .box .k { font-size: 12px; color: var(--muted); display: block; }
+  .old { background: var(--gray-soft); }
+  .new { background: var(--accent-soft); }
+  .new input { width: 100%; border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; font: inherit;
+               background: var(--card); color: var(--ink); }
+  .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-top: 10px; }
+  .fields label { font-size: 12px; color: var(--muted); display: block; }
+  .fields input, .fields select { width: 100%; border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px;
+               font: inherit; background: var(--card); color: var(--ink); }
+  .fields .wide { grid-column: 1 / -1; }
+  .badge { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; margin-right: 6px; font-weight: 600; }
+  .b-open { background: var(--green-soft); color: var(--green); }
+  .b-closed { background: var(--red-soft); color: var(--red); }
+  .b-check { background: var(--amber-soft); color: var(--amber); }
+  .b-act { background: var(--accent-soft); color: var(--accent); }
+  .note { font-size: 13px; color: var(--amber); margin-top: 8px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); font-size: 14px; vertical-align: top; }
+  th { background: var(--gray-soft); font-size: 13px; color: var(--muted); }
+  td a { color: var(--ink); }
+  .tbl-wrap { overflow-x: auto; }
+  td:nth-child(2), td:nth-child(6), td:nth-child(1) { white-space: nowrap; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .filters input, .filters select { border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; font: inherit;
+               background: var(--card); color: var(--ink); }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; background: var(--card); border-top: 1px solid var(--line);
+         padding: 12px 16px; display: flex; justify-content: center; gap: 14px; align-items: center; flex-wrap: wrap; }
+  .bar button { background: var(--accent); color: #fff; border: 0; border-radius: 10px; padding: 11px 20px; font: inherit;
+                font-weight: 700; cursor: pointer; }
+  .bar button:disabled { opacity: .4; cursor: default; }
+  .errors { background: var(--red-soft); color: var(--red); border-radius: 10px; padding: 10px 14px; margin: 0 0 16px; display: none; }
+  .ok { background: var(--green-soft); color: var(--green); border-radius: 10px; padding: 10px 14px; margin: 0 0 16px; display: none; }
+  .empty { color: var(--muted); padding: 8px 0; }
+  @media (max-width: 640px) { .diff { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>補助資料審核</h1>
+  <p class="sub" id="sub"></p>
+  <div class="stats" id="stats"></div>
+  <div class="errors" id="errors"></div>
+  <div class="ok" id="ok"></div>
+  <div class="tabs">
+    <button class="tab on" data-tab="review">要審核的項目</button>
+    <button class="tab" data-tab="notices">本月抓到的公告</button>
+  </div>
+  <div id="tab-review"></div>
+  <div id="tab-notices" hidden>
+    <div class="filters">
+      <input id="q" placeholder="搜尋名稱或機關">
+      <select id="fs"><option value="">全部狀態</option><option>受理中</option><option>已截止</option><option>需人工確認</option><option>可能已截止</option></select>
+      <select id="fc"><option value="">全部分類</option></select>
+    </div>
+    <div class="tbl-wrap"><table><thead><tr><th>狀態</th><th>截止日</th><th>公告名稱</th><th>機關／來源</th><th>分類</th><th>發布日</th></tr></thead><tbody id="ntbody"></tbody></table></div>
+  </div>
+</div>
+<div class="bar">
+  <span id="count">已勾選 0 項</span>
+  <button id="gen" disabled>產生網站檔案 grants_rules.json</button>
+</div>
+
+<script>
+const DATA = /*DATA*/null;
+const SECTIONS = [
+  ["更新截止日", "更新截止日", "官方公告了新的受理期限，網站上的日期要改。"],
+  ["標為已截止", "標為已截止", "網站寫的截止日已經過了。勾選後網站會顯示「已截止」。如果官方已經公告下一梯次，請把右邊改成新的截止日。"],
+  ["新增", "網站沒有、目前受理中的新補助", "勾選前請看過公告，補上「最高補助」和「一句話重點」，網站卡片會直接顯示。"],
+  ["參考（目前有梯次受理中）", "常態受理的計畫，目前有梯次在受理", "勾選後會在網站的截止文字後面加註目前梯次，原本「常態受理」的字會保留。"],
+  ["參考", "今年這一梯已截止（僅供參考）", "網站寫的是每年固定時程，不用改。"],
+  ["參考（網站沒有的補助計畫）", "網站沒有的補助計畫（僅供參考）", "這些是計畫介紹頁，沒有明確的受理期間，等官方公告受理後再新增。"],
+];
+const CAT = {cloud_ai:"01 AI 與雲端工具", rd_innov:"02 企業研發創新", training:"03 員工數位培訓",
+             smart_mfg:"04 智慧製造升級", carbon:"05 淨零與智慧節能", export_mkt:"06 數位行銷拓展"};
+const COUNTIES = ["臺北市","新北市","基隆市","桃園市","新竹市","新竹縣","苗栗縣","臺中市","彰化縣","南投縣","雲林縣",
+                  "嘉義市","嘉義縣","臺南市","高雄市","屏東縣","宜蘭縣","花蓮縣","臺東縣","澎湖縣","金門縣","連江縣"];
+const KEY = "dti-review-" + DATA.today;
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (_) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (_) {} };
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const link = (u, t) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t || u)}</a>` : "";
+function badge(st) {
+  const cls = st === "受理中" ? "b-open" : st === "已截止" ? "b-closed" : "b-check";
+  return `<span class="badge ${cls}">${esc(st)}</span>`;
+}
+
+document.getElementById("sub").textContent =
+  `產生時間 ${DATA.generatedAt}｜網站目前 ${DATA.site.length} 筆｜爬到公告 ${DATA.notices.length} 筆、計畫 ${DATA.programCount} 筆`;
+
+// ---- 統計
+const open = DATA.notices.filter(n => n.status === "受理中").length;
+const actionable = DATA.rows.filter(r => r.網站ID && !r.動作.startsWith("參考（網站沒有") && r.動作 !== "參考").length;
+document.getElementById("stats").innerHTML = [
+  [DATA.site.length, "網站目前的補助"], [DATA.notices.length, "本月抓到的公告"], [open, "目前受理中的公告"],
+  [DATA.rows.filter(r => r.動作 === "新增").length, "網站沒有的新補助"], [actionable, "要審核的項目"],
+].map(([n, l]) => `<div class="stat"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
+
+// ---- 審核卡片
+function cardHTML(r, i) {
+  const s = saved[i] || {};
+  const can = r.網站ID && !r.動作.startsWith("參考（網站沒有") && r.動作 !== "參考";
+  const checked = s.on ? "checked" : "";
+  let body = `<div class="title">${esc(r.補助名稱)}</div>
+    <div class="meta">${r["依據（爬到的公告）"] ? "依據：" + esc(r["依據（爬到的公告）"]) + "　" : ""}${link(r.公告連結, "開啟官方頁面")}</div>`;
+  if (r.動作 === "新增") {
+    const v = (k, d) => esc(s[k] ?? d ?? "");
+    const opt = (cur, list) => list.map(x => `<option ${x === cur ? "selected" : ""}>${x}</option>`).join("");
+    body += `<div class="fields">
+      <div class="wide"><label>網站上顯示的名稱</label><input data-k="title" value="${v("title", r.補助名稱)}"></div>
+      <div class="wide"><label>一句話重點（網站卡片會顯示）</label><input data-k="highlight" value="${v("highlight", r.一句話重點)}" placeholder="例如：協助商圈發展地方特色，每案最高補助 300 萬"></div>
+      <div><label>最高補助（萬元，必填）</label><input data-k="cap" inputmode="numeric" value="${v("cap", r["最高補助(萬元)"])}"></div>
+      <div><label>截止</label><input data-k="text" value="${v("text", r.建議改成)}"></div>
+      <div><label>限中小企業</label><select data-k="sme">${opt(s.sme ?? (r["限中小企業(Y/N)"] === "Y" ? "是" : "否"), ["是","否"])}</select></div>
+      <div><label>員工上限（空白＝不限）</label><input data-k="emp" inputmode="numeric" value="${v("emp", r["員工上限(空白=不限)"])}"></div>
+      <div><label>產業</label><select data-k="sector">${opt(s.sector ?? r["產業(製造/服務/都可)"], ["都可","製造","服務"])}</select></div>
+      <div><label>需工廠登記</label><select data-k="factory">${opt(s.factory ?? (r["需工廠登記(Y/N)"] === "Y" ? "是" : "否"), ["否","是"])}</select></div>
+      <div><label>縣市</label><select data-k="county">${opt(s.county ?? (r["縣市(空白=全國)"] || "全國"), ["全國", ...COUNTIES])}</select></div>
+      <div><label>分類</label><select data-k="category">${Object.entries(CAT).map(([c, l]) =>
+          `<option value="${c}" ${c === (s.category ?? DATA.drafts[r.網站ID]?.category) ? "selected" : ""}>${l}</option>`).join("")}</select></div>
+    </div>`;
+    if (r.說明) body += `<div class="note">${esc(r.說明)}</div>`;
+  } else {
+    body += `<div class="diff">
+      <div class="box old"><span class="k">網站現在寫的</span>${esc(r.目前網站寫的)}</div>
+      <div class="box new"><span class="k">改成</span>${can ? `<input data-k="text" value="${esc(s.text ?? r.建議改成)}" placeholder="要改的話填在這裡">` : esc(r.建議改成 || "—")}</div>
+    </div>`;
+    if (r.說明) body += `<div class="note">${esc(r.說明)}</div>`;
+  }
+  if (!can) return `<div class="card info" data-i="${i}"><div>${body}</div></div>`;
+  return `<div class="card ${s.on ? "on" : ""}" data-i="${i}"><input type="checkbox" ${checked} aria-label="採用"><div>${body}</div></div>`;
+}
+
+function renderReview() {
+  const el = document.getElementById("tab-review");
+  let html = "";
+  for (const [act, head, hint] of SECTIONS) {
+    const items = DATA.rows.map((r, i) => [r, i]).filter(([r]) => r.動作 === act);
+    if (!items.length) continue;
+    html += `<h2>${head}（${items.length}）</h2><p class="hint">${hint}</p>` + items.map(([r, i]) => cardHTML(r, i)).join("");
+  }
+  el.innerHTML = html || `<p class="empty">這個月沒有需要審核的項目。</p>`;
+  el.querySelectorAll(".card[data-i]").forEach(card => {
+    const i = card.dataset.i;
+    const cb = card.querySelector("input[type=checkbox]");
+    if (cb) cb.addEventListener("change", () => { saved[i] = {...(saved[i] || {}), on: cb.checked};
+      card.classList.toggle("on", cb.checked); save(); updateCount(); });
+    card.querySelectorAll("[data-k]").forEach(inp => inp.addEventListener("input", () => {
+      saved[i] = {...(saved[i] || {}), [inp.dataset.k]: inp.value}; save(); }));
+  });
+  updateCount();
+}
+function updateCount() {
+  const n = Object.entries(saved).filter(([i, s]) => s.on && DATA.rows[i]).length;
+  document.getElementById("count").textContent = `已勾選 ${n} 項`;
+  document.getElementById("gen").disabled = n === 0;
+}
+
+// ---- 公告列表
+const cats = [...new Set(DATA.notices.map(n => n.categoryLabel).filter(Boolean))].sort();
+document.getElementById("fc").innerHTML += cats.map(c => `<option>${esc(c)}</option>`).join("");
+function renderNotices() {
+  const q = document.getElementById("q").value.trim(), fs = document.getElementById("fs").value, fc = document.getElementById("fc").value;
+  const rank = {"受理中": 0, "需人工確認": 1, "可能已截止": 2, "已截止": 3};
+  const list = DATA.notices.filter(n => (!q || (n.title + n.source).includes(q)) && (!fs || n.status === fs) && (!fc || n.categoryLabel === fc))
+    .sort((a, b) => (rank[a.status] ?? 9) - (rank[b.status] ?? 9) || (a.deadline || "9").localeCompare(b.deadline || "9"));
+  document.getElementById("ntbody").innerHTML = list.map(n => `<tr><td>${badge(n.status)}</td><td>${esc(n.deadline || "—")}</td>
+    <td>${link(n.url, n.title)}</td><td>${esc(n.source)}</td><td>${esc(n.categoryLabel)}</td><td>${esc(n.publishDate || "—")}</td></tr>`).join("")
+    || `<tr><td colspan="6" class="empty">沒有符合的公告</td></tr>`;
+}
+["q", "fs", "fc"].forEach(id => document.getElementById(id).addEventListener("input", renderNotices));
+
+document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === t));
+  document.getElementById("tab-review").hidden = t.dataset.tab !== "review";
+  document.getElementById("tab-notices").hidden = t.dataset.tab !== "notices";
+}));
+
+// ---- 產生 grants_rules.json（規則和 site_sync.py apply 相同）
+const BATCH = /（目前梯次受理至([^）]*)）/;
+function deadlineFrom(text) {
+  const t = String(text || "").replace(BATCH, "");
+  const out = [];
+  for (const m of t.matchAll(/(\d{2,4})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日/g)) out.push([+m[1], +m[2], +m[3]]);
+  for (const m of t.matchAll(/(\d{4})\/(\d{1,2})\/(\d{1,2})/g)) out.push([+m[1], +m[2], +m[3]]);
+  const iso = out.map(([y, m, d]) => `${y < 1911 ? y + 1911 : y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`);
+  return iso.sort().pop() || "";
+}
+function urgency(iso) {
+  const days = Math.round((new Date(iso) - new Date(DATA.today)) / 86400000);
+  return days < 0 ? 1 : days <= 14 ? 10 : days <= 30 ? 9 : days <= 60 ? 8 : 7;
+}
+function now() {
+  const d = new Date(), p = n => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`;
+}
+function build() {
+  const site = JSON.parse(JSON.stringify(DATA.site));
+  const byId = Object.fromEntries(site.map(s => [s.id, s]));
+  const done = [], errors = [];
+  DATA.rows.forEach((r, i) => {
+    const s = saved[i] || {};
+    if (!s.on || !r.網站ID) return;
+    const text = String(s.text ?? r.建議改成 ?? "").trim();
+    if (r.動作 === "新增") {
+      const e = JSON.parse(JSON.stringify(DATA.drafts[r.網站ID]));
+      const county = (s.county ?? (r["縣市(空白=全國)"] || "全國"));
+      const sector = s.sector ?? r["產業(製造/服務/都可)"];
+      const cap = Number(String(s.cap ?? r["最高補助(萬元)"] ?? "").replace(/,/g, ""));
+      const emp = String(s.emp ?? "").trim();
+      const cat = s.category ?? e.category;
+      Object.assign(e, {
+        title: (s.title ?? r.補助名稱).trim(),
+        shortHighlight: (s.highlight ?? "").trim() || e.title,
+        maxSubsidyMan: cap, deadline: text || e.deadline,
+        category: cat, categoryLabel: CAT[cat] || e.categoryLabel,
+        level: county === "全國" ? "central" : "local",
+        levelLabel: county === "全國" ? "中央部會" : `地方政府（${county}）`,
+        lastVerifiedAt: now(),
+      });
+      const dl = deadlineFrom(e.deadline);
+      if (dl) { e.isExpired = dl < DATA.today; e.urgencyWeight = urgency(dl); }
+      e.rules = {...e.rules,
+        smeOnly: (s.sme ?? (r["限中小企業(Y/N)"] === "Y" ? "是" : "否")) === "是",
+        maxEmployees: /^\d+$/.test(emp) ? +emp : null,
+        allowedSectors: sector === "製造" ? ["manufacturing"] : sector === "服務" ? ["service"] : ["service", "manufacturing"],
+        requireFactoryReg: (s.factory ?? (r["需工廠登記(Y/N)"] === "Y" ? "是" : "否")) === "是",
+        allowedCounties: county === "全國" ? ["ALL"] : [county]};
+      if (byId[e.id]) return;
+      site.push(e); byId[e.id] = e; done.push("新增：" + e.title);
+      return;
+    }
+    const g = byId[r.網站ID];
+    if (!g) return;
+    if (r.動作 === "標為已截止" && (!text || text.startsWith("已截止"))) {
+      g.isExpired = true; g.urgencyWeight = 1; done.push("標為已截止：" + g.title);
+    } else if (text) {
+      g.deadline = text;
+      const dl = deadlineFrom(text);
+      if (BATCH.test(text)) g.isExpired = false;
+      else if (dl) { g.isExpired = dl < DATA.today; g.urgencyWeight = urgency(dl); }
+      done.push("更新截止日：" + g.title);
+    } else { errors.push(`「${r.補助名稱}」勾選了，但「改成」是空的`); return; }
+    g.lastVerifiedAt = now();
+  });
+  // 和網站專案 audit_grants_schema 相同的檢查
+  const REQ = ["id","title","authority","level","category","shortHighlight","easyTag","maxSubsidyMan","subsidyRatio","difficulty",
+               "easeWeight","deadline","urgencyWeight","isExpired","officialUrl","rules","mutualExclusionNote","checklist"];
+  const BARE = ["https://www.wda.gov.tw","https://www.trade.gov.tw","https://www.moeaea.gov.tw","https://www.moenv.gov.tw","https://www.moea.gov.tw"];
+  if (site.length < 40) errors.push(`筆數只有 ${site.length} 筆（網站要求 40 筆以上）`);
+  const seen = new Set();
+  for (const g of site) {
+    if (seen.has(g.id)) errors.push(`重複的 ID：${g.id}`); seen.add(g.id);
+    REQ.filter(f => !(f in g)).forEach(f => errors.push(`[${g.title}] 缺少欄位 ${f}`));
+    if (BARE.includes(String(g.officialUrl || "").replace(/\/$/, ""))) errors.push(`[${g.title}] 官方連結不能只放機關首頁`);
+    const cap = g.maxSubsidyMan;
+    if (typeof cap !== "number" || !(cap > 0 && cap <= 10000)) errors.push(`「${g.title}」的最高補助要填 1～10000 萬元的數字`);
+  }
+  return {site, done, errors};
+}
+document.getElementById("gen").addEventListener("click", () => {
+  const {site, done, errors} = build();
+  const er = document.getElementById("errors"), ok = document.getElementById("ok");
+  if (errors.length) {
+    er.innerHTML = "<b>還不能產生，請先修正：</b><br>" + errors.map(esc).join("<br>");
+    er.style.display = "block"; ok.style.display = "none"; window.scrollTo({top: 0, behavior: "smooth"}); return;
+  }
+  er.style.display = "none";
+  const blob = new Blob([JSON.stringify(site, null, 2)], {type: "application/json"});
+  const a = Object.assign(document.createElement("a"), {href: URL.createObjectURL(blob), download: "grants_rules.json"});
+  document.body.appendChild(a); a.click(); a.remove();
+  ok.innerHTML = `<b>已下載 grants_rules.json（共 ${site.length} 筆，檢查通過）</b><br>` + done.map(esc).join("<br>") +
+    "<br>檔案在「下載」資料夾，把它上傳到 GitHub 專案取代原本的 grants_rules.json 即可。";
+  ok.style.display = "block"; window.scrollTo({top: 0, behavior: "smooth"});
+});
+
+renderReview();
+renderNotices();
+</script>
+</body>
+</html>

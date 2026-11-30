@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>政府補助資訊整理</title>
+<meta name="description" content="數位轉型學院每月整理的政府補助公告與輔導計畫">
+<style>
+  :root {
+    --bg: #f5f6f8; --card: #ffffff; --ink: #1d2430; --muted: #657084; --line: #e2e6ec;
+    --accent: #1f6feb; --accent-soft: #e8f0fe;
+    --green: #127a46; --green-soft: #e6f5ec; --amber: #8a5a00; --amber-soft: #fff3df;
+    --gray: #5d6675; --gray-soft: #eef0f3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14171c; --card: #1d2128; --ink: #e7eaf0; --muted: #9aa4b5; --line: #2d333d;
+      --accent: #5b9dff; --accent-soft: #1b2a44;
+      --green: #5fd393; --green-soft: #143023; --amber: #f2b35b; --amber-soft: #352812;
+      --gray: #aab2bf; --gray-soft: #262b33;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.65 "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, sans-serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 16px 48px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 22px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .stat .n { font-size: 28px; font-weight: 700; }
+  .stat .l { color: var(--muted); font-size: 13px; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+  .tab { border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 8px 16px;
+         border-radius: 999px; cursor: pointer; font: inherit; }
+  .tab.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; align-items: center; }
+  .filters input[type=search], .filters select { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px;
+         font: inherit; background: var(--card); color: var(--ink); min-width: 0; }
+  .filters input[type=search] { flex: 1 1 220px; }
+  .filters label { color: var(--muted); font-size: 14px; display: flex; gap: 6px; align-items: center; }
+  .list { display: grid; gap: 10px; }
+  .item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .item .top { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 4px; }
+  .item a.t { color: var(--ink); font-weight: 700; font-size: 16px; text-decoration: none; }
+  .item a.t:hover { color: var(--accent); text-decoration: underline; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .desc { font-size: 14px; margin-top: 6px; color: var(--ink); }
+  .files { margin-top: 6px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .files a { font-size: 13px; color: var(--accent); background: var(--accent-soft); padding: 2px 10px; border-radius: 999px;
+             text-decoration: none; }
+  .badge { display: inline-block; font-size: 12px; padding: 1px 10px; border-radius: 999px; font-weight: 700; }
+  .b-open { background: var(--green-soft); color: var(--green); }
+  .b-closed { background: var(--gray-soft); color: var(--gray); }
+  .b-see { background: var(--amber-soft); color: var(--amber); }
+  .chip { font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; }
+  .deadline { font-size: 13px; font-weight: 700; }
+  h2 { font-size: 17px; margin: 22px 0 10px; }
+  .empty { color: var(--muted); padding: 20px 0; text-align: center; }
+  .foot { color: var(--muted); font-size: 13px; margin-top: 28px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .more { display: block; margin: 14px auto 0; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+          padding: 8px 18px; border-radius: 999px; font: inherit; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>政府補助資訊整理</h1>
+  <p class="sub" id="sub"></p>
+  <div class="stats" id="stats"></div>
+  <div class="tabs">
+    <button class="tab on" data-tab="notices">補助公告</button>
+    <button class="tab" data-tab="programs">輔導與補助計畫總覽</button>
+  </div>
+
+  <section id="tab-notices">
+    <div class="filters">
+      <input type="search" id="nq" placeholder="搜尋公告名稱或機關" aria-label="搜尋公告">
+      <select id="nc" aria-label="分類"><option value="">全部分類</option></select>
+      <select id="na" aria-label="機關"><option value="">全部機關</option></select>
+      <label><input type="checkbox" id="nx"> 顯示已截止</label>
+    </div>
+    <div class="list" id="nlist"></div>
+    <button class="more" id="nmore" hidden>顯示更多</button>
+  </section>
+
+  <section id="tab-programs" hidden>
+    <div class="filters">
+      <input type="search" id="pq" placeholder="搜尋計畫名稱或機關" aria-label="搜尋計畫">
+      <select id="pc" aria-label="分類"><option value="">全部分類</option></select>
+    </div>
+    <div id="plist"></div>
+  </section>
+
+  <p class="foot">本頁由程式每月自動整理自各政府機關網站，截止日與狀態為程式判讀結果，申請前請以官方公告為準。標示「詳見公告」者，受理期限多載於公告附件（申請須知）。</p>
+</div>
+
+<script>
+const DATA = /*DATA*/null;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const roc = iso => { if (!iso) return ""; const [y, m, d] = iso.split("-"); return `${+y - 1911}/${+m}/${+d}`; };
+const status = s => s === "受理中" ? ["受理中", "b-open"] : (s === "已截止" ? ["已截止", "b-closed"] : ["詳見公告", "b-see"]);
+
+const N = DATA.notices, P = DATA.programs;
+document.getElementById("sub").textContent = `資料更新：${DATA.updated}｜來源：中央部會與地方政府共 ${DATA.sourceCount} 個網頁`;
+const openCount = N.filter(n => n.status === "受理中").length;
+const newCount = N.filter(n => n.publishDate && n.publishDate >= DATA.since30).length;
+document.getElementById("stats").innerHTML = [
+  [openCount, "目前受理中的公告"], [newCount, "近 30 天新公告"], [N.length, "補助公告總數"], [P.length, "輔導與補助計畫"],
+].map(([n, l]) => `<div class="stat"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
+
+function fillSelect(id, values) {
+  document.getElementById(id).innerHTML += [...new Set(values.filter(Boolean))].sort()
+    .map(v => `<option>${esc(v)}</option>`).join("");
+}
+fillSelect("nc", N.map(n => n.category)); fillSelect("na", N.map(n => n.authority)); fillSelect("pc", P.map(p => p.category));
+
+let shown = 30;
+function renderNotices() {
+  const q = document.getElementById("nq").value.trim(), c = document.getElementById("nc").value,
+        a = document.getElementById("na").value, x = document.getElementById("nx").checked;
+  const rank = {"受理中": 0};
+  const list = N.filter(n => (x || n.status !== "已截止") && (!c || n.category === c) && (!a || n.authority === a)
+      && (!q || (n.title + n.authority).includes(q)))
+    .sort((p, r) => (rank[p.status] ?? 1) - (rank[r.status] ?? 1)
+      || (p.status === "受理中" ? (p.deadline || "").localeCompare(r.deadline || "") : (r.publishDate || "").localeCompare(p.publishDate || "")));
+  document.getElementById("nlist").innerHTML = list.slice(0, shown).map(n => {
+    const [st, cls] = status(n.status);
+    return `<article class="item">
+      <div class="top"><span class="badge ${cls}">${st}</span>
+        ${n.deadline ? `<span class="deadline">截止 ${roc(n.deadline)}</span>` : ""}
+        ${n.category ? `<span class="chip">${esc(n.category)}</span>` : ""}</div>
+      <a class="t" href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>
+      <div class="meta">${esc(n.authority)}${n.publishDate ? "｜發布 " + roc(n.publishDate) : ""}</div>
+      ${n.files.length ? `<div class="files">${n.files.map(f => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.name)}</a>`).join("")}</div>` : ""}
+    </article>`;
+  }).join("") || `<p class="empty">沒有符合條件的公告</p>`;
+  document.getElementById("nmore").hidden = list.length <= shown;
+}
+document.getElementById("nmore").addEventListener("click", () => { shown += 30; renderNotices(); });
+["nq", "nc", "na", "nx"].forEach(id => document.getElementById(id).addEventListener("input", () => { shown = 30; renderNotices(); }));
+
+function renderPrograms() {
+  const q = document.getElementById("pq").value.trim(), c = document.getElementById("pc").value;
+  const list = P.filter(p => (!c || p.category === c) && (!q || (p.title + p.authority).includes(q)));
+  const groups = {};
+  list.forEach(p => (groups[p.category || "其他"] ??= []).push(p));
+  document.getElementById("plist").innerHTML = Object.keys(groups).sort().map(g => `<h2>${esc(g)}（${groups[g].length}）</h2>
+    <div class="list">${groups[g].map(p => `<article class="item">
+      <a class="t" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+      <div class="meta">${esc(p.authority)}</div>
+      ${p.desc ? `<div class="desc">${esc(p.desc)}</div>` : ""}
+    </article>`).join("")}</div>`).join("") || `<p class="empty">沒有符合條件的計畫</p>`;
+}
+["pq", "pc"].forEach(id => document.getElementById(id).addEventListener("input", renderPrograms));
+
+document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === t));
+  document.getElementById("tab-notices").hidden = t.dataset.tab !== "notices";
+  document.getElementById("tab-programs").hidden = t.dataset.tab !== "programs";
+}));
+renderNotices(); renderPrograms();
+</script>
+</body>
+</html>
