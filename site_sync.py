@@ -327,10 +327,11 @@ def review():
     log(f"\n審核頁面：{page.name}（已用瀏覽器打開）")
     log("  在頁面上勾選要採用的項目，按最下面「產生網站檔案」，就會下載新的 grants_rules.json。")
     log(f"  （也可以用 Excel 打開 {path.name}，第一欄填 Y，再選 6）")
-    try:
-        webbrowser.open(page.resolve().as_uri())
-    except Exception:
-        pass
+    if "--no-open" not in sys.argv:
+        try:
+            webbrowser.open(page.resolve().as_uri())
+        except Exception:
+            pass
 
 
 def write_review_page(rows, site, drafts, notices, programs):
@@ -362,7 +363,8 @@ def write_review_page(rows, site, drafts, notices, programs):
 # ---------------------------------------------------------------- apply
 
 def read_review_csv():
-    files = sorted(HERE.glob("審核清單_*.csv"))
+    files = sorted(list(HERE.glob("審核清單_*.csv")) + list((HERE / "報告").glob("審核清單_*.csv")),
+                   key=lambda p: p.name)
     if not files:
         sys.exit("找不到審核清單，請先執行.bat 選 5")
     path = files[-1]

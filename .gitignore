@@ -5,3 +5,7 @@ __pycache__/
 *.pyc
 網站資料/grants_rules_備份_*
 Claude outputs/
+update_log.txt
+run_*.bat
+試抓其他網站.bat
+probe.py
