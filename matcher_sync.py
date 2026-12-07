@@ -95,6 +95,9 @@ def auto_entry(g, is_notice):
             "unknown": [] if confirmed else unknown,
         },
         "rulesConfidence": "confirmed" if confirmed else "auto",
+        # 系統判讀：補助類、金額與企業規模／產業都判斷得出來、而且還沒截止 → 放進網站主要清單（標示系統判讀、不計入金額）
+        "autoPromote": bool(rtype == "補助" and amount and not unknown
+                            and (bool(dl) or not is_notice) and not (dl and dl < date.today().isoformat())),
         "mutualExclusionNote": "本筆由程式自動整理，申請資格與互斥規定請以官方申請須知為準。",
         "checklist": [f"詳閱「{a['name']}」" for a in (g.get("attachments") or [])[:3]] or ["詳閱官方公告與申請須知"],
         "lastVerifiedAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
@@ -130,7 +133,8 @@ def main():
     OUT_PATH.write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"完成！人工確認的 {len(base)} 筆（保留），爬蟲新增 {len(added)} 筆（程式初判），"
           f"另有 {matched} 筆爬蟲資料對應到人工確認的補助。")
-    print(f"輸出：{OUT_PATH.relative_to(HERE)}，共 {len(merged)} 筆")
+    print(f"輸出：{OUT_PATH.relative_to(HERE)}，共 {len(merged)} 筆"
+          f"（其中 {sum(1 for e in added if e.get('autoPromote'))} 筆系統判讀放進主要清單）")
     if skipped:
         print(f"另有 {len(skipped)} 筆申請對象不是一般企業，沒有加入：")
         for t in skipped:

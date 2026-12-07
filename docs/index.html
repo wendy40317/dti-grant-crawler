@@ -463,7 +463,7 @@
         <div class="space-y-2">
           <p class="dti-sum-label">符合資格的補助</p>
           <div id="portfolioHeadline" class="flex flex-wrap items-end gap-x-10 gap-y-3">
-            <div><span id="countUpCases" class="dti-big">0</span><span class="dti-unit">案</span><p class="dti-sum-cap">符合資格的計畫</p></div>
+            <div><span id="countUpCases" class="dti-big">0</span><span class="dti-unit">案</span><p id="casesNote" class="dti-sum-cap">符合資格的計畫</p></div>
             <div><span id="countUpMaxMan" class="dti-big">0</span><span class="dti-unit">萬元</span><p class="dti-sum-cap">最高可申請總額</p></div>
             <div id="portfolioSubheadline">
               <span id="countUpExpectedMan" class="dti-big dti-sky">0</span><span class="dti-unit">萬元</span>
@@ -3382,6 +3382,9 @@
     // 從補助比例文字提取首屏「自籌款比例／實報實銷」高對比摘要
     function getSelfFundingShortBadge(subsidyRatioText) {
       const txt = String(subsidyRatioText || "");
+      if (txt.includes("依申請須知")) {
+        return "補助比例請見申請須知";
+      }
       if (txt.includes("實報實銷") || txt.includes("全額") || txt.includes("免企業自籌")) {
         return "實報實銷，免企業自籌";
       }
@@ -3701,6 +3704,8 @@
       return {
         grant,
         isAuto: grant.rulesConfidence === "auto",
+        // 系統判讀：爬蟲資料中金額與申請條件都判斷得出來的補助，列入主要清單，但不計入金額加總
+        isSystem: grant.rulesConfidence === "auto" && grant.autoPromote === true,
         pending: Array.isArray(r.unknown) ? r.unknown : [],
         eligible: reasons.length === 0,
         goalMatches,
@@ -3804,9 +3809,13 @@
       const stepsEl = document.getElementById("portfolioStepsGrid");
       const chartEl = document.getElementById("grantSvgChart");
 
-      const top3 = shownEligible.slice(0, 3);
-      const totalMaxMan = Math.round(shownEligible.reduce((acc, x) => acc + x.dynamicMaxMan, 0) * 10) / 10;
-      const totalExpectedMan = Math.round(shownEligible.reduce((acc, x) => acc + x.expectedValueMan, 0) * 10) / 10;
+      const counted = shownEligible.filter(x => !x.isSystem);      // 系統判讀的不計入金額
+      const systemCount = shownEligible.length - counted.length;
+      const top3 = counted.slice(0, 3);
+      const totalMaxMan = Math.round(counted.reduce((acc, x) => acc + x.dynamicMaxMan, 0) * 10) / 10;
+      const totalExpectedMan = Math.round(counted.reduce((acc, x) => acc + x.expectedValueMan, 0) * 10) / 10;
+      const noteEl = document.getElementById("casesNote");
+      if (noteEl) noteEl.textContent = systemCount ? `符合資格的計畫（含 ${systemCount} 案系統判讀，未計入金額）` : "符合資格的計畫";
 
       if (animateNumbers) {
         animateCountUp("countUpCases", shownEligible.length, 1100, false);
@@ -3845,7 +3854,7 @@
         </div>
       `).join("");
 
-      const top5 = shownEligible.slice(0, 5);
+      const top5 = counted.slice(0, 5);
       const maxCap = Math.max(...top5.map(x => x.dynamicMaxMan), 10);
 
       chartEl.innerHTML = top5.map(item => {
@@ -3919,7 +3928,9 @@
                 <div class="flex flex-wrap items-center gap-2">
                   <span class="dti-tag">${g.level === 'central' ? '中央' : '地方'}・${g.authority}</span>
                   <span class="dti-tag">${String(g.categoryLabel || '').replace(/^\d+\s*/, '')}</span>
-                  <span class="dti-tag ${approvalInfo.tone}">${approvalInfo.label}</span>
+                  ${item.isSystem
+                    ? `<span class="dti-tag is-amber" title="由系統從官方公告與申請須知自動判讀，尚未人工確認">系統判讀・請以申請須知為準</span>`
+                    : `<span class="dti-tag ${approvalInfo.tone}">${approvalInfo.label}</span>`}
                 </div>
 
                 <h3 class="text-lg sm:text-xl font-bold text-slate-900 leading-snug hover:text-blue-700 transition">
@@ -3942,13 +3953,13 @@
                 <div class="text-left md:text-right space-y-0.5">
                   <div class="text-xs text-slate-500">最高補助</div>
                   <div class="dti-amt">${item.dynamicMaxMan.toLocaleString()}<small> 萬元</small></div>
-                  <div class="text-sm text-emerald-700 flex items-center md:justify-end gap-1">
-                    <span>預估入袋約 ${item.expectedValueMan} 萬</span>
-                    <span
+                  <div class="text-sm ${item.isSystem ? 'text-slate-500' : 'text-emerald-700'} flex items-center md:justify-end gap-1">
+                    <span>${item.isSystem ? '未計入預估金額' : `預估入袋約 ${item.expectedValueMan} 萬`}</span>
+                    ${item.isSystem ? '' : `<span
                       onclick="event.stopPropagation()"
                       class="inline-flex items-center justify-center w-4 h-4 rounded-full bg-slate-200 text-slate-700 text-xs font-bold cursor-help"
                       title="計算方式：最高補助上限 ${item.dynamicMaxMan} 萬 × 歷史過件率權重 ${Math.round(item.easeWeight * 100)}%"
-                    >?</span>
+                    >?</span>`}
                   </div>
                 </div>
 
@@ -4192,8 +4203,8 @@
 
       const allEvaluations = GRANTS_DB.map(evaluateGrant);
       // 爬蟲每月自動加入、條件由程式初判的資源（rulesConfidence = auto）另外列在「更多可能符合的資源」
-      const evaluations = allEvaluations.filter(e => !e.isAuto);
-      const autoEligible = allEvaluations.filter(e => e.isAuto && e.eligible);
+      const evaluations = allEvaluations.filter(e => !e.isAuto || e.isSystem);
+      const autoEligible = allEvaluations.filter(e => e.isAuto && !e.isSystem && e.eligible);
       const allEligibleEval = evaluations.filter(e => e.eligible);
       const goalKeys = ["all", "cloud_ai", "rd_innov", "training", "smart_mfg", "carbon", "export_mkt"];
       goalKeys.forEach(gk => {
@@ -4208,7 +4219,8 @@
 
       const shownEligible = evaluations
         .filter(e => e.eligible && e.goalMatches)
-        .sort((a, b) => b.rankScore - a.rankScore);
+        .sort((a, b) => (a.isSystem - b.isSystem) || b.rankScore - a.rankScore
+          || String(a.grant.deadlineDate || "9").localeCompare(String(b.grant.deadlineDate || "9")));
       const excluded = evaluations.filter(e => !e.eligible);
 
       state.lastEvaluation = { shownEligible, excluded };
@@ -4344,7 +4356,7 @@
       const ev = state.lastEvaluation;
       if (!ev) return;
       const shownEligible = ev.shownEligible || [];
-      const totalMaxWan = Math.round(shownEligible.reduce((acc, x) => acc + x.dynamicMaxMan, 0) * 10) / 10;
+      const totalMaxWan = Math.round(shownEligible.filter(x => !x.isSystem).reduce((acc, x) => acc + x.dynamicMaxMan, 0) * 10) / 10;
       const totalExpectedWan = Math.round(shownEligible.reduce((acc, x) => acc + x.expectedValueMan, 0) * 10) / 10;
       const top3 = shownEligible.slice(0, 3);
 
