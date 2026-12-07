@@ -2188,7 +2188,55 @@
       "詳閱「116年度「智慧雨林產業創生補助計畫-健康照護領域」申請須知_V17a_1203 PDF」",
       "詳閱「116年度「智慧雨林產業創生補助計畫-健康照護領域」申請須知_V17a_1203 ODT」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
+  },
+  {
+    "id": "AUTO-20D070E54E",
+    "title": "全球商機資訊",
+    "authority": "經濟部國際貿易署",
+    "level": "central",
+    "levelLabel": "中央部會",
+    "category": "export_mkt",
+    "categoryLabel": "06 數位行銷拓展",
+    "shortHighlight": "WTO、APEC等國際經貿組織 勞務承攬派駐勞工內部申訴管道專區 預算書、決算書、會計月報及半年結算報告 韌性特別預算媒體政策及業務宣導執行情形表 辦理政策宣導之廣告 建築物維護管理情形 因公派員出國計畫考察費用執行情形 政府網站資料開放宣…",
+    "easyTag": "🆕 補助",
+    "resourceType": "補助",
+    "isNotice": true,
+    "maxSubsidyMan": null,
+    "perEmployeeCapMan": null,
+    "subsidyRatio": "依申請須知",
+    "difficulty": "請參閱申請須知",
+    "easeWeight": 0.5,
+    "deadline": "請見公告",
+    "deadlineDate": "",
+    "urgencyWeight": 5,
+    "isExpired": false,
+    "officialUrl": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=45&pid=822735",
+    "secondaryUrl": "",
+    "attachments": [],
+    "rules": {
+      "smeOnly": false,
+      "largeOnly": false,
+      "maxEmployees": null,
+      "maxCapitalMan": null,
+      "allowedOrgTypes": null,
+      "allowedSectors": null,
+      "requireFactoryReg": false,
+      "allowedCounties": [
+        "ALL"
+      ],
+      "mutexGroup": null,
+      "unknown": [
+        "企業規模",
+        "產業別"
+      ]
+    },
+    "rulesConfidence": "auto",
+    "mutualExclusionNote": "本筆由程式自動整理，申請資格與互斥規定請以官方申請須知為準。",
+    "checklist": [
+      "詳閱官方公告與申請須知"
+    ],
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-F411B49E14",
@@ -2252,7 +2300,7 @@
       "詳閱「116年度智慧製造領域示範案及主題案補助_附件.pdf」",
       "詳閱「116年度智慧製造領域示範案及主題案補助_附件.docx」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-C1588103A2",
@@ -2300,7 +2348,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-FDC3D37FE6",
@@ -2362,14 +2410,14 @@
       "詳閱「附件A.116年度新創賦能提案簡報.odp」",
       "詳閱「附件A.116年度新創賦能提案簡報.pptx」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-70ACE52BB1",
     "title": "116年補助地方創生青年培力工作站",
     "authority": "臺北市政府產業發展局",
-    "level": "local",
-    "levelLabel": "地方政府（臺北市）",
+    "level": "central",
+    "levelLabel": "中央部會",
     "category": "training",
     "categoryLabel": "03 員工數位培訓",
     "shortHighlight": "國家發展委員會補助建置「地方創生青年培力工作站」，透過陪伴與輔導機制，協助青年開創具永續發展的地方創生事業，強化地方在經濟、社會及文化層面之韌性。 本年度規劃「文化社會組」、「經濟創生組」及「農業發展組」三大組別，並新增開放合作社來申請，邀…",
@@ -2397,7 +2445,7 @@
       "allowedSectors": null,
       "requireFactoryReg": false,
       "allowedCounties": [
-        "臺北市"
+        "ALL"
       ],
       "mutexGroup": null,
       "unknown": [
@@ -2410,7 +2458,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-8B23479837",
@@ -2463,7 +2511,7 @@
     "checklist": [
       "詳閱「經濟部主管法規共用系統-法規內容-經濟部提升電動機車產業補助實施要點.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-40CEA0EA27",
@@ -2526,7 +2574,7 @@
       "詳閱「116年社會創新實驗中心進駐招募_申請須知(公告).odt」",
       "詳閱「116年社會創新實驗中心進駐招募_申請須知(公告).pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-73F4A215A5",
@@ -2563,15 +2611,16 @@
       "maxEmployees": null,
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
+      "allowedSectors": [
+        "manufacturing"
+      ],
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
       "mutexGroup": null,
       "unknown": [
-        "企業規模",
-        "產業別"
+        "企業規模"
       ]
     },
     "rulesConfidence": "auto",
@@ -2579,7 +2628,7 @@
     "checklist": [
       "詳閱「1140402協助產業提升競爭力布局海外市場計畫【個案補助】_申請須知.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-04D5EC2190",
@@ -2593,7 +2642,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -2632,7 +2681,7 @@
     "checklist": [
       "詳閱「申請須知_亞灣智慧網通國際拓點與服務應用示範研發計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-E3FD185D29",
@@ -2685,7 +2734,7 @@
     "checklist": [
       "詳閱「申請須知_化合物半導體關鍵材料推動計畫(第2期).pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-5039125670",
@@ -2699,7 +2748,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -2738,7 +2787,7 @@
     "checklist": [
       "詳閱「申請須知_智慧電動車輛整車自主生產能量補助計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-1624F35141",
@@ -2752,7 +2801,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -2775,15 +2824,16 @@
       "maxEmployees": null,
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
+      "allowedSectors": [
+        "manufacturing"
+      ],
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
       "mutexGroup": null,
       "unknown": [
-        "企業規模",
-        "產業別"
+        "企業規模"
       ]
     },
     "rulesConfidence": "auto",
@@ -2791,7 +2841,7 @@
     "checklist": [
       "詳閱「關鍵礦物應用高值化推動計畫_申請須知(第二次)V3_1150907.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-CFAFF7D716",
@@ -2805,7 +2855,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -2844,60 +2894,7 @@
     "checklist": [
       "詳閱「申請須知-電動商用車智慧運營驗證計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
-  },
-  {
-    "id": "AUTO-EA7F4E99A7",
-    "title": "高齡普惠科技研發與實證補助計畫",
-    "authority": "經濟部產業發展署",
-    "level": "central",
-    "levelLabel": "中央部會",
-    "category": "rd_innov",
-    "categoryLabel": "02 企業研發創新",
-    "shortHighlight": "高齡普惠科技研發與實證補助計畫",
-    "easyTag": "🆕 補助",
-    "resourceType": "補助",
-    "isNotice": true,
-    "maxSubsidyMan": null,
-    "perEmployeeCapMan": null,
-    "subsidyRatio": "依申請須知",
-    "difficulty": "請參閱申請須知",
-    "easeWeight": 0.5,
-    "deadline": "請見公告",
-    "deadlineDate": "",
-    "urgencyWeight": 5,
-    "isExpired": false,
-    "officialUrl": "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17269",
-    "secondaryUrl": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20542",
-    "attachments": [
-      {
-        "name": "申請須知_高齡普惠科技研發與實證補助計畫.pdf",
-        "url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20542"
-      }
-    ],
-    "rules": {
-      "smeOnly": false,
-      "largeOnly": false,
-      "maxEmployees": null,
-      "maxCapitalMan": null,
-      "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
-      "allowedCounties": [
-        "ALL"
-      ],
-      "mutexGroup": null,
-      "unknown": [
-        "企業規模",
-        "產業別"
-      ]
-    },
-    "rulesConfidence": "auto",
-    "mutualExclusionNote": "本筆由程式自動整理，申請資格與互斥規定請以官方申請須知為準。",
-    "checklist": [
-      "詳閱「申請須知_高齡普惠科技研發與實證補助計畫.pdf」"
-    ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-207EDA18D2",
@@ -2950,60 +2947,7 @@
     "checklist": [
       "詳閱「受國際情勢及關稅衝擊影響製造業最低工資補貼作業要點.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
-  },
-  {
-    "id": "AUTO-1F8FB1433B",
-    "title": "IDDI設計驅動產業創新補助",
-    "authority": "經濟部產業發展署",
-    "level": "central",
-    "levelLabel": "中央部會",
-    "category": "rd_innov",
-    "categoryLabel": "02 企業研發創新",
-    "shortHighlight": "IDDI設計驅動產業創新補助",
-    "easyTag": "🆕 補助",
-    "resourceType": "補助",
-    "isNotice": true,
-    "maxSubsidyMan": null,
-    "perEmployeeCapMan": null,
-    "subsidyRatio": "依申請須知",
-    "difficulty": "請參閱申請須知",
-    "easeWeight": 0.5,
-    "deadline": "請見公告",
-    "deadlineDate": "",
-    "urgencyWeight": 5,
-    "isExpired": false,
-    "officialUrl": "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17239",
-    "secondaryUrl": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20508",
-    "attachments": [
-      {
-        "name": "115年IDDI設計驅動產業創新補助申請須知.pdf",
-        "url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20508"
-      }
-    ],
-    "rules": {
-      "smeOnly": false,
-      "largeOnly": false,
-      "maxEmployees": null,
-      "maxCapitalMan": null,
-      "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
-      "allowedCounties": [
-        "ALL"
-      ],
-      "mutexGroup": null,
-      "unknown": [
-        "企業規模",
-        "產業別"
-      ]
-    },
-    "rulesConfidence": "auto",
-    "mutualExclusionNote": "本筆由程式自動整理，申請資格與互斥規定請以官方申請須知為準。",
-    "checklist": [
-      "詳閱「115年IDDI設計驅動產業創新補助申請須知.pdf」"
-    ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-2580F7D750",
@@ -3017,7 +2961,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3040,15 +2984,16 @@
       "maxEmployees": null,
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
+      "allowedSectors": [
+        "manufacturing"
+      ],
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
       "mutexGroup": null,
       "unknown": [
-        "企業規模",
-        "產業別"
+        "企業規模"
       ]
     },
     "rulesConfidence": "auto",
@@ -3056,60 +3001,7 @@
     "checklist": [
       "詳閱「115年度協助傳統產業技術開發計畫申請須知.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
-  },
-  {
-    "id": "AUTO-0ECBAD8790",
-    "title": "智慧石化安全升級補助計畫",
-    "authority": "經濟部產業發展署",
-    "level": "central",
-    "levelLabel": "中央部會",
-    "category": "other",
-    "categoryLabel": "其他資源",
-    "shortHighlight": "智慧石化安全升級補助計畫",
-    "easyTag": "🆕 補助",
-    "resourceType": "補助",
-    "isNotice": true,
-    "maxSubsidyMan": null,
-    "perEmployeeCapMan": null,
-    "subsidyRatio": "依申請須知",
-    "difficulty": "請參閱申請須知",
-    "easeWeight": 0.5,
-    "deadline": "請見公告",
-    "deadlineDate": "",
-    "urgencyWeight": 5,
-    "isExpired": false,
-    "officialUrl": "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17232",
-    "secondaryUrl": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20487",
-    "attachments": [
-      {
-        "name": "115年智慧石化安全升級補助計畫申請須知.pdf",
-        "url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20487"
-      }
-    ],
-    "rules": {
-      "smeOnly": false,
-      "largeOnly": false,
-      "maxEmployees": null,
-      "maxCapitalMan": null,
-      "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
-      "allowedCounties": [
-        "ALL"
-      ],
-      "mutexGroup": null,
-      "unknown": [
-        "企業規模",
-        "產業別"
-      ]
-    },
-    "rulesConfidence": "auto",
-    "mutualExclusionNote": "本筆由程式自動整理，申請資格與互斥規定請以官方申請須知為準。",
-    "checklist": [
-      "詳閱「115年智慧石化安全升級補助計畫申請須知.pdf」"
-    ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-26E42572DC",
@@ -3123,7 +3015,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3162,7 +3054,7 @@
     "checklist": [
       "詳閱「企業創投加速創新創業計畫_申請須知(全)0224v3.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4550E7BCDE",
@@ -3176,7 +3068,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3199,15 +3091,16 @@
       "maxEmployees": null,
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
+      "allowedSectors": [
+        "manufacturing"
+      ],
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
       "mutexGroup": null,
       "unknown": [
-        "企業規模",
-        "產業別"
+        "企業規模"
       ]
     },
     "rulesConfidence": "auto",
@@ -3215,7 +3108,7 @@
     "checklist": [
       "詳閱「申請須知_先進節能車輛國際拓展計畫-0611產創.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-53DCD329A8",
@@ -3229,7 +3122,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 3000,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3252,15 +3145,16 @@
       "maxEmployees": null,
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
+      "allowedSectors": [
+        "manufacturing"
+      ],
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
       "mutexGroup": null,
       "unknown": [
-        "企業規模",
-        "產業別"
+        "企業規模"
       ]
     },
     "rulesConfidence": "auto",
@@ -3268,60 +3162,7 @@
     "checklist": [
       "詳閱「申請須知_創投加速創新創業計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
-  },
-  {
-    "id": "AUTO-E9FDE69CC8",
-    "title": "半導體及矽光子用材料推動計畫",
-    "authority": "經濟部產業發展署",
-    "level": "central",
-    "levelLabel": "中央部會",
-    "category": "smart_mfg",
-    "categoryLabel": "04 智慧製造升級",
-    "shortHighlight": "半導體及矽光子用材料推動計畫",
-    "easyTag": "🆕 補助",
-    "resourceType": "補助",
-    "isNotice": true,
-    "maxSubsidyMan": null,
-    "perEmployeeCapMan": null,
-    "subsidyRatio": "依申請須知",
-    "difficulty": "請參閱申請須知",
-    "easeWeight": 0.5,
-    "deadline": "請見公告",
-    "deadlineDate": "",
-    "urgencyWeight": 5,
-    "isExpired": false,
-    "officialUrl": "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17223",
-    "secondaryUrl": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20478",
-    "attachments": [
-      {
-        "name": "申請須知-半導體及矽光子用材料推動計畫-1150514_1012.pdf",
-        "url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20478"
-      }
-    ],
-    "rules": {
-      "smeOnly": false,
-      "largeOnly": false,
-      "maxEmployees": null,
-      "maxCapitalMan": null,
-      "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
-      "allowedCounties": [
-        "ALL"
-      ],
-      "mutexGroup": null,
-      "unknown": [
-        "企業規模",
-        "產業別"
-      ]
-    },
-    "rulesConfidence": "auto",
-    "mutualExclusionNote": "本筆由程式自動整理，申請資格與互斥規定請以官方申請須知為準。",
-    "checklist": [
-      "詳閱「申請須知-半導體及矽光子用材料推動計畫-1150514_1012.pdf」"
-    ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-61C4EC9C3F",
@@ -3335,7 +3176,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 8000,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3374,7 +3215,7 @@
     "checklist": [
       "詳閱「申請須知_半導體設備產業供應鏈驗證計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-119A90FDEC",
@@ -3388,7 +3229,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3427,60 +3268,7 @@
     "checklist": [
       "詳閱「申請須知_國防需求產業化與創新鏈結推動計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
-  },
-  {
-    "id": "AUTO-861B9F0003",
-    "title": "在宅醫療科技實證推動計畫",
-    "authority": "經濟部產業發展署",
-    "level": "central",
-    "levelLabel": "中央部會",
-    "category": "other",
-    "categoryLabel": "其他資源",
-    "shortHighlight": "在宅醫療科技實證推動計畫",
-    "easyTag": "🆕 補助",
-    "resourceType": "補助",
-    "isNotice": true,
-    "maxSubsidyMan": null,
-    "perEmployeeCapMan": null,
-    "subsidyRatio": "依申請須知",
-    "difficulty": "請參閱申請須知",
-    "easeWeight": 0.5,
-    "deadline": "請見公告",
-    "deadlineDate": "",
-    "urgencyWeight": 5,
-    "isExpired": false,
-    "officialUrl": "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17222",
-    "secondaryUrl": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20477",
-    "attachments": [
-      {
-        "name": "申請須知_在宅醫療科技實證推動計畫_0429.pdf",
-        "url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20477"
-      }
-    ],
-    "rules": {
-      "smeOnly": false,
-      "largeOnly": false,
-      "maxEmployees": null,
-      "maxCapitalMan": null,
-      "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
-      "allowedCounties": [
-        "ALL"
-      ],
-      "mutexGroup": null,
-      "unknown": [
-        "企業規模",
-        "產業別"
-      ]
-    },
-    "rulesConfidence": "auto",
-    "mutualExclusionNote": "本筆由程式自動整理，申請資格與互斥規定請以官方申請須知為準。",
-    "checklist": [
-      "詳閱「申請須知_在宅醫療科技實證推動計畫_0429.pdf」"
-    ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-D7AB7C6360",
@@ -3494,7 +3282,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 1200,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3517,15 +3305,16 @@
       "maxEmployees": null,
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
+      "allowedSectors": [
+        "manufacturing"
+      ],
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
       "mutexGroup": null,
       "unknown": [
-        "企業規模",
-        "產業別"
+        "企業規模"
       ]
     },
     "rulesConfidence": "auto",
@@ -3533,7 +3322,7 @@
     "checklist": [
       "詳閱「申請須知_機器人產業零組件發展應用推動計畫1150226.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-EE90483DC1",
@@ -3547,7 +3336,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 3,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3586,7 +3375,7 @@
     "checklist": [
       "詳閱「申請須知-自適應衛星通訊酬載與多軌衛星地面終端開發補助計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-5F01B2B73A",
@@ -3639,60 +3428,7 @@
     "checklist": [
       "詳閱「申請須知_臺日關鍵優勢產業合作補助計畫_0415.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
-  },
-  {
-    "id": "AUTO-701F25D1F2",
-    "title": "臺法創新研發合作補助計畫",
-    "authority": "經濟部產業發展署",
-    "level": "central",
-    "levelLabel": "中央部會",
-    "category": "rd_innov",
-    "categoryLabel": "02 企業研發創新",
-    "shortHighlight": "臺法創新研發合作補助計畫",
-    "easyTag": "🆕 補助",
-    "resourceType": "補助",
-    "isNotice": true,
-    "maxSubsidyMan": null,
-    "perEmployeeCapMan": null,
-    "subsidyRatio": "依申請須知",
-    "difficulty": "請參閱申請須知",
-    "easeWeight": 0.5,
-    "deadline": "請見公告",
-    "deadlineDate": "",
-    "urgencyWeight": 5,
-    "isExpired": false,
-    "officialUrl": "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17221",
-    "secondaryUrl": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20476",
-    "attachments": [
-      {
-        "name": "申請須知全文(台法主題式)_1150430v1.pdf",
-        "url": "https://www.ida.gov.tw/ctlr?PRO=filepath.DownloadFile&f=executive&t=f&id=20476"
-      }
-    ],
-    "rules": {
-      "smeOnly": false,
-      "largeOnly": false,
-      "maxEmployees": null,
-      "maxCapitalMan": null,
-      "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
-      "allowedCounties": [
-        "ALL"
-      ],
-      "mutexGroup": null,
-      "unknown": [
-        "企業規模",
-        "產業別"
-      ]
-    },
-    "rulesConfidence": "auto",
-    "mutualExclusionNote": "本筆由程式自動整理，申請資格與互斥規定請以官方申請須知為準。",
-    "checklist": [
-      "詳閱「申請須知全文(台法主題式)_1150430v1.pdf」"
-    ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-E815E0B8D8",
@@ -3745,7 +3481,7 @@
     "checklist": [
       "詳閱「申請須知_臺荷創新研發合作補助計畫1150212.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-2BCAB9039B",
@@ -3759,7 +3495,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3798,7 +3534,7 @@
     "checklist": [
       "詳閱「申請須知_航太產業AERO輔導計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4CF6702468",
@@ -3812,7 +3548,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3835,15 +3571,16 @@
       "maxEmployees": null,
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
+      "allowedSectors": [
+        "manufacturing"
+      ],
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
       "mutexGroup": null,
       "unknown": [
-        "企業規模",
-        "產業別"
+        "企業規模"
       ]
     },
     "rulesConfidence": "auto",
@@ -3851,7 +3588,7 @@
     "checklist": [
       "詳閱「申請須知_製藥產業供應鏈韌性推動計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-43CCE2633A",
@@ -3865,7 +3602,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 1500,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3888,15 +3625,16 @@
       "maxEmployees": null,
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
-      "allowedSectors": null,
+      "allowedSectors": [
+        "manufacturing"
+      ],
       "requireFactoryReg": false,
       "allowedCounties": [
         "ALL"
       ],
       "mutexGroup": null,
       "unknown": [
-        "企業規模",
-        "產業別"
+        "企業規模"
       ]
     },
     "rulesConfidence": "auto",
@@ -3904,7 +3642,7 @@
     "checklist": [
       "詳閱「申請須知_製造業AI升級擴散與機器人關鍵感知模組整合研發計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-F44D373A3D",
@@ -3918,7 +3656,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3957,7 +3695,7 @@
     "checklist": [
       "詳閱「申請須知_軍民通用無人機能量籌建計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-93D23B5242",
@@ -3971,7 +3709,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -3994,15 +3732,16 @@
       "maxEmployees": null,
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
+      "allowedSectors": [
+        "manufacturing"
+      ],
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
       "mutexGroup": null,
       "unknown": [
-        "企業規模",
-        "產業別"
+        "企業規模"
       ]
     },
     "rulesConfidence": "auto",
@@ -4010,7 +3749,7 @@
     "checklist": [
       "詳閱「申請須知-(關鍵礦物主題式)改-1150122.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-B030DEB167",
@@ -4024,7 +3763,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -4063,7 +3802,7 @@
     "checklist": [
       "詳閱「申請須知_關鍵醫材國產量能自主整合補助計畫_1150615_1610.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-C65C15CA05",
@@ -4077,7 +3816,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": true,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -4095,28 +3834,27 @@
       }
     ],
     "rules": {
-      "smeOnly": false,
+      "smeOnly": true,
       "largeOnly": false,
       "maxEmployees": null,
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
-      "allowedSectors": null,
-      "requireFactoryReg": false,
+      "allowedSectors": [
+        "manufacturing"
+      ],
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
       "mutexGroup": null,
-      "unknown": [
-        "企業規模",
-        "產業別"
-      ]
+      "unknown": []
     },
     "rulesConfidence": "auto",
     "mutualExclusionNote": "本筆由程式自動整理，申請資格與互斥規定請以官方申請須知為準。",
     "checklist": [
       "詳閱「智慧機械-產業聚落供應鏈數位串流暨AI應用(主題式研發計畫)申請須知.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-7ADC3345ED",
@@ -4169,7 +3907,7 @@
     "checklist": [
       "詳閱「申請須知_驅動國內IC設計業者先進發展補助計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-8E562C599C",
@@ -4217,7 +3955,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-F98DDD4691",
@@ -4265,7 +4003,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-A24772BFAA",
@@ -4313,7 +4051,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-3412559BF6",
@@ -4361,7 +4099,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-503AE645AF",
@@ -4409,7 +4147,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-DEED66E8E2",
@@ -4457,7 +4195,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-C0A5AB3E7C",
@@ -4505,7 +4243,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-E9AB8C56D6",
@@ -4553,7 +4291,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-91F7070AA6",
@@ -4601,7 +4339,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-C68349D38F",
@@ -4649,7 +4387,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-3F706692B7",
@@ -4701,7 +4439,7 @@
     "checklist": [
       "詳閱「中小企業發展基金專案貸款.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-74E7D3159E",
@@ -4754,7 +4492,7 @@
     "checklist": [
       "詳閱「115年中小企業創新發展專案貸款計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-8B2F56DC67",
@@ -4806,7 +4544,7 @@
     "checklist": [
       "詳閱「中小企業創新研究獎.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-43F8E37F5C",
@@ -4868,7 +4606,7 @@
       "詳閱「1.中小企業加速投資行動方案.pdf」",
       "詳閱「2.中小企業加速投資貸款要點.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-A569660DA5",
@@ -4921,7 +4659,7 @@
     "checklist": [
       "詳閱「115年中小企業因應淨零碳趨勢提升綠色競爭力計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-9C3D828E67",
@@ -4974,7 +4712,7 @@
     "checklist": [
       "詳閱「115年中小企業循環共創計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-98FB09F839",
@@ -5026,7 +4764,7 @@
     "checklist": [
       "詳閱「強化縣市中小企業榮譽指導員(企業服務志工)功能計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-DE123B28E4",
@@ -5079,7 +4817,7 @@
     "checklist": [
       "詳閱「115年中小企業永續生態系計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-A6B5C29D47",
@@ -5131,7 +4869,7 @@
     "checklist": [
       "詳閱「中小企業災害復舊專案貸款.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-790B40DF2D",
@@ -5184,7 +4922,7 @@
     "checklist": [
       "詳閱「115年中小企業營運諮詢與貸款管理及輔導計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-3A56855ACB",
@@ -5236,7 +4974,7 @@
     "checklist": [
       "詳閱「中小企業網路大學校計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-141809574D",
@@ -5289,7 +5027,7 @@
     "checklist": [
       "詳閱「115年中小企業融資協處服務計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-46710C4828",
@@ -5342,7 +5080,7 @@
     "checklist": [
       "詳閱「115年中小微企業多元發展貸款服務計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-B5A2667660",
@@ -5394,7 +5132,7 @@
     "checklist": [
       "詳閱「中小微企業多元發展專案貸款.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-915CFC03DB",
@@ -5447,7 +5185,7 @@
     "checklist": [
       "詳閱「亞灣新創鏈結發展計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-F0D43CE31A",
@@ -5499,7 +5237,7 @@
     "checklist": [
       "詳閱「中小微企業AI創新應用輔導計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-662ECF6065",
@@ -5552,7 +5290,7 @@
     "checklist": [
       "詳閱「115年企業小頭家貸款計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-2B1D64ACBD",
@@ -5604,7 +5342,7 @@
     "checklist": [
       "詳閱「以數據驅動優化中小企業融資環境計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-2FBCA07FB7",
@@ -5657,7 +5395,7 @@
     "checklist": [
       "詳閱「115年促進社會創新合作計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-070E79D533",
@@ -5709,7 +5447,7 @@
     "checklist": [
       "詳閱「中小企業創新發展貸款.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-B6846DC089",
@@ -5762,7 +5500,7 @@
     "checklist": [
       "詳閱「115年加強投資中小企業實施方案投資服務計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4A0FBB35B3",
@@ -5814,7 +5552,7 @@
     "checklist": [
       "詳閱「中小及新創企業創育機構補助計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-8C045D978D",
@@ -5866,7 +5604,7 @@
     "checklist": [
       "詳閱「中小企業融資協處服務計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-27E81A56CF",
@@ -5919,7 +5657,7 @@
     "checklist": [
       "詳閱「女性創業飛雁計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-A2FC0CFB95",
@@ -5972,7 +5710,7 @@
     "checklist": [
       "詳閱「次世代產業新創淬鍊計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-D8ABDC4405",
@@ -6024,7 +5762,7 @@
     "checklist": [
       "詳閱「新創賦能中小企業升級轉型計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-6312898519",
@@ -6076,7 +5814,7 @@
     "checklist": [
       "詳閱「國家磐石獎.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-6D41F04964",
@@ -6128,7 +5866,7 @@
     "checklist": [
       "詳閱「女性創業菁英獎.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-D6C8C4A9F6",
@@ -6181,7 +5919,7 @@
     "checklist": [
       "詳閱「115年女性創業飛雁計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-EED7CD06D0",
@@ -6233,7 +5971,7 @@
     "checklist": [
       "詳閱「中小企業因應淨零碳趨勢提升綠色競爭力計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-1437165CEA",
@@ -6285,7 +6023,7 @@
     "checklist": [
       "詳閱「小巨人獎.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-B02BA64823",
@@ -6337,7 +6075,7 @@
     "checklist": [
       "詳閱「企業小頭家貸款.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-5BE140C9ED",
@@ -6389,7 +6127,7 @@
     "checklist": [
       "詳閱「推動中小企業創新經濟開拓市場計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-9370001568",
@@ -6442,7 +6180,7 @@
     "checklist": [
       "詳閱「115年強化中小企業財務能力與貸後管理輔導計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-ECCF2D4114",
@@ -6495,7 +6233,7 @@
     "checklist": [
       "詳閱「科技型新創企業財務決策導航計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-8C03575C9A",
@@ -6547,7 +6285,7 @@
     "checklist": [
       "詳閱「中小企業循環共創計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-3D6FEF0B00",
@@ -6599,7 +6337,7 @@
     "checklist": [
       "詳閱「提升中小企業智慧化經營效能計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-6E9A0786CB",
@@ -6651,7 +6389,7 @@
     "checklist": [
       "詳閱「強化中小企業財務能力計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-98DC36551E",
@@ -6703,7 +6441,7 @@
     "checklist": [
       "詳閱「小微企業區域數位加值與創新體驗計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-880A3C4474",
@@ -6755,7 +6493,7 @@
     "checklist": [
       "詳閱「新創事業獎.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-F09739DEB2",
@@ -6808,7 +6546,7 @@
     "checklist": [
       "詳閱「115年新創加速共創與國際鏈結發展計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-68F666C1C4",
@@ -6861,7 +6599,7 @@
     "checklist": [
       "詳閱「新設企業諮詢及業師輔導.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-400EEF8006",
@@ -6913,7 +6651,7 @@
     "checklist": [
       "詳閱「115年智慧雨林產業創生計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-F4782D1479",
@@ -6966,7 +6704,7 @@
     "checklist": [
       "詳閱「115年次世代產業新創企業發展計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-D215537537",
@@ -7019,7 +6757,7 @@
     "checklist": [
       "詳閱「促進社會創新合作計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-EBC121D34B",
@@ -7072,7 +6810,7 @@
     "checklist": [
       "詳閱「115年科技型新創企業財務決策導航計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-7B0056F830",
@@ -7125,7 +6863,7 @@
     "checklist": [
       "詳閱「115年臺灣創業服務發展計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-21DDC98233",
@@ -7178,7 +6916,7 @@
     "checklist": [
       "詳閱「新創資訊整合暨資金鏈結計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-26848B31FC",
@@ -7230,7 +6968,7 @@
     "checklist": [
       "詳閱「城鄉特色產業發展推動計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-555D7073BB",
@@ -7282,7 +7020,7 @@
     "checklist": [
       "詳閱「配合地方創生推動城鄉特色產業發展計畫.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4A68E9CC0C",
@@ -7334,7 +7072,7 @@
     "checklist": [
       "詳閱「國發基金加強投資中小企業實施方案.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-0DAC94E904",
@@ -7387,7 +7125,7 @@
     "checklist": [
       "詳閱「金書獎.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-BFB874517B",
@@ -7439,7 +7177,7 @@
     "checklist": [
       "詳閱「青年創業貸款.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-C079E21512",
@@ -7491,7 +7229,7 @@
     "checklist": [
       "詳閱「馬上辦服務中心懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-BEC6666147",
@@ -7544,7 +7282,7 @@
     "checklist": [
       "詳閱「115年南部商業服務業經營精進計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-9B17B767F9",
@@ -7596,7 +7334,7 @@
     "checklist": [
       "詳閱「115年推動商業服務業品牌價值創新成長計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-E4E8DAD71E",
@@ -7650,7 +7388,7 @@
     "checklist": [
       "詳閱「115年推動餐飲服務業優質成長暨國際推廣計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-62C46C2733",
@@ -7702,7 +7440,7 @@
     "checklist": [
       "詳閱「115年數位商圈應用能力提升計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-479996766F",
@@ -7754,7 +7492,7 @@
     "checklist": [
       "詳閱「115年星光好市加倍躍升計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-67A3035612",
@@ -7806,7 +7544,7 @@
     "checklist": [
       "詳閱「115年服務業深度節能輔導計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-F56400C1D8",
@@ -7860,7 +7598,7 @@
     "checklist": [
       "詳閱「115年生活服務業創新成長計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-787DFFB55C",
@@ -7913,7 +7651,7 @@
     "checklist": [
       "詳閱「115年糕餅業創新永續發展計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-9CEDA09C0E",
@@ -7965,7 +7703,7 @@
     "checklist": [
       "詳閱「115年老店新力創生計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-A8043E75F2",
@@ -7979,7 +7717,7 @@
     "easyTag": "🧭 輔導資源",
     "resourceType": "輔導",
     "isNotice": false,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 50,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -8017,7 +7755,7 @@
     "checklist": [
       "詳閱「115年連鎖加盟國際創價成長計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-6833B68891",
@@ -8069,7 +7807,7 @@
     "checklist": [
       "詳閱「115年推動國際會議及展覽在臺辦理補助計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4FFE97139F",
@@ -8122,7 +7860,7 @@
     "checklist": [
       "詳閱「115年推廣貿易工作-商情資訊服務計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-0732C6C16D",
@@ -8175,7 +7913,7 @@
     "checklist": [
       "詳閱「115年推廣貿易工作-國際市場開發計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-3D7676E66A",
@@ -8228,7 +7966,7 @@
     "checklist": [
       "詳閱「115年推廣貿易工作-海外據點服務計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4274D2E509",
@@ -8280,7 +8018,7 @@
     "checklist": [
       "詳閱「115年提升臺灣產業國際形象計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-50F0CD9AD9",
@@ -8332,7 +8070,7 @@
     "checklist": [
       "詳閱「115年新興市場領航計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-841D164841",
@@ -8384,7 +8122,7 @@
     "checklist": [
       "詳閱「115年紡織品整合行銷與商機開發計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4CFEDF990E",
@@ -8437,7 +8175,7 @@
     "checklist": [
       "詳閱「115年補助公司或商號參加海外國際展覽計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-ADF87DCF38",
@@ -8492,7 +8230,7 @@
     "checklist": [
       "詳閱「115年輔導減碳企業提升出口能量計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-2163A745C2",
@@ -8544,7 +8282,7 @@
     "checklist": [
       "詳閱「115年智慧財產專業人員培訓計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-DAE42F0422",
@@ -8596,7 +8334,7 @@
     "checklist": [
       "詳閱「115年團體推動標準化活動補助專案計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-33322A5FF8",
@@ -8644,7 +8382,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-920400E85B",
@@ -8691,7 +8429,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-E3876C8866",
@@ -8739,7 +8477,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-2203AFC060",
@@ -8787,7 +8525,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-D9089E6651",
@@ -8836,7 +8574,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-AE6F340A5D",
@@ -8884,7 +8622,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-935B8815FF",
@@ -8932,7 +8670,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-7809CFA711",
@@ -8980,7 +8718,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-975A233A61",
@@ -9028,7 +8766,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4385D9F082",
@@ -9076,7 +8814,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-21539B5C26",
@@ -9124,7 +8862,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-9357ACF106",
@@ -9172,7 +8910,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-F13F9A36DC",
@@ -9225,7 +8963,7 @@
     "checklist": [
       "詳閱「115年智慧科技驅動製造體系升級計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-6FE1EBE462",
@@ -9273,7 +9011,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4A255CC78D",
@@ -9321,7 +9059,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-D4336EB1C0",
@@ -9369,7 +9107,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4ADD984E8B",
@@ -9417,7 +9155,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-9AD9C41948",
@@ -9465,7 +9203,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-7606E0C933",
@@ -9513,7 +9251,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-309E6AA630",
@@ -9561,7 +9299,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-111AEA2AB2",
@@ -9609,7 +9347,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-04DA358EA6",
@@ -9657,7 +9395,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-0C1793BE8A",
@@ -9705,7 +9443,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-08C818473A",
@@ -9753,7 +9491,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-6D63B399A1",
@@ -9801,7 +9539,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-5E6EAA5FB2",
@@ -9849,7 +9587,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-D686A299DE",
@@ -9897,7 +9635,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-DBE2F69944",
@@ -9945,7 +9683,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-84513D1E8B",
@@ -9993,7 +9731,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-7EF86EBB6E",
@@ -10041,7 +9779,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-C1AAB8E7EC",
@@ -10089,7 +9827,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-3A393C983D",
@@ -10137,7 +9875,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-4F310B481A",
@@ -10185,7 +9923,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-89D25FE108",
@@ -10233,7 +9971,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-1152F8CAEA",
@@ -10281,7 +10019,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-253A48971A",
@@ -10329,7 +10067,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-93210116D9",
@@ -10381,7 +10119,7 @@
     "checklist": [
       "詳閱「115年創新醫療產品市場准入價值推升計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-64195BC62B",
@@ -10433,7 +10171,7 @@
     "checklist": [
       "詳閱「115年化粧品製造業數位轉型應用加值計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-412EE55C82",
@@ -10473,7 +10211,7 @@
       "allowedSectors": [
         "manufacturing"
       ],
-      "requireFactoryReg": false,
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
@@ -10485,7 +10223,7 @@
     "checklist": [
       "詳閱「115年印刷科技跨域創新推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-358F62A4C4",
@@ -10537,7 +10275,7 @@
     "checklist": [
       "詳閱「115年在宅醫療科技產業優化普及推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-2409341D0E",
@@ -10589,7 +10327,7 @@
     "checklist": [
       "詳閱「115年塑橡膠製造業數位轉型應用加值計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-377C44BDFB",
@@ -10629,7 +10367,7 @@
       "allowedSectors": [
         "manufacturing"
       ],
-      "requireFactoryReg": false,
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
@@ -10641,7 +10379,7 @@
     "checklist": [
       "詳閱「115年應用數據驅動食品產業智慧化管理計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:52"
   },
   {
     "id": "AUTO-5617ED34DD",
@@ -10693,7 +10431,7 @@
     "checklist": [
       "詳閱「115年成衣及服飾品產業價值鏈智慧推升計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-BC38AF963D",
@@ -10746,7 +10484,7 @@
     "checklist": [
       "詳閱「115年戶外休閒紡織製造業數位轉型應用加值計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-E92A2E0805",
@@ -10798,7 +10536,7 @@
     "checklist": [
       "詳閱「115年新興生醫產業發展與國際化推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-319CA7B652",
@@ -10838,7 +10576,7 @@
       "allowedSectors": [
         "manufacturing"
       ],
-      "requireFactoryReg": false,
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
@@ -10852,7 +10590,7 @@
     "checklist": [
       "詳閱「115年次世代高分子材料應用與推廣計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-F2730CBE67",
@@ -10907,7 +10645,7 @@
     "checklist": [
       "詳閱「115年民生產業轉型加值計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-AFE2E17EB9",
@@ -10959,7 +10697,7 @@
     "checklist": [
       "詳閱「115年民生製品產業-塑膠與生醫製品低碳轉型推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-91F0CDEA08",
@@ -11011,7 +10749,7 @@
     "checklist": [
       "詳閱「115年水泥與建材產業低碳轉型計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-D7DD2AD99B",
@@ -11063,7 +10801,7 @@
     "checklist": [
       "詳閱「115年石化產業低碳轉型推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-C485DE2C0E",
@@ -11115,7 +10853,7 @@
     "checklist": [
       "詳閱「115年矽半導體製程材料技術推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-0793344265",
@@ -11167,7 +10905,7 @@
     "checklist": [
       "詳閱「115年綠色功能性化學品產業推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-CD8A259348",
@@ -11219,7 +10957,7 @@
     "checklist": [
       "詳閱「115年造紙產業鏈低碳轉型計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-839960AA53",
@@ -11272,7 +11010,7 @@
     "checklist": [
       "詳閱「115年醫材產業創新轉型與市場拓展計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-1C6AF9C05B",
@@ -11286,7 +11024,7 @@
     "easyTag": "🧭 輔導資源",
     "resourceType": "輔導",
     "isNotice": false,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 200,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -11324,7 +11062,7 @@
     "checklist": [
       "詳閱「115年醫療器材產業發展與跨域整合推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-B65FF50793",
@@ -11376,7 +11114,7 @@
     "checklist": [
       "詳閱「115年關鍵醫材供應鏈整備計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-E93DFD0BC3",
@@ -11428,7 +11166,7 @@
     "checklist": [
       "詳閱「115年鞋類及袋包產業智慧化推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-1AE77EF7BA",
@@ -11480,7 +11218,7 @@
     "checklist": [
       "詳閱「115年食品產業競爭力強化與國際接軌推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-1F631CB921",
@@ -11518,10 +11256,9 @@
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
       "allowedSectors": [
-        "manufacturing",
-        "service"
+        "manufacturing"
       ],
-      "requireFactoryReg": false,
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
@@ -11533,7 +11270,7 @@
     "checklist": [
       "詳閱「115年食品製造業數位轉型應用加值計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-46DEBBAB95",
@@ -11585,7 +11322,7 @@
     "checklist": [
       "詳閱「115年高值藥品發展與新製程技術拓展計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-A7DFF59BA6",
@@ -11637,7 +11374,7 @@
     "checklist": [
       "詳閱「115年高分子新材料創新應用與產業化推動鏈結計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-612FF2856D",
@@ -11689,7 +11426,7 @@
     "checklist": [
       "詳閱「115年高階電子零組件用關鍵材料推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-D5835E0B29",
@@ -11742,7 +11479,7 @@
     "checklist": [
       "詳閱「115年高齡科技產業普惠加值與跨域合作推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-C629AE0CF0",
@@ -11795,7 +11532,7 @@
     "checklist": [
       "詳閱「115年循環材料智慧驗證示範推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-C5629202DA",
@@ -11848,7 +11585,7 @@
     "checklist": [
       "詳閱「115年循環經濟推動與創新管理計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-91F75F02E7",
@@ -11901,7 +11638,7 @@
     "checklist": [
       "詳閱「115年智慧石化永續發展計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-D2CD60CD6B",
@@ -11953,7 +11690,7 @@
     "checklist": [
       "詳閱「115年綠色工廠推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-DF8A2FD279",
@@ -12005,7 +11742,7 @@
     "checklist": [
       "詳閱「115年製造部門淨零轉型推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-0ABB487656",
@@ -12019,7 +11756,7 @@
     "easyTag": "🎓 人才培訓",
     "resourceType": "人才培訓",
     "isNotice": false,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 100,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -12058,7 +11795,59 @@
     "checklist": [
       "詳閱「115年產業專業人才培訓相關計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
+  },
+  {
+    "id": "AUTO-EB882AE6DB",
+    "title": "IDDI設計驅動產業創新補助",
+    "authority": "經濟部產業發展署知識經濟產業組",
+    "level": "central",
+    "levelLabel": "中央部會",
+    "category": "rd_innov",
+    "categoryLabel": "02 企業研發創新",
+    "shortHighlight": "計畫簡介 IDDI 以「設計業」與「製造業」為對象，規劃「設計服務能量提升」及「設計導入創新加值」兩項補助類別。目的為推動其運用設計驅動創新及升級轉型，進而設計發展出創新商品或服務，以及新的商業模式，藉此提升企業設計位階與設計創新能量，提高…",
+    "easyTag": "🆕 補助",
+    "resourceType": "補助",
+    "isNotice": false,
+    "maxSubsidyMan": 400,
+    "perEmployeeCapMan": null,
+    "subsidyRatio": "依申請須知",
+    "difficulty": "請參閱申請須知",
+    "easeWeight": 0.5,
+    "deadline": "115年2月13日截止",
+    "deadlineDate": "2026-02-13",
+    "urgencyWeight": 1,
+    "isExpired": true,
+    "officialUrl": "https://assist.nat.gov.tw/wSite/ct?xItem=289515&ctNode=150&mp=2",
+    "secondaryUrl": "https://assist.nat.gov.tw/wSite/DownloadFile?type=attach&file=f1767593249698.pdf&realname=115%E5%B9%B4IDDI%E8%A8%AD%E8%A8%88%E9%A9%85%E5%8B%95%E7%94%A2%E6%A5%AD%E5%89%B5%E6%96%B0%E8%A3%9C%E5%8A%A9%E8%A8%88%E7%95%AB%E6%87%B6%E4%BA%BA%E5%8C%85.pdf",
+    "attachments": [
+      {
+        "name": "115年IDDI設計驅動產業創新補助計畫懶人包.pdf",
+        "url": "https://assist.nat.gov.tw/wSite/DownloadFile?type=attach&file=f1767593249698.pdf&realname=115%E5%B9%B4IDDI%E8%A8%AD%E8%A8%88%E9%A9%85%E5%8B%95%E7%94%A2%E6%A5%AD%E5%89%B5%E6%96%B0%E8%A3%9C%E5%8A%A9%E8%A8%88%E7%95%AB%E6%87%B6%E4%BA%BA%E5%8C%85.pdf"
+      }
+    ],
+    "rules": {
+      "smeOnly": false,
+      "largeOnly": false,
+      "maxEmployees": null,
+      "maxCapitalMan": null,
+      "allowedOrgTypes": null,
+      "allowedSectors": [
+        "manufacturing"
+      ],
+      "requireFactoryReg": true,
+      "allowedCounties": [
+        "ALL"
+      ],
+      "mutexGroup": null,
+      "unknown": []
+    },
+    "rulesConfidence": "auto",
+    "mutualExclusionNote": "本筆由程式自動整理，申請資格與互斥規定請以官方申請須知為準。",
+    "checklist": [
+      "詳閱「115年IDDI設計驅動產業創新補助計畫懶人包.pdf」"
+    ],
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-ADF8323A0B",
@@ -12112,7 +11901,7 @@
     "checklist": [
       "詳閱「115年協助傳統產業技術開發計畫(CITD)懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-353D13CAE7",
@@ -12164,7 +11953,7 @@
     "checklist": [
       "詳閱「115年台灣製產品價值優化及推廣計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-E5784B50EA",
@@ -12217,7 +12006,7 @@
     "checklist": [
       "詳閱「115年強化企業智慧財產經營管理計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-195C8013CE",
@@ -12255,10 +12044,9 @@
       "maxCapitalMan": null,
       "allowedOrgTypes": null,
       "allowedSectors": [
-        "manufacturing",
-        "service"
+        "manufacturing"
       ],
-      "requireFactoryReg": false,
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
@@ -12270,7 +12058,7 @@
     "checklist": [
       "詳閱「115年數據驅動製造業研發創新計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-F3D40648B3",
@@ -12325,7 +12113,7 @@
     "checklist": [
       "詳閱「115年智慧機械-產業聚落供應鏈數位串流暨AI應用計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-BA34568BE0",
@@ -12380,7 +12168,7 @@
     "checklist": [
       "詳閱「115年智慧財產價值展翼計畫(VAIP)懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-67B8619A62",
@@ -12432,7 +12220,7 @@
     "checklist": [
       "詳閱「115年儲能系統與設備產業輔導推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-12464115F3",
@@ -12472,7 +12260,7 @@
       "allowedSectors": [
         "manufacturing"
       ],
-      "requireFactoryReg": false,
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
@@ -12484,7 +12272,7 @@
     "checklist": [
       "詳閱「115年工具機產業轉型暨跨業整合計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-36C5A60665",
@@ -12503,10 +12291,10 @@
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
     "easeWeight": 0.5,
-    "deadline": "請見官方網頁",
-    "deadlineDate": "",
-    "urgencyWeight": 5,
-    "isExpired": false,
+    "deadline": "115年1月9日截止",
+    "deadlineDate": "2026-01-09",
+    "urgencyWeight": 1,
+    "isExpired": true,
     "officialUrl": "https://assist.nat.gov.tw/wSite/ct?xItem=289504&ctNode=150&mp=2",
     "secondaryUrl": "https://assist.nat.gov.tw/wSite/DownloadFile?type=attach&file=f1790735433331.pdf&realname=115%E5%B9%B4%E6%89%A3%E5%8B%95%E6%97%8B%E4%BB%B6%E5%89%B5%E6%96%B0%E8%A8%88%E7%95%AB%E6%87%B6%E4%BA%BA%E5%8C%85.pdf",
     "attachments": [
@@ -12536,7 +12324,7 @@
     "checklist": [
       "詳閱「115年扣動旋件創新計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-6183F90123",
@@ -12588,7 +12376,7 @@
     "checklist": [
       "詳閱「115年推動自行車產業淨零碳排及產品創新加值計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-BD15789E0E",
@@ -12640,7 +12428,7 @@
     "checklist": [
       "詳閱「115年數位管理共好加值計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-CECDF1192B",
@@ -12680,7 +12468,7 @@
       "allowedSectors": [
         "manufacturing"
       ],
-      "requireFactoryReg": false,
+      "requireFactoryReg": true,
       "allowedCounties": [
         "ALL"
       ],
@@ -12692,7 +12480,7 @@
     "checklist": [
       "詳閱「115年智慧機械產業智慧升級與國際鏈結計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-BE7437E0BE",
@@ -12746,7 +12534,7 @@
     "checklist": [
       "詳閱「115年智慧科技應用計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-C65C6BBC80",
@@ -12800,7 +12588,7 @@
     "checklist": [
       "詳閱「115年智慧製造設備推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-7A930DBB80",
@@ -12852,7 +12640,7 @@
     "checklist": [
       "詳閱「115年智慧電動車輛產業輔導推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-6C648E7158",
@@ -12904,7 +12692,7 @@
     "checklist": [
       "詳閱「115年模具製造應用轉型升級計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-1A1016576C",
@@ -12956,7 +12744,7 @@
     "checklist": [
       "詳閱「115年機電產業智慧製造升級計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-215D39C863",
@@ -13008,7 +12796,7 @@
     "checklist": [
       "詳閱「115年民用航空船舶及軌道車輛產業推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-453D8A0A8E",
@@ -13060,7 +12848,7 @@
     "checklist": [
       "詳閱「115年產業經營升級加值計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-8B153EAB8E",
@@ -13112,7 +12900,7 @@
     "checklist": [
       "詳閱「115年綠金產業閃耀加值計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-5379ACF3D9",
@@ -13164,7 +12952,7 @@
     "checklist": [
       "詳閱「115年車輛產業轉型暨國際競爭力推升計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-398BF39A94",
@@ -13216,7 +13004,7 @@
     "checklist": [
       "詳閱「115年運具產業AI製造技術推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-35178246ED",
@@ -13268,7 +13056,7 @@
     "checklist": [
       "詳閱「115年運輸工具製造業因應國際供應鏈淨零碳排輔導計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-E8024DAF36",
@@ -13320,7 +13108,7 @@
     "checklist": [
       "詳閱「115年金屬機電產業製造轉型升級推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-59A3DC9682",
@@ -13334,7 +13122,7 @@
     "easyTag": "🧭 輔導資源",
     "resourceType": "輔導",
     "isNotice": false,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 30,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -13372,7 +13160,7 @@
     "checklist": [
       "詳閱「115年電動商用車示範暨關鍵系統低碳化推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-C41487255B",
@@ -13424,7 +13212,7 @@
     "checklist": [
       "詳閱「115年電子暨半導體設備標竿計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-6FF191D336",
@@ -13477,7 +13265,7 @@
     "checklist": [
       "詳閱「115年智慧模組高值應用場域實證計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-7D7A57516F",
@@ -13529,7 +13317,7 @@
     "checklist": [
       "詳閱「115年智慧電子晶片發展計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-C86553E36F",
@@ -13581,7 +13369,7 @@
     "checklist": [
       "詳閱「115年智慧電子產業發展推動計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-F140E71C4C",
@@ -13633,7 +13421,7 @@
     "checklist": [
       "詳閱「115年中小能源用戶節能診斷服務計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-6A06DEC4D5",
@@ -13647,7 +13435,7 @@
     "easyTag": "🆕 補助",
     "resourceType": "補助",
     "isNotice": false,
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 10000,
     "perEmployeeCapMan": null,
     "subsidyRatio": "依申請須知",
     "difficulty": "請參閱申請須知",
@@ -13685,7 +13473,7 @@
     "checklist": [
       "詳閱「115年地熱能發電示範獎勵計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-21FCCD733F",
@@ -13737,7 +13525,7 @@
     "checklist": [
       "詳閱「115年廢熱與廢冷回收技術示範應用專案補助計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-7023A68A6B",
@@ -13785,7 +13573,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-B5DBDFF7A6",
@@ -13837,7 +13625,7 @@
     "checklist": [
       "詳閱「115年節能績效保證專案示範推廣補助計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-3CBE355A68",
@@ -13885,7 +13673,7 @@
     "checklist": [
       "詳閱官方公告與申請須知"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-8465900D83",
@@ -13937,7 +13725,7 @@
     "checklist": [
       "詳閱「115年經濟部定置型燃料電池發電系統設置補助作業計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-234ED9EF12",
@@ -13989,7 +13777,7 @@
     "checklist": [
       "詳閱「115年經濟部能源署業界能專計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-EB5D35D844",
@@ -14041,7 +13829,7 @@
     "checklist": [
       "詳閱「115年經濟部能源署節能標章計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-63142E7683",
@@ -14093,7 +13881,7 @@
     "checklist": [
       "詳閱「115年能源大用戶節能技術輔導計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   },
   {
     "id": "AUTO-455DF5FC5B",
@@ -14145,6 +13933,6 @@
     "checklist": [
       "詳閱「115年能源管理專業人才培訓推廣計畫懶人包.pdf」"
     ],
-    "lastVerifiedAt": "2026-12-07 17:22:43"
+    "lastVerifiedAt": "2026-12-07 21:25:53"
   }
 ]
