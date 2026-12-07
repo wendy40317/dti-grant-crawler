@@ -58,6 +58,16 @@ python crawler.py --only 產發署     # 只跑特定來源
   type=page 單一介紹頁（國科會、國發會地方創生、產業技術司科專、文策院、商發署 SIIR 等、數產署四個輔導頁、勞發署產投、產業競爭力輔導團），title 寫在 sources.json。
   content_hash 不含聯絡人／電話／頁面更新日期，Email 會還原 Cloudflare 加密。
 
+- 補助媒合網站（2026-12-07）：Frank 要「企業填資本額／人數／產業／有無工廠，篩出適合的補助」，放在數位轉型學院官網。
+  介面用使用者自己做的範例（原本放在別人的 kerokerolab/dti-grant-matcher，已搬進本專案，不再使用 kerokerolab）：
+  docs/index.html = 媒合網站首頁（統編查詢、三問快篩、預估入袋、自動防雷攔截），開啟時讀 docs/grants_rules.json；docs/companies_db.json 是統編快取。
+  docs/list.html = 補助公告總覽（build_public.py + public_template.html）。
+  matcher/grants_rules_base.json = 人工寫好條件的補助（原本 48 筆），每月用審核頁（site_sync.py review/apply）更新截止日等。
+  matcher_sync.py：base 原封不動 + 爬蟲資料（rules.py 判斷條件，rulesConfidence=auto，id 以 AUTO- 開頭，rules.unknown 列出判斷不出來的條件）→ docs/grants_rules.json。
+  名稱含創育機構、公協會、活絡商圈、市集、社區、學界／法人科專、產學合作研究的不加入（不是給一般企業）。
+  docs/index.html 有改：evaluateGrant 多了 largeOnly、maxCapitalMan；auto 的資源顯示在「更多可能符合的資源」區（預設只顯示補助，可切換類型），不進主要結果與預估入袋金額。
+  rules_confirmed.json（網址為 key）可人工覆寫程式判斷的條件。
+
 ## 待辦
 - 驗證商發署 publicList/2 公告抓取（剛修正網址）
 - 截止日多在申請須知 PDF 裡，之後可考慮讀 PDF 文字（需安裝 pypdf）

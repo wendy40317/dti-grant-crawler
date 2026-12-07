@@ -58,6 +58,9 @@
   h2 { font-size: 17px; margin: 22px 0 10px; }
   .empty { color: var(--muted); padding: 20px 0; text-align: center; }
   .foot { color: var(--muted); font-size: 13px; margin-top: 28px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .matchlink { display: block; background: var(--accent-soft); color: var(--accent); border-radius: 12px; padding: 12px 16px;
+               margin: -8px 0 20px; text-decoration: none; font-weight: 700; }
+  .matchlink:hover { text-decoration: underline; }
   .more { display: block; margin: 14px auto 0; border: 1px solid var(--line); background: var(--card); color: var(--ink);
           padding: 8px 18px; border-radius: 999px; font: inherit; cursor: pointer; }
 </style>
@@ -67,6 +70,7 @@
   <h1>政府補助資訊整理</h1>
   <p class="sub" id="sub"></p>
   <div class="stats" id="stats"></div>
+  <a class="matchlink" href="./">想知道貴公司可以申請哪些？輸入統編或填資本額、人數、產業，馬上篩選 →</a>
   <div class="tabs">
     <button class="tab on" data-tab="notices">補助公告</button>
     <button class="tab" data-tab="programs">輔導與補助計畫總覽</button>
@@ -102,6 +106,10 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;
 const roc = iso => { if (!iso) return ""; const [y, m, d] = iso.split("-"); return `${+y - 1911}/${+m}/${+d}`; };
 const status = s => s === "受理中" ? ["受理中", "b-open"] : (s === "已截止" ? ["已截止", "b-closed"] : ["詳見公告", "b-see"]);
 
+// 狀態是爬蟲執行當天判斷的；打開網頁時如果截止日已經過了，就改成已截止
+const pad = n => String(n).padStart(2, "0"), _d = new Date();
+const TODAY = `${_d.getFullYear()}-${pad(_d.getMonth() + 1)}-${pad(_d.getDate())}`;
+DATA.notices.forEach(n => { if (n.deadline && n.deadline < TODAY) n.status = "已截止"; });
 const N = DATA.notices, P = DATA.programs;
 document.getElementById("sub").textContent = `資料更新：${DATA.updated}｜來源：中央部會與地方政府共 ${DATA.sourceCount} 個網頁`;
 const openCount = N.filter(n => n.status === "受理中").length;

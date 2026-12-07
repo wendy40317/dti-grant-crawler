@@ -1,5 +1,5 @@
 {
-  "_說明": "要抓的網站清單。新增來源時，照下面格式加一筆即可。type 決定用哪一種方式解析：sme_list = 中企署列表頁、ida_list = 產發署列表頁、program_list = 其他機關的計畫列表（用 item_pattern 指定連結格式）。 notice_list = 補助公告列表；item_pattern 是公告連結的格式、title_filter 只收標題符合的、title_exclude 排除標題符合的、max_pages 最多翻幾頁。每年 1 月要把產發署的年度公告 cate 換成新年度（116年度的 cate 代碼看產發署網站）。 assist_table = 產業競爭力發展中心輔導資源總表（表格已分好推動類型、對象、產業）。page = 單一計畫介紹頁，title 是要顯示的計畫名稱。",
+  "_說明": "要抓的網站清單。新增來源時，照下面格式加一筆即可。type 決定用哪一種方式解析：sme_list = 中企署列表頁、ida_list = 產發署列表頁、program_list = 其他機關的計畫列表（用 item_pattern 指定連結格式）。 notice_list = 補助公告列表；item_pattern 是公告連結的格式、title_filter 只收標題符合的、title_exclude 排除標題符合的、max_pages 最多翻幾頁。每年 1 月要把產發署的年度公告 cate 換成新年度（116年度的 cate 代碼看產發署網站）。 assist_table = 產業競爭力發展中心輔導資源總表（表格已分好推動類型、對象、產業）。page = 單一計畫介紹頁，title 是要顯示的計畫名稱。 link = 網站擋程式或內容要開瀏覽器才看得到，不抓網頁，直接用 title 和 desc 顯示在公開網頁。",
   "sources": [
     {
       "name": "中企署-數位轉型",
@@ -234,87 +234,99 @@
     },
     {
       "name": "國科會-產學合作研究計畫",
-      "type": "page",
+      "type": "link",
       "authority": "國家科學技術委員會",
       "title": "產學合作研究計畫（一般產學）",
-      "url": "https://www.nstc.gov.tw/spu/ch/list/03dbe285-8784-4be5-a5c9-1520f63676f5"
+      "url": "https://www.nstc.gov.tw/spu/ch/list/03dbe285-8784-4be5-a5c9-1520f63676f5",
+      "desc": "國科會補助大專校院教師與企業共同進行研究，合作企業需提供配合款。"
     },
     {
       "name": "國發會-地方創生資源",
-      "type": "page",
+      "type": "link",
       "authority": "國家發展委員會",
       "title": "地方創生資源",
-      "url": "https://www.twrr.ndc.gov.tw/"
+      "url": "https://www.twrr.ndc.gov.tw/",
+      "desc": "國發會地方創生資源整合平台，彙整各部會地方創生相關的補助與輔導資源。"
     },
     {
       "name": "產業技術司-業界科專",
-      "type": "page",
+      "type": "link",
       "authority": "經濟部產業技術司",
       "title": "業界科技專案",
-      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=13392"
+      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=13392",
+      "desc": "經濟部補助企業投入產業技術研發的科技專案。"
     },
     {
       "name": "產業技術司-學界科專",
-      "type": "page",
+      "type": "link",
       "authority": "經濟部產業技術司",
       "title": "學界科技專案",
-      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=13394"
+      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=13394",
+      "desc": "經濟部補助大專校院進行產業前瞻技術研發的科技專案。"
     },
     {
       "name": "產業技術司-法人科專",
-      "type": "page",
+      "type": "link",
       "authority": "經濟部產業技術司",
       "title": "法人科技專案",
-      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=13395"
+      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=13395",
+      "desc": "經濟部委託研究法人進行產業技術研發，研發成果可技術移轉給企業。"
     },
     {
       "name": "產業技術司-科專新創",
-      "type": "page",
+      "type": "link",
       "authority": "經濟部產業技術司",
       "title": "科專新創",
-      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=32501"
+      "url": "https://www.moea.gov.tw/Mns/doit/content/Content.aspx?menu_id=32501",
+      "desc": "協助科技專案研發成果衍生新創事業的相關措施。"
     },
     {
       "name": "文策院-投資服務",
-      "type": "page",
+      "type": "link",
       "authority": "文化部文化內容策進院",
       "title": "文化內容投資服務",
-      "url": "https://taicca.tw/funds/investment_service/introduction"
+      "url": "https://taicca.tw/funds/investment_service/introduction",
+      "desc": "文策院針對文化內容產業的投資服務。"
     },
     {
       "name": "文策院-融資服務",
-      "type": "page",
+      "type": "link",
       "authority": "文化部文化內容策進院",
       "title": "文化內容融資服務",
-      "url": "https://taicca.tw/funds/financing_service/introduction"
+      "url": "https://taicca.tw/funds/financing_service/introduction",
+      "desc": "文策院協助文化內容產業取得融資的服務。"
     },
     {
       "name": "文策院-支持方案",
-      "type": "page",
+      "type": "link",
       "authority": "文化部文化內容策進院",
       "title": "文化內容支持方案",
-      "url": "https://taicca.tw/funds/support_plan/introduction"
+      "url": "https://taicca.tw/funds/support_plan/introduction",
+      "desc": "文策院對文化內容產業的補助與支持方案。"
     },
     {
       "name": "商發署-服務業創新研發計畫",
-      "type": "page",
+      "type": "link",
       "authority": "經濟部商業發展署",
       "title": "服務業創新研發計畫（SIIR）",
-      "url": "https://gcis.nat.gov.tw/neo-s/Web/InnovationResource.aspx"
+      "url": "https://gcis.nat.gov.tw/neo-s/Web/InnovationResource.aspx",
+      "desc": "商發署補助服務業進行創新研發，例如開發新服務或新營運模式。"
     },
     {
       "name": "商發署-商業服務智慧轉型專區",
-      "type": "page",
+      "type": "link",
       "authority": "經濟部商業發展署",
       "title": "商業服務業智慧轉型專區",
-      "url": "https://www.smebiz.org.tw/project-tenacity_shop.php"
+      "url": "https://www.smebiz.org.tw/project-tenacity_shop.php",
+      "desc": "商發署「提升商業服務業營運效能強化韌性計畫」專區，包含單店導入、多店升級與整合型補助的說明與申請。"
     },
     {
       "name": "商發署-服務業AI人才培育",
-      "type": "page",
+      "type": "link",
       "authority": "經濟部商業發展署",
       "title": "服務業 AI 人才培育",
-      "url": "https://serv.gcis.nat.gov.tw/AOCAI/"
+      "url": "https://serv.gcis.nat.gov.tw/AOCAI/",
+      "desc": "商發署服務業 AI 人才培育計畫，提供在職進修課程，企業也可申請專班。"
     },
     {
       "name": "數產署-通訊傳播輔導",
@@ -346,17 +358,19 @@
     },
     {
       "name": "勞發署-產業人才投資方案",
-      "type": "page",
+      "type": "link",
       "authority": "勞動部勞動力發展署",
       "title": "產業人才投資方案（在職勞工個人培訓補助）",
-      "url": "https://ojt.wda.gov.tw/"
+      "url": "https://ojt.wda.gov.tw/",
+      "desc": "勞發署補助在職勞工參加訓練課程的費用。"
     },
     {
       "name": "經濟部-產業競爭力輔導團",
-      "type": "page",
+      "type": "link",
       "authority": "經濟部",
       "title": "經濟部產業競爭力輔導團",
-      "url": "https://eii.nat.gov.tw/moeai-plus/"
+      "url": "https://eii.nat.gov.tw/moeai-plus/",
+      "desc": "經濟部產業競爭力輔導團，提供企業諮詢診斷，並協助轉介合適的政府資源。"
     }
   ]
 }

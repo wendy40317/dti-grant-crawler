@@ -167,7 +167,7 @@ def page_title(html):
 
 # 不是真正標題的通用字（網頁 <title> 只有欄目名稱時會出現）
 GENERIC_TITLES = {"最新消息", "訊息公告", "公告", "新聞", "新聞稿", "活動訊息", "計畫介紹", "業務消息",
-                  "本署新聞", "新聞與公告", "最新公告", "消息", "公告事項", "活動報報", "首頁", "內容"}
+                  "本署新聞", "新聞與公告", "最新公告", "消息", "公告事項", "活動報報", "首頁", "內容", "公告訊息"}
 SITE_NAME_RE = re.compile(r"(全球資訊網|網站|計畫網|資訊網|Administration|Ministry|^經濟部$|署$|局$|政府$)")
 ANCHOR_TEXT = {}    # 網址 -> 列表頁上的連結文字（網頁本身標題不好用時拿來當標題）
 
@@ -180,7 +180,7 @@ def clean_title(raw):
     """把「標題｜欄目 - 網站名稱」整理成只剩標題；如果第一段就是欄目名稱，代表這個 <title> 沒有真正標題，回傳空字串。"""
     t = htmllib.unescape(re.sub(r"\s+", " ", raw or "")).strip()
     t = re.sub(r"^(.{2,30}?(?:網站|資訊網|計畫網|署|府))\s*-\s*", r"\1 | ", t)   # 「高雄市政府…網站-標題」
-    segs = [x.strip() for x in re.split(r"\s*[|｜]\s*|\s+-\s+", t) if x.strip()]
+    segs = [x.strip() for x in re.split(r"\s*[|｜]\s*|\s+-\s+|\s*:::\s*", t) if x.strip()]
     segs = [x for x in segs if not (SITE_NAME_RE.search(x) and len(x) <= 40 and not re.search(r"[「【《]", x))]
     if not segs or segs[0] in GENERIC_TITLES:
         return ""
@@ -625,18 +625,53 @@ def collect_assist_table(source):
     return found
 
 
+ASSIST_LABELS = ["主辦單位", "推動類型", "適用對象", "適用產業", "服務面向", "服務內容", "聯絡窗口",
+                 "承辦人", "聯絡電話", "E-mail", "計畫網址"]
+
+
 def parse_assist(html, url, row):
-    """總表的計畫頁：表格上的分類欄位 + 計畫頁的說明文字。"""
+    """總表的計畫頁：表格上的分類欄位 + 計畫頁的「主辦單位／說明／服務內容／聯絡窗口」。"""
     html = decode_cf_emails(html)
-    lines = html_to_lines(html[html.lower().find("<body"):] if "<body" in html.lower() else html)
-    body, _ = body_after_title(lines, row["title"])
+    bpos = html.lower().find("<body")
+    lines = html_to_lines(html[bpos:] if bpos >= 0 else html)
+    # 正文從「主辦單位 ○○」開始（後面幾行內會有「推動類型」），到「計畫網址」或頁尾為止
+    start = next((i for i, l in enumerate(lines) if l.startswith("主辦單位")
+                  and any(x.startswith("推動類型") for x in lines[i + 1:i + 8])), -1)
+    parts = {}
+    if start >= 0:
+        cur = "主辦單位"
+        for l in lines[start:start + 300]:
+            if l.startswith(("服務地址", "回上一頁", "點閱次數")) or l in (":::", "/"):
+                if l.startswith(("服務地址", "回上一頁", "點閱次數")):
+                    break
+                continue
+            lab = next((x for x in ASSIST_LABELS if l.startswith(x)), None)
+            if lab:
+                cur = lab
+                rest = l[len(lab):].strip(" ：:")
+                parts.setdefault(cur, [])
+                if rest:
+                    parts[cur].append(rest)
+            elif cur == "主辦單位" and parts.get("主辦單位"):
+                parts.setdefault("計畫說明", []).append(l)
+                cur = "計畫說明"
+            else:
+                parts.setdefault(cur, []).append(l)
     sections = {k: row[k] for k in ("推動類型", "適用對象", "適用產業", "服務面向") if row.get(k)}
-    if body:
-        sections["計畫說明"] = "\n".join(body)[:6000]
-    full = "\n".join(body)
+    for k in ("計畫說明", "服務內容"):
+        if parts.get(k):
+            sections[k] = "\n".join(parts[k])[:6000]
+    contact = [f"{k}：{' '.join(parts[k])}" for k in ("聯絡窗口", "承辦人", "聯絡電話", "E-mail") if parts.get(k)]
+    if contact:
+        sections["聯絡窗口"] = "\n".join(contact)
+    website = ""
+    m = re.search(r'(?s)計畫網址.{0,300}?href\s*=\s*["\']([^"\']+)["\']', html)
+    if m:
+        website = urllib.parse.urljoin(url, htmllib.unescape(m.group(1)))
+    full = "\n".join(sections.get(k, "") for k in ("計畫說明", "服務內容"))
     return {
         "title": row["title"], "url": url, "updateDate": "", "provider": row.get("主辦單位", ""),
-        "website": "", "sections": sections, "attachments": row.get("attachments", []),
+        "website": website, "sections": sections, "attachments": row.get("attachments", []),
         "tags": [t for k in ("推動類型", "適用對象", "服務面向") for t in row.get(k, "").split("、") if t],
         "assistType": ASSIST_TYPE.get(row.get("推動類型", "").split("、")[0], ""),
         "authority": row.get("主辦單位", ""),
@@ -665,10 +700,14 @@ def parse_single_page(html, url, source):
     return d
 
 
+def s_name(source):
+    return source.get("name", "").split("-", 1)[-1]
+
+
 def collect_detail_urls(source):
     if source["type"] == "assist_table":
         return collect_assist_table(source)
-    if source["type"] == "page":
+    if source["type"] in ("page", "link"):
         return [source["url"]]
     """從列表頁（含分頁）找出所有計畫頁網址。
     公告類來源（type=notice_list）用 item_pattern 找連結，title_filter 過濾標題，max_pages 限制翻頁數。"""
@@ -798,7 +837,7 @@ def run(args):
             m = url_meta.setdefault(u, {"authority": s.get("authority") or AUTHORITY_BY_TYPE.get(s["type"], ""),
                                         "kind": "notice" if s["type"] == "notice_list" else "program",
                                         "generic": s["type"] == "program_list",
-                                        "page_source": s if s["type"] == "page" else None,
+                                        "page_source": s if s["type"] in ("page", "link") else None,
                                         "sources": [], "categories": []})
             m["sources"].append(s["name"])
             if s.get("category") and s["category"] not in m["categories"]:
@@ -809,7 +848,12 @@ def run(args):
     total = len(url_meta)
     for i, (u, meta) in enumerate(url_meta.items(), 1):
         log(f"  [{i}/{total}] {u}")
-        real_url, html = fetch(u)
+        ps = meta.get("page_source") or {}
+        if ps.get("type") == "link":
+            # 網站擋程式或內容要開瀏覽器才看得到：不抓，用 sources.json 寫好的名稱和簡介
+            html = ""
+        else:
+            real_url, html = fetch(u)
         if html is None:
             failures.append(f"計畫頁抓不到：{u}（{FETCH_ERRORS.get(u, '原因不明')}）")
             continue
@@ -819,8 +863,12 @@ def run(args):
         elif u in ASSIST_ROWS:
             d = parse_assist(html, u, ASSIST_ROWS[u])
             meta["authority"] = d["authority"] or meta["authority"]
-        elif meta.get("page_source"):
-            d = parse_single_page(html, u, meta["page_source"])
+        elif ps.get("type") == "link":
+            d = {"title": ps.get("title", s_name(ps)), "url": u, "updateDate": "", "provider": "", "website": "",
+                 "sections": {"簡介": ps.get("desc", "")}, "deadlineHint": [], "amountHint": [],
+                 "statusHint": "需人工確認", "fullText": ""}
+        elif ps:
+            d = parse_single_page(html, u, ps)
         else:
             d = parse_detail(html, u)
         if meta["kind"] == "program" and meta.get("generic"):

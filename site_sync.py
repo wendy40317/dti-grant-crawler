@@ -3,9 +3,9 @@
 
 兩個步驟（執行.bat 選 5、6）：
   python site_sync.py review   產生「審核清單_日期.csv」，用 Excel 打開，要採用的在第一欄填 Y
-  python site_sync.py apply    讀審核清單，產生新的 網站資料/grants_rules.json（上傳到 GitHub 就會更新網站）
+  python site_sync.py apply    讀審核清單，更新 matcher/grants_rules_base.json（下次 monthly_update 會自動上傳）
 
-網站目前的資料會先從 GitHub 下載到 網站資料/grants_rules_目前.json；下載失敗就用上次下載的那份。
+人工確認過條件的補助放在 matcher/grants_rules_base.json（媒合網站的主要資料）。
 只用 Python 內建模組。
 """
 
@@ -24,11 +24,10 @@ import crawler
 
 HERE = Path(__file__).resolve().parent
 SITE_DIR = HERE / "網站資料"
-CURRENT_PATH = SITE_DIR / "grants_rules_目前.json"
 DRAFTS_PATH = SITE_DIR / "新增草稿.json"
-OUTPUT_PATH = SITE_DIR / "grants_rules.json"
+BASE_PATH = HERE / "matcher" / "grants_rules_base.json"
+OUTPUT_PATH = BASE_PATH
 CRAWLED_PATH = HERE / "grants_crawled.json"
-SITE_RAW_URL = "https://raw.githubusercontent.com/kerokerolab/dti-grant-matcher/main/grants_rules.json"
 
 CATEGORY_LABELS = {
     "cloud_ai": "01 AI 與雲端工具", "rd_innov": "02 企業研發創新", "training": "03 員工數位培訓",
@@ -58,21 +57,12 @@ def log(msg):
 # ---------------------------------------------------------------- 讀資料
 
 def load_site_rules():
-    SITE_DIR.mkdir(exist_ok=True)
-    try:
-        log("下載網站目前的 grants_rules.json ...")
-        req = urllib.request.Request(SITE_RAW_URL, headers={"User-Agent": crawler.HEADERS["User-Agent"]})
-        with urllib.request.urlopen(req, timeout=30, context=crawler.SSL_CONTEXT) as r:
-            data = json.loads(r.read().decode("utf-8"))
-        if isinstance(data, list) and data:
-            CURRENT_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-            log(f"    下載成功，共 {len(data)} 筆")
-            return data
-    except Exception as e:
-        log(f"    下載失敗（{e}），改用上次下載的檔案")
-    if CURRENT_PATH.exists():
-        return json.loads(CURRENT_PATH.read_text(encoding="utf-8"))
-    sys.exit("找不到網站資料，請確認網路，或把網站的 grants_rules.json 放到「網站資料/grants_rules_目前.json」")
+    """人工確認過條件的補助（媒合網站的主要資料），放在 matcher/grants_rules_base.json。"""
+    if BASE_PATH.exists():
+        data = json.loads(BASE_PATH.read_text(encoding="utf-8"))
+        log(f"讀取 matcher/grants_rules_base.json，共 {len(data)} 筆")
+        return data
+    sys.exit("找不到 matcher/grants_rules_base.json")
 
 
 def load_crawled():
@@ -220,6 +210,7 @@ def make_new_row(item):
 # ---------------------------------------------------------------- review
 
 def review():
+    SITE_DIR.mkdir(exist_ok=True)
     site = load_site_rules()
     notices, programs = load_crawled()
     log(f"爬蟲資料：公告 {len(notices)} 筆、計畫 {len(programs)} 筆；網站 {len(site)} 筆")
@@ -449,9 +440,7 @@ def audit(grants):
 
 
 def apply():
-    if not CURRENT_PATH.exists():
-        sys.exit("找不到 網站資料/grants_rules_目前.json，請先執行.bat 選 5")
-    site = json.loads(CURRENT_PATH.read_text(encoding="utf-8"))
+    site = load_site_rules()
     by_id = {s["id"]: s for s in site}
     drafts = json.loads(DRAFTS_PATH.read_text(encoding="utf-8")) if DRAFTS_PATH.exists() else {}
     path, rows = read_review_csv()
@@ -505,6 +494,7 @@ def apply():
             log("   - " + e)
         sys.exit(1)
 
+    SITE_DIR.mkdir(exist_ok=True)
     if OUTPUT_PATH.exists():
         shutil.copyfile(OUTPUT_PATH, SITE_DIR / f"grants_rules_備份_{datetime.now():%Y%m%d_%H%M%S}.json")
     OUTPUT_PATH.write_text(json.dumps(site, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -513,8 +503,8 @@ def apply():
         log("  ✓ " + d)
     for s in skipped:
         log("  ✗ 略過 " + s)
-    log(f"\n新檔案：網站資料\\{OUTPUT_PATH.name}")
-    log("把它上傳到 GitHub 專案 kerokerolab/dti-grant-matcher，取代原本的 grants_rules.json，網站就會更新。")
+    log("\n已更新 matcher\\grants_rules_base.json（舊版備份在 網站資料 資料夾）。")
+    log("下次執行 monthly_update.bat 時會自動合併並上傳，網站就會更新。")
 
 
 if __name__ == "__main__":

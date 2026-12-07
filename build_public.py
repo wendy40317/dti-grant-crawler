@@ -1,6 +1,6 @@
 """
-產生公開網頁 docs/index.html（給所有人看的補助資訊整理），資料來自 grants_crawled.json。
-GitHub Pages 設定成發布 docs 資料夾，這個檔案就是網址打開看到的頁面。
+產生「補助公告總覽」頁 docs/list.html，資料來自 grants_crawled.json。
+（網站首頁 docs/index.html 是補助媒合網站，資料由 matcher_sync.py 產生的 docs/grants_rules.json。）
 執行：python build_public.py
 """
 
@@ -16,6 +16,23 @@ DOCS = HERE / "docs"
 TYPE_LABEL = {"補助": "補助", "輔導諮詢": "輔導", "培訓課程": "人才培訓", "貸款融資": "融資",
               "獎項選拔": "獎項", "投資": "投資"}
 SKIP_DESC_KEYS = ("聯絡", "電話", "網站", "窗口", "單位", "推動類型", "適用對象", "適用產業", "服務面向")
+
+
+COUNTIES = ["臺北市", "新北市", "基隆市", "桃園市", "新竹市", "新竹縣", "苗栗縣", "臺中市", "彰化縣", "南投縣",
+            "雲林縣", "嘉義市", "嘉義縣", "臺南市", "高雄市", "屏東縣", "宜蘭縣", "花蓮縣", "臺東縣", "澎湖縣",
+            "金門縣", "連江縣"]
+
+
+def county_of(g):
+    """地方政府的資源回傳縣市名稱；中央部會的回傳空字串（代表全國都適用）。"""
+    for text in [g.get("authority", "")] + list(g.get("foundIn") or []):
+        t = (text or "").replace("台", "臺")
+        if "部" in t:          # 中央部會（經濟部、勞動部…）
+            continue
+        c = next((c for c in COUNTIES if c in t), "")
+        if c:
+            return c
+    return ""
 
 
 def norm_title(t):
@@ -42,7 +59,10 @@ def short_desc(sections, limit=110):
         if any(x in k for x in SKIP_DESC_KEYS):
             continue
         text = " ".join(str(v).split())
-        if text and not text.startswith("（這個網站"):
+        text = re.split(r"\s推動類型\s", text)[0]          # 舊格式的總表說明，後面接的是欄位
+        if re.search(r"下載次數|服務時間|服務專線|聯絡電話|電話[：:]", text[:80]):
+            continue                                            # 聯絡資訊、附件清單，不是說明
+        if text and not text.startswith(("（這個網站", "服務地址", "跳到主要內容", "主辦單位")):
             return text[:limit] + ("…" if len(text) > limit else "")
     return ""
 
@@ -58,7 +78,7 @@ def main():
         "notices": [{
             "title": n.get("title", ""), "url": n.get("officialUrl", ""), "authority": n.get("authority", ""),
             "status": n.get("statusHint", ""), "deadline": n.get("deadlineDate", ""),
-            "publishDate": n.get("publishDate", ""), "category": cat(n),
+            "publishDate": n.get("publishDate", ""), "category": cat(n), "county": county_of(n),
             "files": [{"name": a.get("name", ""), "url": a.get("url", "")} for a in (n.get("attachments") or [])[:4]],
         } for n in d.get("notices", [])],
         "programs": dedupe([{
@@ -67,15 +87,16 @@ def main():
             "type": TYPE_LABEL.get(g.get("resourceType", ""), "其他"),
             "target": (g.get("sections") or {}).get("適用對象", ""),
             "facet": (g.get("sections") or {}).get("服務面向", ""),
+            "industry": (g.get("sections") or {}).get("適用產業", ""), "county": county_of(g),
             "files": [{"name": a.get("name", ""), "url": a.get("url", "")} for a in (g.get("attachments") or [])[:2]],
         } for g in d.get("grants", [])]),
     }
     js = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     html = (HERE / "public_template.html").read_text(encoding="utf-8").replace("/*DATA*/null", js)
     DOCS.mkdir(exist_ok=True)
-    (DOCS / "index.html").write_text(html, encoding="utf-8")
+    (DOCS / "list.html").write_text(html, encoding="utf-8")      # 首頁 index.html 是補助媒合網站
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
-    print(f"公開網頁已產生：docs/index.html（公告 {len(data['notices'])} 筆、計畫 {len(data['programs'])} 筆）")
+    print(f"補助公告總覽已產生：docs/list.html（公告 {len(data['notices'])} 筆、計畫 {len(data['programs'])} 筆）")
 
 
 if __name__ == "__main__":

@@ -318,7 +318,7 @@ document.getElementById("gen").addEventListener("click", () => {
   const a = Object.assign(document.createElement("a"), {href: URL.createObjectURL(blob), download: "grants_rules.json"});
   document.body.appendChild(a); a.click(); a.remove();
   ok.innerHTML = `<b>已下載 grants_rules.json（共 ${site.length} 筆，檢查通過）</b><br>` + done.map(esc).join("<br>") +
-    "<br>檔案在「下載」資料夾，把它上傳到 GitHub 專案取代原本的 grants_rules.json 即可。";
+    "<br>檔案在「下載」資料夾：請改名為 grants_rules_base.json，放進 dti-grant-crawler 的 matcher 資料夾取代舊檔，下次執行 monthly_update.bat 就會更新網站。";
   ok.style.display = "block"; window.scrollTo({top: 0, behavior: "smooth"});
 });
 

@@ -8,6 +8,7 @@ git pull --no-edit >> update_log.txt 2>&1
 python crawler.py --no-save-html >> update_log.txt 2>&1
 python site_sync.py review --no-open >> update_log.txt 2>&1
 python build_public.py >> update_log.txt 2>&1
+python matcher_sync.py >> update_log.txt 2>&1
 if not exist 報告 mkdir 報告
 move /y report_*.md 報告\ >nul 2>&1
 move /y 審核清單_* 報告\ >nul 2>&1
