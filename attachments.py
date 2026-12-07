@@ -140,23 +140,38 @@ def text_for(g):
     return "\n".join(out)
 
 
-AMOUNT = re.compile(r"(?:每案|每家|每一(?:企業|申請|案)|每件|單一(?:企業|案件)?)[^。\n]{0,25}?"
-                    r"(?:最高|上限|至多|以|不超過)[^。\n]{0,12}?(?:新臺幣|新台幣)?\s*(\d[\d,\.]*)\s*(億|萬)")
-AMOUNT2 = re.compile(r"補助(?:金額|款)?(?:上限|最高)[^。\n]{0,10}?(?:新臺幣|新台幣)?\s*(\d[\d,\.]*)\s*(億|萬)")
+AMOUNT = re.compile(r"(?:每案|每家|每一(?:企業|申請案?|案)|每件|單一(?:企業|案件|申請案))[^。\n]{0,25}?"
+                    r"(?:最高|上限|至多|不超過|以不超過)[^。\n]{0,12}?(?:新臺幣|新台幣)?\s*(\d[\d,\.]*)\s*(億|萬)(?!元?以上)")
+AMOUNT2 = re.compile(r"補助(?:金額|款|經費)?(?:上限|最高)[^。\n]{0,10}?(?:新臺幣|新台幣)?\s*(\d[\d,\.]*)\s*(億|萬)(?!元?以上)")
+# 同一句要出現「補助/獎勵/補貼」才算，避免抓到「單價10萬元以上設備」之類
+MONEY_WORD = re.compile(r"補助|獎勵|補貼|獎補助")
+MIN_MAN = 20   # 低於 20 萬多半是門檻（例如設備單價），不是補助上限
 
 
-def max_subsidy_man(text):
+def _sentence(text, m):
+    a = max(text.rfind("。", 0, m.start()), text.rfind("\n", 0, m.start()), m.start() - 60)
+    b = text.find("。", m.end())
+    b = m.end() + 30 if b == -1 or b - m.end() > 30 else b
+    return text[a + 1:b]
+
+
+def max_subsidy_man(text, with_evidence=False):
     """從申請須知找「每案最高補助○○萬元」，回傳萬元（找不到回傳 None）。"""
     vals = []
-    for pat in (AMOUNT, AMOUNT2):
-        for m in pat.finditer(text or ""):
+    text = text or ""
+    for pat in (AMOUNT2, AMOUNT):
+        for m in pat.finditer(text):
             try:
                 n = float(m.group(1).replace(",", ""))
             except ValueError:
                 continue
             n = n * 10000 if m.group(2) == "億" else n
-            if 0 < n <= 10000:
-                vals.append(n)
+            sent = _sentence(text, m)
+            if MIN_MAN <= n <= 10000 and MONEY_WORD.search(sent):
+                vals.append((n, sent.strip()))
         if vals:
             break
-    return int(max(vals)) if vals else None
+    if not vals:
+        return (None, None) if with_evidence else None
+    n, ev = max(vals)
+    return (int(n), ev[:80]) if with_evidence else int(n)

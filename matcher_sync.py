@@ -71,6 +71,7 @@ def auto_entry(g, is_notice):
         "resourceType": rtype,
         "isNotice": is_notice,
         "maxSubsidyMan": int(amount) if amount else None,
+        "amountEvidence": g.get("amountEvidence") or "",
         "perEmployeeCapMan": None,
         "subsidyRatio": "依申請須知",
         "difficulty": "請參閱申請須知",

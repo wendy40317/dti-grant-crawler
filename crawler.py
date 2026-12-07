@@ -893,9 +893,10 @@ def run(args):
                     if adl:
                         d["deadlineDate"], d["deadlineFrom"] = adl, "附件"
                         d["statusHint"] = status_from(adl, d["title"])
-                amt = attachments.max_subsidy_man(att_text)
+                amt, ev = attachments.max_subsidy_man(att_text, with_evidence=True)
                 if amt:
                     d["maxSubsidyMan"] = amt
+                    d["amountEvidence"] = ev
         label = ("[新補助公告] " if meta["kind"] == "notice" else "") + d["title"]
         if not d["sections"] and meta["kind"] == "program":
             failures.append(f"計畫頁沒解析出任何欄位（請看 raw_html）：{u}")
@@ -971,6 +972,7 @@ def export_json(con, now):
             "deadlineDate": d.get("deadlineDate", ""),
             "deadlineFrom": d.get("deadlineFrom", ""),
             "maxSubsidyMan": d.get("maxSubsidyMan"),
+            "amountEvidence": d.get("amountEvidence"),
             "sourceCategories": json.loads(cats),
             "officialUrl": url,
             "programWebsite": d.get("website", ""),

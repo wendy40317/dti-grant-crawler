@@ -11,6 +11,7 @@
     "deadlineDate": "2026-11-30",
     "deadlineFrom": "",
     "maxSubsidyMan": null,
+    "amountEvidence": null,
     "sourceCategories": [],
     "officialUrl": "https://industry-incentive.taipei/news_detail/507",
     "programWebsite": "",
@@ -32,7 +33,7 @@
     ],
     "firstSeen": "2026-11-30 18:12:00",
     "lastChanged": "2026-11-30 18:12:00",
-    "lastVerifiedAt": "2026-12-07 21:30:17"
+    "lastVerifiedAt": "2026-12-07 21:58:56"
   },
   "NEW-E96755ES7FD354AC2351E7B2": {
     "title": "【訊息轉知】116年度活絡商圈補助計畫申請須知",
@@ -46,6 +47,7 @@
     "deadlineDate": "2026-12-10",
     "deadlineFrom": "",
     "maxSubsidyMan": null,
+    "amountEvidence": null,
     "sourceCategories": [],
     "officialUrl": "https://kh-sbir.kcg.gov.tw/News_Content.aspx?n=37D9047C953FA59B&sms=909C4A010E96755E&s=7FD354AC2351E7B2",
     "programWebsite": "",
@@ -67,7 +69,7 @@
     ],
     "firstSeen": "2026-11-30 18:12:00",
     "lastChanged": "2026-11-30 18:12:00",
-    "lastVerifiedAt": "2026-12-07 21:30:17"
+    "lastVerifiedAt": "2026-12-07 21:58:56"
   },
   "NEW-WWWAOCGOVTWSHOWPUBLIC816": {
     "title": "116年度活絡商圈補助計畫申請須知",
@@ -80,7 +82,8 @@
     "publishDate": "2026-11-11",
     "deadlineDate": "2026-12-10",
     "deadlineFrom": "",
-    "maxSubsidyMan": null,
+    "maxSubsidyMan": 120,
+    "amountEvidence": "補助經費上限\n120萬元\n50萬元\n20萬元\n審查方式\n書面審查及\n現場/線上簡報",
     "sourceCategories": [],
     "officialUrl": "https://www.aoc.gov.tw/showPublic/816",
     "programWebsite": "",
@@ -111,7 +114,7 @@
     ],
     "firstSeen": "2026-11-15 16:29:01",
     "lastChanged": "2026-11-30 18:12:00",
-    "lastVerifiedAt": "2026-12-07 21:30:17"
+    "lastVerifiedAt": "2026-12-07 21:58:56"
   },
   "NEW-EGOVTWARTICLETW227515285": {
     "title": "116年度「創育機構補助計畫」自即日起受理至115年12月21日止",
@@ -125,6 +128,7 @@
     "deadlineDate": "2026-12-21",
     "deadlineFrom": "",
     "maxSubsidyMan": null,
+    "amountEvidence": null,
     "sourceCategories": [],
     "officialUrl": "https://www.sme.gov.tw/article-tw-2275-15285",
     "programWebsite": "",
@@ -162,7 +166,7 @@
     ],
     "firstSeen": "2026-11-15 16:22:43",
     "lastChanged": "2026-12-07 20:55:14",
-    "lastVerifiedAt": "2026-12-07 21:30:17"
+    "lastVerifiedAt": "2026-12-07 21:58:56"
   },
   "NEW-TIVETAIPEINEWS_DETAIL505": {
     "title": "116年補助地方創生青年培力工作站",
@@ -176,6 +180,7 @@
     "deadlineDate": "2026-12-24",
     "deadlineFrom": "",
     "maxSubsidyMan": null,
+    "amountEvidence": null,
     "sourceCategories": [],
     "officialUrl": "https://industry-incentive.taipei/news_detail/505",
     "programWebsite": "",
@@ -199,7 +204,7 @@
     ],
     "firstSeen": "2026-11-30 18:12:00",
     "lastChanged": "2026-11-30 18:12:00",
-    "lastVerifiedAt": "2026-12-07 21:30:17"
+    "lastVerifiedAt": "2026-12-07 21:58:56"
   },
   "NEW-AGOVTWADINEWSEVENTS21748": {
     "title": "116年度智慧雨林產業創生計畫-健康照護領域示範案及主題案補助申請須知",
@@ -213,6 +218,7 @@
     "deadlineDate": "2027-01-08",
     "deadlineFrom": "",
     "maxSubsidyMan": null,
+    "amountEvidence": null,
     "sourceCategories": [],
     "officialUrl": "https://moda.gov.tw/ADI/news/events/21748",
     "programWebsite": "",
@@ -243,7 +249,7 @@
     ],
     "firstSeen": "2026-12-07 17:02:53",
     "lastChanged": "2026-12-07 17:02:53",
-    "lastVerifiedAt": "2026-12-07 21:30:17"
+    "lastVerifiedAt": "2026-12-07 21:58:56"
   },
   "NEW-EGOVTWARTICLETW227515374": {
     "title": "公告116年度經濟部中小及新創企業署「新創賦能中小企業升級轉型計畫」輔導案申請須知",
@@ -257,6 +263,7 @@
     "deadlineDate": "2027-01-12",
     "deadlineFrom": "",
     "maxSubsidyMan": null,
+    "amountEvidence": null,
     "sourceCategories": [],
     "officialUrl": "https://www.sme.gov.tw/article-tw-2275-15374",
     "programWebsite": "",
@@ -296,7 +303,7 @@
     ],
     "firstSeen": "2026-11-30 18:12:00",
     "lastChanged": "2026-12-07 21:30:17",
-    "lastVerifiedAt": "2026-12-07 21:30:17"
+    "lastVerifiedAt": "2026-12-07 21:58:56"
   },
   "NEW-EGOVTWARTICLETW227515380": {
     "title": "「大南方新矽谷推動方案」116年度智慧雨林產業創生計畫-智慧製造領域示範案及主題案補助申請須知",
@@ -315,6 +322,7 @@
     "deadlineDate": "2027-01-20",
     "deadlineFrom": "",
     "maxSubsidyMan": null,
+    "amountEvidence": null,
     "sourceCategories": [],
     "officialUrl": "https://www.sme.gov.tw/article-tw-2275-15380",
     "programWebsite": "",
@@ -328,7 +336,7 @@
     "tags": [],
     "programs": [],
     "sections": {
-      "公告內容": "一、計畫目的\n為落實大南方新矽谷推動方案，本計畫著重於推動製造產業導入AI技術與創新應用，鼓勵優先採用國內自主研發、訓練或維運之AI模型與解決方案，強化產業AI自主能力與資料治理能力。\n透過智慧製造場域實證、示範模式複製擴散及跨產業技術整合，加速AI於製造業之普及應用，帶動大南方地區（嘉義、臺南、高雄、屏東）製造產業智慧化升級，建構具自主技術能量、產業擴散效益及國際競爭力之智慧製造生態系。\n二、計畫目標\n本計畫採「示範案」及「主題案」兩大類別徵案，以製造業場域需求為導向，鏈結產業、學研單位及資服業者之跨域能量，推動AI應用技術導入、智慧製造場域實證及產業跨域擴散應用。\n(一) 示範案：以「智慧應用與場域示範擴散」為核心，聚焦製造業「生產規劃與決策」、「品質與製程良率」及「傳承與廠區自主」三大關鍵議題，推動AI技術於製造場域導入與驗證，建立具可複製性及擴散潛力之智慧製造商業化應用模式，促進AI解決方案由單一場域延伸至產業鏈應用。\n(二) 主題案：\n以「核心技術研發與跨域應用整合」為核心，聚焦「AI綠色製造與資源循環」、「智慧工廠應用機器人」與「自主任務決策系統軟硬整合」三大關鍵議題，推動跨技術、跨系統及跨產業之創新應用，發展具產業共通需求與衍生應用潛力之AI解決方案，提升國內AI技術自主能力與製造業附加價值。\n三、提案方式\n本計畫採「產業出題＋技術導入＋人才共育」三方協作推動模式，由製造業者、大專校院及資服業者共同提案，並以製造業者為主要提案單位，聚焦大南方地區（嘉義、臺南、高雄、屏東）製造產業場域。\n四、申請時間\n自補助申請須知公告日起至116年1月20日（星期三）下午5時截止（依線上申請系統收件時間，逾時不予受理）。\n五、申請方式\n本計畫採線上申請方式辦理，提案業者應依申請須知備齊相關文件，並於申請截止日前至智慧雨林產業創生計畫網站完成線上申請及送件作業。完成送件後，由執行單位就申請文件進行審查。\n大南方智慧雨林產業創生網：https://startup.sme.gov.tw/SIRIRP/\n申請系統網址：https://startup.sme.gov.tw/sirirp/Apply/Login\n*預計於115年12月15日開放線上申請，請有意提案之業者先行參閱申請須知及相關附件，提前備妥申請文件。\n六、聯絡資訊\n(一) 製造業者申請相關：\n經濟部中小及新創企業署\n電話：(02) 2366-2389 分機258 (莊視察)\n財團法人工業技術研究院\n電話：(07)262-5889 分機113 (徐小姐)、(07) 2625889 分機103 (施先生)\n(二) 大專校院申請相關：\n國科會產學及園區業務處\n電話：(02) 2737-8093 (陳小姐)\n財團法人金屬工業研究發展中心\n電話：(07) 351-3121 分機2417 (黃小姐)、2325 (張先生)\n(三) 資服業者申請相關：\n數位發展部數位產業署\n電話：(02) 2380-8221 (謝小姐)\n台北市電腦商業同業公會\n電話：(02) 2701-9808 分機116 (陳小姐)、113 (趙小姐)\n(四) 徵案報名網站系統諮詢相關：\n財團法人工業技術研究院\n電話：(02) 2711-5687 (鄭先生)\n有關計畫申請資格、補助範疇、補助經費及相關申請規定，請詳閱下方附件之申請須知，歡迎符合資格之業者踴躍提案！\n檔案下載\n116年度智慧製造領域示範案及主題案補助_申請須知\npdf\n下載 204 次\n116年度智慧製造領域示範案及主題案補助_附件\npdf\n下載 82 次\n116年度智慧製造領域示範案及主題案補助_附件\ndocx\n下載 46 次\n116年度智慧製造領域示範案及主題案補助_附件"
+      "公告內容": "一、計畫目的\n為落實大南方新矽谷推動方案，本計畫著重於推動製造產業導入AI技術與創新應用，鼓勵優先採用國內自主研發、訓練或維運之AI模型與解決方案，強化產業AI自主能力與資料治理能力。\n透過智慧製造場域實證、示範模式複製擴散及跨產業技術整合，加速AI於製造業之普及應用，帶動大南方地區（嘉義、臺南、高雄、屏東）製造產業智慧化升級，建構具自主技術能量、產業擴散效益及國際競爭力之智慧製造生態系。\n二、計畫目標\n本計畫採「示範案」及「主題案」兩大類別徵案，以製造業場域需求為導向，鏈結產業、學研單位及資服業者之跨域能量，推動AI應用技術導入、智慧製造場域實證及產業跨域擴散應用。\n(一) 示範案：以「智慧應用與場域示範擴散」為核心，聚焦製造業「生產規劃與決策」、「品質與製程良率」及「傳承與廠區自主」三大關鍵議題，推動AI技術於製造場域導入與驗證，建立具可複製性及擴散潛力之智慧製造商業化應用模式，促進AI解決方案由單一場域延伸至產業鏈應用。\n(二) 主題案：\n以「核心技術研發與跨域應用整合」為核心，聚焦「AI綠色製造與資源循環」、「智慧工廠應用機器人」與「自主任務決策系統軟硬整合」三大關鍵議題，推動跨技術、跨系統及跨產業之創新應用，發展具產業共通需求與衍生應用潛力之AI解決方案，提升國內AI技術自主能力與製造業附加價值。\n三、提案方式\n本計畫採「產業出題＋技術導入＋人才共育」三方協作推動模式，由製造業者、大專校院及資服業者共同提案，並以製造業者為主要提案單位，聚焦大南方地區（嘉義、臺南、高雄、屏東）製造產業場域。\n四、申請時間\n自補助申請須知公告日起至116年1月20日（星期三）下午5時截止（依線上申請系統收件時間，逾時不予受理）。\n五、申請方式\n本計畫採線上申請方式辦理，提案業者應依申請須知備齊相關文件，並於申請截止日前至智慧雨林產業創生計畫網站完成線上申請及送件作業。完成送件後，由執行單位就申請文件進行審查。\n大南方智慧雨林產業創生網：https://startup.sme.gov.tw/SIRIRP/\n申請系統網址：https://startup.sme.gov.tw/sirirp/Apply/Login\n*預計於115年12月15日開放線上申請，請有意提案之業者先行參閱申請須知及相關附件，提前備妥申請文件。\n六、聯絡資訊\n(一) 製造業者申請相關：\n經濟部中小及新創企業署\n電話：(02) 2366-2389 分機258 (莊視察)\n財團法人工業技術研究院\n電話：(07)262-5889 分機113 (徐小姐)、(07) 2625889 分機103 (施先生)\n(二) 大專校院申請相關：\n國科會產學及園區業務處\n電話：(02) 2737-8093 (陳小姐)\n財團法人金屬工業研究發展中心\n電話：(07) 351-3121 分機2417 (黃小姐)、2325 (張先生)\n(三) 資服業者申請相關：\n數位發展部數位產業署\n電話：(02) 2380-8221 (謝小姐)\n台北市電腦商業同業公會\n電話：(02) 2701-9808 分機116 (陳小姐)、113 (趙小姐)\n(四) 徵案報名網站系統諮詢相關：\n財團法人工業技術研究院\n電話：(02) 2711-5687 (鄭先生)\n有關計畫申請資格、補助範疇、補助經費及相關申請規定，請詳閱下方附件之申請須知，歡迎符合資格之業者踴躍提案！\n檔案下載\n116年度智慧製造領域示範案及主題案補助_申請須知\npdf\n下載 205 次\n116年度智慧製造領域示範案及主題案補助_附件\npdf\n下載 82 次\n116年度智慧製造領域示範案及主題案補助_附件\ndocx\n下載 46 次\n116年度智慧製造領域示範案及主題案補助_附件"
     },
     "attachments": [
       {
@@ -352,8 +360,8 @@
       "中企署-業務消息"
     ],
     "firstSeen": "2026-12-07 17:02:53",
-    "lastChanged": "2026-12-07 20:55:14",
-    "lastVerifiedAt": "2026-12-07 21:30:17"
+    "lastChanged": "2026-12-07 21:58:56",
+    "lastVerifiedAt": "2026-12-07 21:58:56"
   },
   "NEW-WWWAOCGOVTWSHOWPUBLIC826": {
     "title": "公告116年度「傳統市集基礎設施優化計畫補助作業要點」及「116年度市集品牌與攤（鋪）位升級輔導申請須知」。",
@@ -367,6 +375,7 @@
     "deadlineDate": "2027-03-20",
     "deadlineFrom": "",
     "maxSubsidyMan": null,
+    "amountEvidence": null,
     "sourceCategories": [],
     "officialUrl": "https://www.aoc.gov.tw/showPublic/826",
     "programWebsite": "",
@@ -414,7 +423,7 @@
     ],
     "firstSeen": "2026-11-30 18:12:00",
     "lastChanged": "2026-11-30 18:12:00",
-    "lastVerifiedAt": "2026-12-07 21:30:17"
+    "lastVerifiedAt": "2026-12-07 21:58:56"
   },
   "NEW-WWWAOCGOVTWSHOWPUBLIC824": {
     "title": "116年商圈環境與友善服務設施改善計畫申請須知",
@@ -427,7 +436,8 @@
     "publishDate": "2026-11-20",
     "deadlineDate": "2027-03-20",
     "deadlineFrom": "",
-    "maxSubsidyMan": 500,
+    "maxSubsidyMan": null,
+    "amountEvidence": null,
     "sourceCategories": [],
     "officialUrl": "https://www.aoc.gov.tw/showPublic/824",
     "programWebsite": "",
@@ -454,6 +464,6 @@
     ],
     "firstSeen": "2026-11-30 18:12:00",
     "lastChanged": "2026-11-30 18:12:00",
-    "lastVerifiedAt": "2026-12-07 21:30:17"
+    "lastVerifiedAt": "2026-12-07 21:58:56"
   }
 }
