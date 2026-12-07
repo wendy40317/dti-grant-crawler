@@ -124,6 +124,71 @@
       pointer-events: none;
     }
 
+
+    /* ===== 數位轉型學院・深藍專業主題 ===== */
+    :root { --dti-navy:#0f1e4a; --dti-blue:#1f4fd8; --dti-sky:#7fd3ff; --dti-line:#e3e8f2; --dti-bg:#f4f6fb; }
+    body { font-family:'Noto Sans TC','Inter',-apple-system,BlinkMacSystemFont,sans-serif !important; background:var(--dti-bg) !important; color:#16203a; }
+    .font-extrabold { font-weight:700 !important; }
+    .dti-top { background:linear-gradient(110deg,#1033c9 0%,#2a6fe0 55%,#53b8f2 100%); color:#fff; box-shadow:0 2px 12px rgba(16,51,201,.18); }
+    .dti-logo { width:40px; height:40px; border:1.5px solid rgba(255,255,255,.85); border-radius:8px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:14px; letter-spacing:.5px; }
+    .dti-brand { font-weight:700; font-size:17px; letter-spacing:2px; line-height:1.3; }
+    .dti-brand-sub { font-size:12px; opacity:.85; letter-spacing:1px; }
+    .dti-top-btn { display:inline-flex; align-items:center; min-height:38px !important; padding:0 14px; border:1px solid rgba(255,255,255,.45); border-radius:999px; font-size:13px; color:#fff; background:transparent; transition:background .2s; }
+    .dti-top-btn:hover, .dti-top-btn[aria-pressed="true"] { background:rgba(255,255,255,.16); }
+    main > section:first-child { border-radius:16px !important; border-color:var(--dti-line) !important; box-shadow:none !important; padding:28px 32px !important; }
+    @media (max-width:640px) { main > section:first-child { padding:20px !important; } }
+    .dti-eyebrow { display:block; font-size:12px; letter-spacing:2px; color:var(--dti-blue); font-weight:700; }
+    .dti-h1 { display:block; font-size:24px; font-weight:700; letter-spacing:.5px; color:#16203a; margin-top:4px; line-height:1.45; }
+    body.large-text-mode .dti-h1 { font-size:30px; }
+    .dti-input { border:1.5px solid #cfd8ea !important; border-radius:12px !important; font-weight:500; }
+    .dti-input:focus { border-color:var(--dti-blue) !important; box-shadow:0 0 0 3px rgba(31,79,216,.12); }
+    .dti-btn-primary { background:var(--dti-navy); color:#fff; border-radius:12px; font-weight:700; transition:background .2s; }
+    .dti-btn-primary:hover { background:#1a2d66; }
+    .dti-btn-dark { background:var(--dti-navy); color:#fff; border-radius:10px; font-weight:600; transition:background .2s; }
+    .dti-btn-dark:hover { background:#1a2d66; }
+    .dti-btn-line { background:#06c755; color:#fff; border-radius:10px; font-weight:700; }
+    .dti-btn-line:hover { background:#05b34c; }
+    .dti-btn-ghost { border:1px solid rgba(255,255,255,.35); color:#fff; border-radius:10px; font-weight:600; }
+    .dti-btn-ghost:hover { background:rgba(255,255,255,.1); }
+    .dti-link-btn { display:inline-flex; align-items:center; gap:6px; color:var(--dti-blue); font-size:14px; font-weight:500; background:none; border:0; padding:4px 0; min-height:36px !important; }
+    .dti-link-btn:hover { text-decoration:underline; }
+    .dti-profile { border-top:1px solid var(--dti-line); padding-top:14px; margin-top:6px; }
+    #companySummaryPills > * { background:#eef2fa !important; border-color:transparent !important; color:#2a3557 !important; font-weight:500 !important; border-radius:999px !important; }
+    #companyDetailDrawer .bg-white { border-color:var(--dti-line) !important; }
+    .emp-active { border-color:var(--dti-navy) !important; background:#eef2fa !important; color:var(--dti-navy) !important; box-shadow:none !important; }
+    .dti-tabs { border-bottom:1px solid var(--dti-line); gap:2px; padding-top:6px; }
+    .dti-tabs .goal-btn { position:relative; background:transparent !important; border:0 !important; border-bottom:2px solid transparent !important; border-radius:0 !important; box-shadow:none !important;
+      color:#5d6782 !important; font-weight:500 !important; padding:10px 14px !important; margin-bottom:-1px; font-size:15px; }
+    .dti-tabs .goal-btn.pill-active { color:var(--dti-navy) !important; border-bottom-color:var(--dti-navy) !important; font-weight:700 !important; }
+    .dti-tabs .goal-count-badge { position:static; display:inline; background:none; border:0; box-shadow:none; color:#8a93ab; font-size:12px; font-weight:600; min-width:0; height:auto; padding:0 0 0 2px; font-family:inherit; }
+    .dti-tabs .pill-active .goal-count-badge { color:var(--dti-blue); }
+    .dti-summary { background:var(--dti-navy); border-radius:16px; }
+    .dti-sum-label { font-size:13px; letter-spacing:1px; color:rgba(255,255,255,.72); margin:0; }
+    .dti-big { font-size:42px; font-weight:700; letter-spacing:-.5px; font-variant-numeric:tabular-nums; line-height:1.15; }
+    body.large-text-mode .dti-big { font-size:48px; }
+    .dti-unit { font-size:14px; margin-left:4px; opacity:.8; }
+    .dti-sum-cap { margin:0; font-size:12px; color:rgba(255,255,255,.62); }
+    .dti-sky { color:var(--dti-sky) !important; }
+    .dti-q { display:inline-flex; width:16px; height:16px; border-radius:50%; background:rgba(255,255,255,.18); align-items:center; justify-content:center; font-size:11px; cursor:help; }
+    .dti-summary .border-white\/15 { border-color:rgba(255,255,255,.14) !important; }
+    .dti-step { padding:4px 0; }
+    .dti-step:hover .text-white { text-decoration:underline; }
+    .dti-step-n { flex:none; width:26px; height:26px; border-radius:50%; background:rgba(127,211,255,.18); color:var(--dti-sky); display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:700; }
+    .dti-count { font-size:13px; font-weight:600; color:var(--dti-blue); background:#e8eefc; border-radius:999px; padding:2px 10px; }
+    .dti-card { background:#fff; border:1px solid var(--dti-line); border-radius:14px; transition:box-shadow .2s, border-color .2s; }
+    .dti-card:hover { box-shadow:0 6px 24px rgba(15,30,74,.07); }
+    .dti-card.is-open { border-color:#b9c8f2; box-shadow:0 6px 24px rgba(15,30,74,.08); }
+    @media (min-width:768px) { .dti-card-side { border-left:1px solid var(--dti-line); padding-left:24px; min-width:210px; } }
+    .dti-amt { font-size:32px; font-weight:700; color:var(--dti-navy); font-variant-numeric:tabular-nums; line-height:1.2; }
+    .dti-amt small { font-size:14px; font-weight:500; color:#5d6782; }
+    .dti-tag { display:inline-block; font-size:12.5px; padding:2px 10px; border-radius:6px; background:#f0f3f9; color:#44506e; font-weight:500; }
+    .dti-tag.is-green { background:#e7f5ee; color:#0f7a4b; } .dti-tag.is-amber { background:#fff4e0; color:#9a6200; } .dti-tag.is-red { background:#fdecea; color:#b3261e; }
+    .dti-chip { display:inline-block; font-size:13px; padding:2px 10px; border-radius:999px; }
+    .dti-chip.is-green { background:#e7f5ee; color:#0f7a4b; } .dti-chip.is-amber { background:#fff4e0; color:#9a6200; }
+    .dti-drawer-h { display:inline-block; font-size:13px; font-weight:700; color:var(--dti-navy); letter-spacing:1px; border-left:3px solid var(--dti-blue); padding-left:8px; }
+    .excluded-grants-section .rounded-2xl { border-radius:14px !important; border-color:var(--dti-line) !important; box-shadow:none !important; }
+    #screeningLoaderBox { border-radius:14px !important; border-width:1px !important; border-color:var(--dti-line) !important; }
+
     /* A4 決策簡報列印專用樣式 */
     @media print {
       header,
@@ -155,37 +220,20 @@
 </head>
 <body class="min-h-screen flex flex-col">
 
-  <!-- 頂部極簡緊湊導覽列 -->
-  <header class="bg-slate-900 text-white border-b border-slate-800 sticky top-0 z-30 shadow-md">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+  <!-- 頁首（與數位轉型學院官網一致的藍色漸層） -->
+  <header class="dti-top sticky top-0 z-30">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
-        <div class="w-10 h-9 px-2 rounded-xl bg-sky-200 text-sky-900 border border-sky-300 flex items-center justify-center font-extrabold text-sm tracking-tight shadow-sm">
-          DTI
-        </div>
+        <div class="dti-logo">DTI</div>
         <div>
-          <h1 class="text-lg sm:text-xl font-extrabold tracking-tight">數位轉型學院｜政府補助統編一鍵快選</h1>
+          <div class="dti-brand">數位轉型學院</div>
+          <div class="dti-brand-sub">政府補助媒合</div>
         </div>
       </div>
       <div class="flex flex-wrap items-center gap-2">
-        <a
-          id="linkToNoticeList"
-          href="./list.html"
-          class="px-3.5 py-2 rounded-xl bg-blue-600/30 hover:bg-blue-600/50 text-teal-200 text-sm font-bold border border-blue-400/40 transition flex items-center"
-          title="查看每月更新的政府補助公告與計畫總覽"
-        >
-          📋 補助公告總覽
-        </a>
-        <button
-          id="btn-large-text"
-          type="button"
-          aria-pressed="false"
-          class="px-3.5 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 text-sm font-bold border border-amber-400/40 transition"
-        >
-          🔠 長輩大字模式
-        </button>
-        <button id="btnResetAll" type="button" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold border border-slate-700 transition">
-          ↺ 重設條件
-        </button>
+        <a id="linkToNoticeList" href="./list.html" class="dti-top-btn" title="查看每月更新的政府補助公告與計畫總覽">補助公告總覽</a>
+        <button id="btn-large-text" type="button" aria-pressed="false" class="dti-top-btn">大字模式</button>
+        <button id="btnResetAll" type="button" class="dti-top-btn">重設條件</button>
       </div>
     </div>
   </header>
@@ -200,12 +248,12 @@
       <div class="space-y-2">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex flex-wrap items-center gap-2">
-            <label for="ubnInput" class="text-base sm:text-lg font-extrabold text-slate-900 flex items-center gap-2">
-              <span class="px-2.5 py-0.5 rounded-lg bg-blue-600 text-white text-sm font-bold">STEP 1</span>
-              請輸入 8 碼統編 或 公司名稱關鍵字
+            <label for="ubnInput" class="block">
+              <span class="dti-eyebrow">STEP 1・輸入公司資料</span>
+              <span class="dti-h1">輸入統編，找出貴公司可以申請的政府補助</span>
             </label>
           </div>
-          <span id="ubnChecksumTag" class="text-sm px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold border border-emerald-200">請輸入 8 碼統編 或 公司名稱</span>
+          <span id="ubnChecksumTag" class="text-sm text-slate-500">請輸入 8 碼統編 或 公司名稱</span>
         </div>
 
         <div class="flex flex-col sm:flex-row gap-2.5">
@@ -215,8 +263,8 @@
               type="text"
               autocomplete="off"
               value=""
-              placeholder="請輸入 8 碼統編 或 公司名稱關鍵字（如：00651251、哇寶、威鴻）"
-              class="w-full pl-4 pr-28 py-2.5 rounded-2xl border-2 border-slate-300 focus:border-blue-600 focus:ring-4 focus:ring-blue-100 outline-none text-lg sm:text-xl font-bold tracking-wide text-slate-900"
+              placeholder="8 碼統編或公司名稱，例如 00651251"
+              class="dti-input w-full pl-4 pr-28 py-3 outline-none text-lg text-slate-900"
             />
             <button
               id="btnClearUbn"
@@ -230,9 +278,9 @@
           <button
             id="btnLookupUbn"
             type="button"
-            class="px-7 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-base sm:text-lg whitespace-nowrap transition shadow-md"
+            class="dti-btn-primary px-8 py-3 text-base whitespace-nowrap"
           >
-            🔍 立即查詢補助
+            查詢補助
           </button>
         </div>
 
@@ -241,16 +289,16 @@
           <button
             id="btnQuick3Questions"
             type="button"
-            class="w-full sm:w-auto px-4 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-900 font-extrabold text-sm sm:text-base border border-indigo-200 transition flex items-center justify-center sm:justify-start gap-2"
+            class="dti-link-btn"
           >
-            <span>⚡ 忘記統編？點此用 30 秒三問快篩（選產業／人數／有無工廠）</span>
-            <span class="text-indigo-600">▾</span>
+            <span>沒有統編？用 3 個問題快速篩選（產業・人數・工廠）</span>
+            <span>▾</span>
           </button>
         </div>
       </div>
 
-      <!-- 1B. 一行式工商與人數膠囊摘要列（初始採收合狀態，點擊展開：工商條件 ➔ 公司人數 ➔ 進階篩選） -->
-      <div class="rounded-2xl bg-slate-100 border border-slate-200/90 px-3.5 py-2.5">
+      <!-- 1B. 一行式工商與人數膠囊摘要列（初始採收合狀態，點擊展開：工商條件 公司人數 進階篩選） -->
+      <div class="dti-profile">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div id="companySummaryPills" class="flex flex-wrap items-center gap-1.5 text-sm sm:text-base">
             <!-- 由 JS 填入一行式膠囊摘要 -->
@@ -258,18 +306,18 @@
           <button
             id="btnToggleCompanyDrawer"
             type="button"
-            class="filter-controls-toggle text-sm font-semibold text-blue-700 hover:text-blue-900 whitespace-nowrap flex items-center gap-1 px-3.5 py-2 rounded-xl bg-white border border-slate-200 shadow-sm transition"
+            class="filter-controls-toggle dti-link-btn whitespace-nowrap"
           >
-            <span id="companyDrawerBtnText">⚙️ 檢視或修改工商與人數條件 ▾</span>
+            <span id="companyDrawerBtnText">檢視或修改工商與人數條件 ▾</span>
           </button>
         </div>
 
-        <!-- 初始收合抽屜（#companyDetailDrawer）：依序收納「工商條件 ➔ 公司人數 ➔ 進階篩選」 -->
+        <!-- 初始收合抽屜（#companyDetailDrawer）：依序收納「工商條件 公司人數 進階篩選」 -->
         <div id="companyDetailDrawer" class="hidden mt-3.5 pt-3.5 border-t border-slate-200/80 space-y-4">
           <!-- (1) 工商登記基本條件 -->
           <div class="space-y-2.5">
             <div class="text-base font-extrabold text-slate-800 flex items-center gap-1.5">
-              <span>🏛️</span> 1. 工商登記基本條件（選縣市／產業業別／有無工廠）
+              <span></span> 1. 工商登記基本條件（選縣市／產業業別／有無工廠）
             </div>
             <div id="companyFullMeta" class="text-sm sm:text-base text-slate-700 bg-white p-3.5 rounded-xl border border-slate-200"></div>
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 text-sm sm:text-base bg-white p-3.5 rounded-xl border border-slate-200">
@@ -306,14 +354,14 @@
               </div>
               <div>
                 <label for="simSector" class="block text-sm font-bold text-slate-700 mb-1">主要產業別（三問之 1）</label>
-                <select id="simSector" class="w-full p-2.5 rounded-xl border-2 border-blue-300 bg-blue-50/40 font-bold text-slate-900">
+                <select id="simSector" class="w-full p-2.5 rounded-xl border border-slate-300 bg-slate-50 font-medium text-slate-900">
                   <option value="service">服務業（商業／軟體／餐飲／顧問）</option>
                   <option value="manufacturing">製造業（工廠／加工／設備製造）</option>
                 </select>
               </div>
               <div>
                 <label for="simFactory" class="block text-sm font-bold text-slate-700 mb-1">工廠登記狀態（三問之 2）</label>
-                <select id="simFactory" class="w-full p-2.5 rounded-xl border-2 border-blue-300 bg-blue-50/40 font-bold text-slate-900">
+                <select id="simFactory" class="w-full p-2.5 rounded-xl border border-slate-300 bg-slate-50 font-medium text-slate-900">
                   <option value="false">無工廠登記（純公司／門市／協會）</option>
                   <option value="true">具備合法工廠登記（或特定工廠）</option>
                 </select>
@@ -324,19 +372,19 @@
           <!-- (2) 公司員工人數區塊（放在工商條件正下方） -->
           <div class="space-y-2 pt-2 border-t border-slate-200/80">
             <div class="text-base font-extrabold text-slate-800 flex items-center gap-1.5">
-              <span>👥</span> 2. 貴公司目前勞保投保員工人數區間（三問之 3）
+              <span></span> 2. 貴公司目前勞保投保員工人數區間（三問之 3）
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
               <button data-emp="under30" type="button" class="emp-btn employee-size-card emp-active py-3 px-4 rounded-xl border-2 border-slate-200 bg-white text-left hover:border-blue-400 transition">
-                <div class="font-extrabold text-base text-slate-900">👤 30 人以下（含微型）</div>
+                <div class="font-extrabold text-base text-slate-900">30 人以下（含微型）</div>
                 <div class="text-sm text-slate-600 mt-0.5">可申請最高 10 萬數位培力實報實銷</div>
               </button>
               <button data-emp="31to199" type="button" class="emp-btn employee-size-card py-3 px-4 rounded-xl border-2 border-slate-200 bg-white text-left hover:border-blue-400 transition">
-                <div class="font-extrabold text-base text-slate-900">👥 31 ～ 199 人</div>
+                <div class="font-extrabold text-base text-slate-900">31 ～ 199 人</div>
                 <div class="text-sm text-slate-600 mt-0.5">符合中小企業主力研發與轉型補助</div>
               </button>
               <button data-emp="over200" type="button" class="emp-btn employee-size-card py-3 px-4 rounded-xl border-2 border-slate-200 bg-white text-left hover:border-blue-400 transition">
-                <div class="font-extrabold text-base text-slate-900">🏢 200 人以上</div>
+                <div class="font-extrabold text-base text-slate-900">200 人以上</div>
                 <div class="text-sm text-slate-600 mt-0.5">適用大型企業產創平台與人培計畫</div>
               </button>
             </div>
@@ -346,7 +394,7 @@
           <div id="advancedFilterDrawer" class="p-3.5 rounded-xl bg-white border border-slate-200 space-y-2.5 text-sm sm:text-base">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="text-base font-extrabold text-slate-800 flex items-center gap-1.5">
-                <span>🛡️</span> 3. 進階篩選條件（精確人數／同年度互斥與截止過濾）
+                <span></span> 3. 進階篩選條件（精確人數／同年度互斥與截止過濾）
               </div>
               <div class="flex items-center gap-2">
                 <label for="exactEmpCount" class="text-sm font-bold text-slate-700">精確勞保人數：</label>
@@ -373,36 +421,33 @@
       </div>
 
       <!-- 1C. 單行轉型方向過濾鈕（右上角圓形紅標顯示各分類符合件數） -->
-      <div class="category-tabs flex items-center gap-2.5 overflow-x-auto no-scrollbar pt-2.5 pb-1 pr-2" id="goalGroup">
-        <span class="text-sm sm:text-base font-extrabold text-slate-700 whitespace-nowrap shrink-0 flex items-center gap-1">
-          🎯 轉型方向：
-        </span>
+      <div class="category-tabs dti-tabs flex items-center overflow-x-auto no-scrollbar" id="goalGroup">
         <button data-goal="all" type="button" class="goal-btn category-tab-pill relative pill-active text-sm sm:text-base px-4 py-2 rounded-xl border border-slate-300 bg-white font-bold whitespace-nowrap shrink-0 transition">
-          <span>全部需求</span>
+          <span>全部</span>
           <span id="goalBadge-all" class="goal-count-badge">0</span>
         </button>
         <button data-goal="cloud_ai" type="button" class="goal-btn category-tab-pill relative text-sm sm:text-base px-4 py-2 rounded-xl border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 font-semibold whitespace-nowrap shrink-0 transition">
-          <span>01 AI 與雲端</span>
+          <span>AI 與雲端</span>
           <span id="goalBadge-cloud_ai" class="goal-count-badge">0</span>
         </button>
         <button data-goal="rd_innov" type="button" class="goal-btn category-tab-pill relative text-sm sm:text-base px-4 py-2 rounded-xl border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 font-semibold whitespace-nowrap shrink-0 transition">
-          <span>02 研發創新</span>
+          <span>研發創新</span>
           <span id="goalBadge-rd_innov" class="goal-count-badge">0</span>
         </button>
         <button data-goal="training" type="button" class="goal-btn category-tab-pill relative text-sm sm:text-base px-4 py-2 rounded-xl border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 font-semibold whitespace-nowrap shrink-0 transition">
-          <span>03 人才培訓</span>
+          <span>人才培訓</span>
           <span id="goalBadge-training" class="goal-count-badge">0</span>
         </button>
         <button data-goal="smart_mfg" type="button" class="goal-btn category-tab-pill relative text-sm sm:text-base px-4 py-2 rounded-xl border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 font-semibold whitespace-nowrap shrink-0 transition">
-          <span>04 智慧製造</span>
+          <span>智慧製造</span>
           <span id="goalBadge-smart_mfg" class="goal-count-badge">0</span>
         </button>
         <button data-goal="carbon" type="button" class="goal-btn category-tab-pill relative text-sm sm:text-base px-4 py-2 rounded-xl border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 font-semibold whitespace-nowrap shrink-0 transition">
-          <span>05 淨零節能</span>
+          <span>淨零節能</span>
           <span id="goalBadge-carbon" class="goal-count-badge">0</span>
         </button>
         <button data-goal="export_mkt" type="button" class="goal-btn category-tab-pill relative text-sm sm:text-base px-4 py-2 rounded-xl border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 font-semibold whitespace-nowrap shrink-0 transition">
-          <span>06 行銷海外</span>
+          <span>行銷海外</span>
           <span id="goalBadge-export_mkt" class="goal-count-badge">0</span>
         </button>
       </div>
@@ -410,21 +455,21 @@
     </section>
 
     <!-- ==================== 區塊 2：第一屏立即可見——符合資格總覽（白話決策指標 ＋ 一鍵 LINE 交辦幕僚 ＋ A4 簡報列印） ==================== -->
-    <section class="bg-gradient-to-br from-slate-900 via-blue-950 to-indigo-950 text-white rounded-3xl p-4 sm:p-6 shadow-lg space-y-4">
+    <section class="dti-summary text-white p-5 sm:p-7 space-y-5">
 
       <!-- 頂部總額統計與一鍵交辦／匯出按鈕群 -->
       <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-white/15 pb-4">
-        <div class="space-y-1">
-          <h2 id="portfolioHeadline" class="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight">
-            符合資格共 <span id="countUpCases" class="text-amber-300 underline font-mono">0</span> 案｜最高可申請總額 NT$ <span id="countUpMaxMan" class="text-emerald-300 font-mono">0</span> 萬元
-          </h2>
-          <p id="portfolioSubheadline" class="text-sm sm:text-base text-blue-100 flex flex-wrap items-center gap-1.5">
-            <span>🎯 依歷史過件率折算・預估可入袋總額：約 <strong id="countUpExpectedMan" class="font-mono text-amber-300 text-lg">0</strong> 萬元</span>
-            <span
-              class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-white/20 text-white text-xs font-bold cursor-help"
-              title="預估入袋金額計算公式：各計畫最高補助上限 × 歷史過件難易度權重（例如實報實銷培訓案過件率約 88%，大型研發案約 48%～65%）"
-            >?</span>
-          </p>
+        <div class="space-y-2">
+          <p class="dti-sum-label">符合資格的補助</p>
+          <div id="portfolioHeadline" class="flex flex-wrap items-end gap-x-10 gap-y-3">
+            <div><span id="countUpCases" class="dti-big">0</span><span class="dti-unit">案</span><p class="dti-sum-cap">符合資格的計畫</p></div>
+            <div><span id="countUpMaxMan" class="dti-big">0</span><span class="dti-unit">萬元</span><p class="dti-sum-cap">最高可申請總額</p></div>
+            <div id="portfolioSubheadline">
+              <span id="countUpExpectedMan" class="dti-big dti-sky">0</span><span class="dti-unit">萬元</span>
+              <p class="dti-sum-cap">依歷年過件率預估可入袋
+                <span class="dti-q" title="預估入袋金額＝各計畫最高補助上限 × 歷年過件率（例如實報實銷培訓案約 88%，大型研發案約 48%～65%）">?</span></p>
+            </div>
+          </div>
         </div>
 
         <!-- 老闆一鍵交辦與簡報匯出按鈕列 -->
@@ -432,17 +477,17 @@
           <button
             id="btnShareAssistant"
             type="button"
-            class="px-4 py-2.5 rounded-2xl bg-[#06C755] hover:bg-[#05b34c] text-white font-extrabold text-sm sm:text-base transition shadow-lg flex items-center justify-center gap-2 whitespace-nowrap"
+            class="dti-btn-line px-5 py-2.5 text-sm sm:text-base whitespace-nowrap"
           >
-            <span>📤</span> LINE分享
+            分享到 LINE
           </button>
           <div class="flex flex-col items-end gap-1">
             <button
               id="btnPrintPdf"
               type="button"
-              class="w-full px-4 py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 text-white border border-white/30 font-extrabold text-sm sm:text-base transition flex items-center justify-center gap-1.5 whitespace-nowrap"
+              class="dti-btn-ghost w-full px-5 py-2.5 text-sm sm:text-base whitespace-nowrap"
             >
-              <span>📄</span> 匯出 A4 決策簡報 (PDF / 列印)
+              匯出 A4 簡報（PDF／列印）
             </button>
             <button
               id="btnExportChecklist"
@@ -450,7 +495,7 @@
               style="min-height: 28px;"
               class="text-xs sm:text-sm text-blue-200 hover:text-white underline px-1 py-0.5"
             >
-              📥 下載純文字檢核表 (.txt)
+              下載文字版檢核表（.txt）
             </button>
           </div>
         </div>
@@ -458,8 +503,8 @@
 
       <!-- 黃金 3 步推薦卡（點擊可跳轉展開下方對應卡片） -->
       <div class="space-y-1.5">
-        <div class="text-sm font-bold text-teal-300">📌 優先推薦「黃金 3 步組合包」（點擊卡片直接跳轉查看應備文件）：</div>
-        <div id="portfolioStepsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-3">
+        <div class="dti-sum-label">建議申請順序（點選可跳到該計畫）</div>
+        <div id="portfolioStepsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-5 pt-1">
           <!-- 由 JS 動態填入 Top 3 -->
         </div>
       </div>
@@ -471,19 +516,12 @@
           type="button"
           class="text-sm font-semibold text-blue-200 hover:text-white flex items-center gap-1.5 transition"
         >
-          <span id="chartDrawerBtnText">📊 點此展開「各計畫最高上限 vs. 預估入袋金額」對比圖 ▾</span>
+          <span id="chartDrawerBtnText">展開「最高補助 vs. 預估入袋」比較圖 ▾</span>
         </button>
 
-        <button
-          type="button"
-          onclick="openConsultModal('黃金 3 步組合包整體規劃')"
-          class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm sm:text-base transition shadow-md flex items-center gap-1.5"
-        >
-          <span>💬</span> 沒空寫計畫書？預約顧問免費初審
-        </button>
       </div>
 
-      <div id="chartDrawerContent" class="hidden mt-2 p-4 rounded-2xl bg-slate-900/90 border border-white/15 space-y-3">
+      <div id="chartDrawerContent" class="hidden mt-2 p-4 rounded-xl bg-white/5 border border-white/15 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2 text-sm text-slate-300">
           <span class="font-bold text-white">前 5 大符合計畫：最高補助上限 vs. 預估入袋金額（單位：萬元）</span>
           <div class="flex items-center gap-4">
@@ -500,17 +538,17 @@
     <section class="space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-2 px-1">
         <div class="flex items-center gap-2.5">
-          <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">✅ 符合貴公司資格的補助清單</h2>
-          <span id="eligibleCountBadge" class="px-3 py-0.5 rounded-full text-sm sm:text-base font-extrabold bg-emerald-100 text-emerald-800">
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900">符合資格的補助清單</h2>
+          <span id="eligibleCountBadge" class="dti-count">
             0 案
           </span>
         </div>
         <div class="action-buttons-row flex items-center gap-2">
           <button id="btnExpandAllCards" type="button" class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-sm font-bold text-blue-700 hover:bg-blue-50">
-            ➕ 展開全部細節
+            展開全部
           </button>
           <button id="btnCollapseAllCards" type="button" class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-sm font-bold text-slate-700 hover:bg-slate-100">
-            ➖ 全部收合
+            全部收合
           </button>
         </div>
       </div>
@@ -541,20 +579,20 @@
     </section>
 
     <!-- ==================== 區塊 3-1：更多可能符合的資源（每月自動彙整，條件由系統初判） ==================== -->
-    <section class="more-grants-section space-y-4 pt-4 border-t border-slate-200">
+    <section class="more-grants-section space-y-4 pt-6">
       <div class="space-y-1.5">
         <div class="flex flex-wrap items-center gap-2.5">
-          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">🔎 更多可能符合的資源</h2>
-          <span class="px-3 py-1 rounded-full bg-slate-900 text-white text-sm font-bold"><span id="moreCountText">0</span> 項</span>
-          <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-sm font-bold">每月自動更新</span>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900">更多可能符合的資源</h2>
+          <span class="dti-count"><span id="moreCountText">0</span> 項</span>
+          <span class="dti-tag">每月自動更新</span>
         </div>
         <p class="text-sm sm:text-base text-slate-600">
           系統每月從各政府機關網站彙整，已依您的條件排除明顯不符者。標示「?」的條件公告中未寫明，申請前請點開官方公告或申請須知確認。
         </p>
       </div>
-      <div id="moreTypeTabs" class="flex gap-2 overflow-x-auto pb-1"></div>
+      <div id="moreTypeTabs" class="dti-tabs flex overflow-x-auto no-scrollbar"></div>
       <div id="moreGrantsContainer" class="space-y-4"></div>
-      <button id="btnMoreGrants" type="button" class="hidden w-full sm:w-auto mx-auto block px-6 py-3 rounded-xl border border-slate-300 bg-white text-blue-700 font-extrabold hover:bg-blue-50 transition"></button>
+      <button id="btnMoreGrants" type="button" class="hidden w-full sm:w-auto mx-auto block px-6 py-2.5 rounded-lg border border-slate-300 bg-white text-blue-700 font-semibold hover:bg-blue-50 transition"></button>
     </section>
 
     <!-- ==================== 區塊 4：底部收合抽屜（已攔截的不符資格／外縣市／已截止補助案） ==================== -->
@@ -566,13 +604,13 @@
           class="w-full p-4 text-left flex flex-wrap items-center justify-between gap-3 hover:bg-slate-50 transition"
         >
           <div class="flex items-center gap-2.5">
-            <span class="px-3 py-1 rounded-lg bg-rose-100 text-rose-800 font-bold text-sm">自動防雷攔截</span>
+            <span class="dti-tag is-red">已排除</span>
             <span class="text-base font-bold text-slate-800">
-              🛡️ 系統已自動為您過濾 <span id="excludedCountText" class="text-rose-600 underline">0</span> 個不符資格、外縣市、互斥或已截止的補助案
+              系統已排除 <span id="excludedCountText" class="font-bold">0</span> 個不符資格、外縣市、互斥或已截止的補助
             </span>
           </div>
           <span id="excludedDrawerArrow" class="text-sm sm:text-base font-semibold text-blue-600">
-            點此展開查看剔除原因 ▾
+            查看原因 ▾
           </span>
         </button>
 
@@ -595,7 +633,7 @@
       <div class="flex items-start justify-between gap-3">
         <div>
           <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 font-extrabold text-xs">DTI 數位轉型學院・專家陪跑服務</span>
-          <h3 class="text-xl font-extrabold text-slate-900 mt-2">💬 預約顧問免費初審與送件評估</h3>
+          <h3 class="text-xl font-extrabold text-slate-900 mt-2">預約顧問免費初審與送件評估</h3>
         </div>
         <button type="button" onclick="closeConsultModal()" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm">✕ 關閉</button>
       </div>
@@ -609,7 +647,7 @@
           type="button"
           class="flex-1 py-3 px-4 rounded-2xl bg-[#06C755] hover:bg-[#05b34c] text-white font-extrabold text-base shadow-md transition"
         >
-          📲 複製初審單並開啟 LINE 預約
+          複製初審單並開啟 LINE 預約
         </button>
         <button
           type="button"
@@ -631,7 +669,7 @@
             L
           </div>
           <div>
-            <h3 class="text-xl font-extrabold text-slate-900">📤 LINE 分享補助快篩結果</h3>
+            <h3 class="text-xl font-extrabold text-slate-900">LINE 分享補助快篩結果</h3>
             <p class="text-xs sm:text-sm text-emerald-700 font-bold">✓ 已自動將下方完整摘要複製到您的剪貼簿！</p>
           </div>
         </div>
@@ -640,8 +678,8 @@
 
       <div class="space-y-1.5">
         <div class="flex items-center justify-between text-xs sm:text-sm font-bold text-slate-600">
-          <span>📋 分享摘要內容（可直接於電腦版 LINE 按 Cmd+V / Ctrl+V 貼上）：</span>
-          <button type="button" onclick="copyLineShareTextAgain()" class="text-blue-600 hover:underline font-extrabold" style="min-height:28px;">🔄 重新複製文字</button>
+          <span>分享摘要內容（可直接於電腦版 LINE 按 Cmd+V / Ctrl+V 貼上）：</span>
+          <button type="button" onclick="copyLineShareTextAgain()" class="text-blue-600 hover:underline font-extrabold" style="min-height:28px;">重新複製文字</button>
         </div>
         <textarea
           id="lineSharePreviewText"
@@ -657,14 +695,14 @@
           type="button"
           class="py-3 px-4 rounded-2xl bg-[#06C755] hover:bg-[#05b34c] text-white font-extrabold text-sm sm:text-base shadow-md transition flex items-center justify-center gap-2"
         >
-          <span>💬</span> 喚起電腦／手機 LINE App 傳送
+          <span></span> 喚起電腦／手機 LINE App 傳送
         </button>
         <button
           id="btnOpenLineWebPlugin"
           type="button"
           class="py-3 px-4 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-sm sm:text-base shadow-md transition flex items-center justify-center gap-2"
         >
-          <span>🌐</span> LINE 網頁版分享連結
+          <span></span> LINE 網頁版分享連結
         </button>
       </div>
     </div>
@@ -1136,7 +1174,7 @@
             "category": "cloud_ai",
             "categoryLabel": "01 AI 與雲端工具",
             "shortHighlight": "核給最高 15 萬數位點數（政府出資 50%），直接折抵雲市集工業館上架之 AI 瑕疵檢測、排程與碳盤查軟體。",
-            "easyTag": "🟢 點數直接折抵 · 免長篇計畫書",
+            "easyTag": "點數直接折抵 · 免長篇計畫書",
             "maxSubsidyMan": 15,
             "perEmployeeCapMan": null,
             "subsidyRatio": "政府補助 50% 點數直抵（每家最高核給 15 萬數位點數，廠商自籌 50%）",
@@ -1181,7 +1219,7 @@
             "category": "cloud_ai",
             "categoryLabel": "01 AI 與雲端工具",
             "shortHighlight": "聚焦數位基礎與數據應用，協助中小微企業媒合雲端數位工具、串接多元通路並提供分級轉型輔導。",
-            "easyTag": "🟢 門檻極低 · 含稅籍登記微企",
+            "easyTag": "門檻極低 · 含稅籍登記微企",
             "maxSubsidyMan": 10,
             "perEmployeeCapMan": null,
             "subsidyRatio": "政府提供免費數位工具媒合、分級數位課程與顧問駐廠輔導資源（價值約 10 萬元）",
@@ -1225,7 +1263,7 @@
             "category": "cloud_ai",
             "categoryLabel": "01 AI 與雲端工具",
             "shortHighlight": "補助批發零售、餐飲與生活服務業導入生成式 AI 客服、跨通路數據中台或智慧庫存系統。",
-            "easyTag": "🟡 需提轉型計畫書 · 補助 50%",
+            "easyTag": "需提轉型計畫書 · 補助 50%",
             "maxSubsidyMan": 150,
             "perEmployeeCapMan": null,
             "subsidyRatio": "單一企業最高 150 萬；多店／整合型最高 500 萬（補助上限 50%）",
@@ -1269,7 +1307,7 @@
             "category": "cloud_ai",
             "categoryLabel": "01 AI 與雲端工具",
             "shortHighlight": "協助商業服務業（含大型與中小型企業）導入數位經營管理系統、數據驅動價值創造與服務機器人示範應用。",
-            "easyTag": "🟢 大型與中小型商業服務業皆適用",
+            "easyTag": "大型與中小型商業服務業皆適用",
             "maxSubsidyMan": 150,
             "perEmployeeCapMan": null,
             "subsidyRatio": "單一服務業導入數位營運效能系統最高補助 50萬～150萬元（上限 50%）",
@@ -1313,7 +1351,7 @@
             "category": "cloud_ai",
             "categoryLabel": "01 AI 與雲端工具",
             "shortHighlight": "針對休憩服務、餐飲旅宿與生活服務業導入送餐／清潔／接待服務機器人與顧客數據分析平台提供示範補助與輔導。",
-            "easyTag": "🟡 解決服務業缺工與 AI 數據應用",
+            "easyTag": "解決服務業缺工與 AI 數據應用",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "每案示範應用補助與深度輔導最高 80萬～100萬元",
@@ -1356,7 +1394,7 @@
             "category": "cloud_ai",
             "categoryLabel": "01 AI 與雲端工具",
             "shortHighlight": "針對開發 AI 應用、SaaS 雲端平台或跨業導入 AI 商業驗證（PoC/PoB）之企業提供最高 300 萬補助。",
-            "easyTag": "🟡 AI 與軟體實證專案",
+            "easyTag": "AI 與軟體實證專案",
             "maxSubsidyMan": 300,
             "perEmployeeCapMan": null,
             "subsidyRatio": "每案最高補助 300 萬～500 萬（依徵案主題，補助上限 50%）",
@@ -1400,7 +1438,7 @@
             "category": "cloud_ai",
             "categoryLabel": "01 AI 與雲端工具",
             "shortHighlight": "本梯次（一般雲端方案）已於 2026/09/29 截止，系統自動為您攔截並引導改申辦 AI 工具庫點數。",
-            "easyTag": "⛔ 已截止梯次",
+            "easyTag": "已截止梯次",
             "maxSubsidyMan": 3,
             "perEmployeeCapMan": null,
             "subsidyRatio": "最高補助 3 萬點（50% 補助）",
@@ -1442,7 +1480,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "全台最知名中小企業研發補助！先期研究最高 150 萬、研究開發最高 1,200 萬，全年隨到隨審。",
-            "easyTag": "🟡 隨到隨審 · 需提創新研發計畫",
+            "easyTag": "隨到隨審 · 需提創新研發計畫",
             "maxSubsidyMan": 1200,
             "perEmployeeCapMan": null,
             "subsidyRatio": "Phase 1 先期研究最高 150 萬；Phase 2 研究開發最高 600萬/年（2年1,200萬），補助上限 50%",
@@ -1488,7 +1526,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "依據 AI 新十大建設推動，鼓勵中小企業結合深科技（AI、晶片、量子、綠能）進行跨域研發聯盟合作。",
-            "easyTag": "🟡 115/12/07 截止 · AI 新十大建設專案",
+            "easyTag": "115/12/07 截止 · AI 新十大建設專案",
             "maxSubsidyMan": 1500,
             "perEmployeeCapMan": null,
             "subsidyRatio": "跨域研發聯盟每案最高補助 1,000 萬～1,500 萬元（補助上限 50%）",
@@ -1532,7 +1570,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "商業服務業專屬研發補助！以「智慧化」與「低碳化」雙軸轉型為核心，個別創新最高 150 萬、合作創新最高 500 萬。",
-            "easyTag": "🟢 服務業研發首選 · 商業與公司登記皆可",
+            "easyTag": "服務業研發首選 · 商業與公司登記皆可",
             "maxSubsidyMan": 500,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別創新每案最高 150 萬元；合作創新（3家以上）最高 500 萬元（補助上限 50%）",
@@ -1576,7 +1614,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "不限中小企業（大型企業亦可申請），針對高值化產品與系統創新提供每年最高 200 萬至 1,000 萬補助。",
-            "easyTag": "🟠 大中型研發旗艦案",
+            "easyTag": "大中型研發旗艦案",
             "maxSubsidyMan": 1000,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別服務創新每案每年上限 200 萬；主題式／研發聯盟每年上限 1,000 萬（補助比例 40%~50%）",
@@ -1621,7 +1659,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "因應國際關稅與供應鏈變局，支持製造業投入高值化新產品研發轉型與智慧製造製程升級。",
-            "easyTag": "🟡 115年度重點支持專案 · 最高 500 萬",
+            "easyTag": "115年度重點支持專案 · 最高 500 萬",
             "maxSubsidyMan": 500,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個案補助最高 500 萬元（政府補助比例上限 50%）",
@@ -1664,7 +1702,7 @@
             "category": "training",
             "categoryLabel": "03 員工數位培訓",
             "shortHighlight": "每名員工補助 1 萬元（上限 10 萬），免寫長篇計畫書，上滿 12 小時數位課或買軟體憑發票實報實銷。",
-            "easyTag": "🟢 免寫長篇計畫書 · 實報實銷",
+            "easyTag": "免寫長篇計畫書 · 實報實銷",
             "maxSubsidyMan": 10,
             "perEmployeeCapMan": 1,
             "subsidyRatio": "實報實銷（每名本國籍員工最高 1 萬元，單一事業上限 10 萬元）",
@@ -1710,7 +1748,7 @@
             "category": "training",
             "categoryLabel": "03 員工數位培訓",
             "shortHighlight": "專為 30 人以下中小型製造業設計，每名員工補助 1 萬元培訓與軟體費（每家上限 10 萬元）。",
-            "easyTag": "🟢 免寫長篇計畫書 · 實報實銷",
+            "easyTag": "免寫長篇計畫書 · 實報實銷",
             "maxSubsidyMan": 10,
             "perEmployeeCapMan": 1,
             "subsidyRatio": "實報實銷（每名本國籍員工最高 1 萬元，單一事業上限 10 萬元）",
@@ -1755,7 +1793,7 @@
             "category": "training",
             "categoryLabel": "03 員工數位培訓",
             "shortHighlight": "未滿 51 人適用「小人提」（政府全額免費派師輔導內訓）；51 人以上適用「大人提」最高補助 200 萬。",
-            "easyTag": "🟢 小人提免自籌款 · 過件率高",
+            "easyTag": "小人提免自籌款 · 過件率高",
             "maxSubsidyMan": 200,
             "perEmployeeCapMan": null,
             "subsidyRatio": "小人提（未滿51人）政府全額補助訓練輔導；大人提（51人以上）最高補助 95萬～200萬元",
@@ -1800,7 +1838,7 @@
             "category": "training",
             "categoryLabel": "03 員工數位培訓",
             "shortHighlight": "針對商業服務業（含大型與中小企業）提供數位轉型人才培訓、AI 工具實作工作坊與跨域人才媒合輔導。",
-            "easyTag": "🟢 免費培訓與人才媒合資源",
+            "easyTag": "免費培訓與人才媒合資源",
             "maxSubsidyMan": 15,
             "perEmployeeCapMan": null,
             "subsidyRatio": "政府專案計畫支應數位職能培訓與人才媒合輔導（免企業自籌款）",
@@ -1843,7 +1881,7 @@
             "category": "smart_mfg",
             "categoryLabel": "04 智慧製造升級",
             "shortHighlight": "補助中小型工廠導入 IIoT 機聯網、AI 瑕疵視覺檢測、精實生產戰情室與生態系實作驗證。",
-            "easyTag": "🟡 智慧製造主力專案 · 補助 50%",
+            "easyTag": "智慧製造主力專案 · 補助 50%",
             "maxSubsidyMan": 500,
             "perEmployeeCapMan": null,
             "subsidyRatio": "每案最高補助 500 萬元（政府補助不超過總經費 50%）",
@@ -1887,7 +1925,7 @@
             "category": "smart_mfg",
             "categoryLabel": "04 智慧製造升級",
             "shortHighlight": "鼓勵中小型製造業二代接班人或核心轉型團隊運用 AI 與數位科技重塑商業模式與產線升級。",
-            "easyTag": "🟢 製造業二代接班／轉型專屬",
+            "easyTag": "製造業二代接班／轉型專屬",
             "maxSubsidyMan": 200,
             "perEmployeeCapMan": null,
             "subsidyRatio": "每案最高補助 150 萬～200 萬元（補助上限 50%）",
@@ -1930,7 +1968,7 @@
             "category": "smart_mfg",
             "categoryLabel": "04 智慧製造升級",
             "shortHighlight": "協助金屬機電、電子資訊、民生化工與車用運具製造業導入生產數據分析平台與 AI 製程優化技術。",
-            "easyTag": "🟡 產發署專業技術輔導與實證",
+            "easyTag": "產發署專業技術輔導與實證",
             "maxSubsidyMan": 150,
             "perEmployeeCapMan": null,
             "subsidyRatio": "政府專案經費補助與法人技術團隊駐廠輔導（每案約 80萬～150萬元規模）",
@@ -1972,7 +2010,7 @@
             "category": "carbon",
             "categoryLabel": "05 淨零與智慧節能",
             "shortHighlight": "導入線上預約、電子發票、智慧能源管理或即期品預測等數位工具且減碳達 0.5 噸以上即可申請。",
-            "easyTag": "🟡 單一應用 30 萬／整合 150 萬",
+            "easyTag": "單一應用 30 萬／整合 150 萬",
             "maxSubsidyMan": 150,
             "perEmployeeCapMan": null,
             "subsidyRatio": "單一服務應用類最高 30 萬；整合服務應用類最高 150 萬（補助上限 50%）",
@@ -2017,7 +2055,7 @@
             "category": "carbon",
             "categoryLabel": "05 淨零與智慧節能",
             "shortHighlight": "門市或辦公室汰換一級能效空調／冷凍櫃最高補助 50 萬；建置 BEMS 智慧電能管理系統最高 500 萬。",
-            "easyTag": "🟢 設備憑發票核銷／系統專案",
+            "easyTag": "設備憑發票核銷／系統專案",
             "maxSubsidyMan": 500,
             "perEmployeeCapMan": null,
             "subsidyRatio": "設備汰換最高 50 萬（補助 50%）；系統節能專案（導入 EMS 能源管理系統）最高 500 萬（補助 1/3）",
@@ -2061,7 +2099,7 @@
             "category": "carbon",
             "categoryLabel": "05 淨零與智慧節能",
             "shortHighlight": "補助工廠與企業購置高效率馬達、空壓機、通風機及水泵，一般上限 500 萬（年營收逾 1 億上限 1,500 萬），中小企業補助金額再乘 1.2 倍！",
-            "easyTag": "🟢 按設備規格定額補助 · 中小企業 1.2 倍",
+            "easyTag": "按設備規格定額補助 · 中小企業 1.2 倍",
             "maxSubsidyMan": 500,
             "perEmployeeCapMan": null,
             "subsidyRatio": "同一對象每年度上限 500 萬元（年營業額逾 1 億元者上限 1,500 萬元）；中小企業依基準乘以 1.2 倍",
@@ -2105,7 +2143,7 @@
             "category": "carbon",
             "categoryLabel": "05 淨零與智慧節能",
             "shortHighlight": "協助中小型工廠導入數位多功能電表、ICT 智慧能源監視管理系統、碳盤查查證輔導與深層節能診斷。",
-            "easyTag": "🟢 製造業與獨資合夥工廠皆可申請",
+            "easyTag": "製造業與獨資合夥工廠皆可申請",
             "maxSubsidyMan": 50,
             "perEmployeeCapMan": null,
             "subsidyRatio": "政府專案補助與專業團隊駐廠建置 ICT 能源監視／碳盤查輔導（每案價值約 30萬～50萬元）",
@@ -2148,7 +2186,7 @@
             "category": "carbon",
             "categoryLabel": "05 淨零與智慧節能",
             "shortHighlight": "補助工廠導入再生材料數位履歷追蹤系統、工業廢棄物高值化與綠色循環供應鏈驗證。",
-            "easyTag": "🟡 需提研發示範計畫書",
+            "easyTag": "需提研發示範計畫書",
             "maxSubsidyMan": 500,
             "perEmployeeCapMan": null,
             "subsidyRatio": "每案最高補助 300 萬～500 萬元",
@@ -2191,7 +2229,7 @@
             "category": "export_mkt",
             "categoryLabel": "06 數位行銷拓展",
             "shortHighlight": "補助具備出進口登記之企業架設多語系海外官網、跨境電商入駐與 Google/Meta 國際精準投放。",
-            "easyTag": "🟡 外銷與跨境電商專屬",
+            "easyTag": "外銷與跨境電商專屬",
             "maxSubsidyMan": 200,
             "perEmployeeCapMan": null,
             "subsidyRatio": "單一企業最高補助 200 萬元；多家聯合申請最高 500 萬元（補助上限 50%）",
@@ -2235,7 +2273,7 @@
             "category": "export_mkt",
             "categoryLabel": "06 數位行銷拓展",
             "shortHighlight": "協助傳統老店、糕餅業、商圈店家與生活服務業進行數位品牌重塑、OMO 跨境行銷與短鏈生活圈數位平台串接。",
-            "easyTag": "🟢 餐飲零售／老店品牌數位升級",
+            "easyTag": "餐飲零售／老店品牌數位升級",
             "maxSubsidyMan": 80,
             "perEmployeeCapMan": null,
             "subsidyRatio": "提供數位行銷診斷、品牌升級與數位平台導入專案補助輔導（每案約 30萬～80萬元）",
@@ -2279,7 +2317,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「臺北市」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。不限產業別（AI 軟體、數位內容、生技、綠色永續、品牌電商皆可），創業最高 100 萬、研發與品牌最高各 500 萬。",
-            "easyTag": "🟢 北市專屬 · 全年隨到隨審",
+            "easyTag": "北市專屬 · 全年隨到隨審",
             "maxSubsidyMan": 500,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 500 萬元（補助比例上限 50%）",
@@ -2324,7 +2362,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「新北市」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。數位轉型軟硬體導入、AI 智慧製造、新北創力坊創新研發與原創產品群募上市輔導。",
-            "easyTag": "🟢 新北在地中小企業專屬",
+            "easyTag": "新北在地中小企業專屬",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2369,7 +2407,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「基隆市」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：AI 人工智慧應用與技術、文化創意、港灣經濟、綠色永續。",
-            "easyTag": "🟢 基隆在地專屬 · 聯合最高 200 萬",
+            "easyTag": "基隆在地專屬 · 聯合最高 200 萬",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2414,7 +2452,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「桃園市」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：AI 應用服務、智慧製造、低碳應用。",
-            "easyTag": "🟢 桃園在地專屬 · 聚焦 AI 與智造",
+            "easyTag": "桃園在地專屬 · 聚焦 AI 與智造",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2459,7 +2497,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「新竹市」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：食品加工製造、資訊與數位、精密智造。",
-            "easyTag": "🟢 新竹市專屬 · 資訊數位加分",
+            "easyTag": "新竹市專屬 · 資訊數位加分",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2504,7 +2542,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「新竹縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：AI 人工智慧、低碳循環、生物醫學、精緻農業、文創觀光。",
-            "easyTag": "🟢 新竹縣專屬 · AI 與生醫低碳",
+            "easyTag": "新竹縣專屬 · AI 與生醫低碳",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2549,7 +2587,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「苗栗縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：農產加工及智慧農業、金屬製品、文創、綠色能源及節能減塑環保產業。",
-            "easyTag": "🟢 苗栗縣專屬 · 個別最高 100 萬",
+            "easyTag": "苗栗縣專屬 · 個別最高 100 萬",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2594,7 +2632,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「臺中市」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：半導體晶片、光電、精密機械、電動車、風電、航太、工具機、AI 人工智慧、無人機。",
-            "easyTag": "🟢 臺中在地專屬 · 聯合最高 200 萬",
+            "easyTag": "臺中在地專屬 · 聯合最高 200 萬",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2639,7 +2677,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「彰化縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度六大領域：智慧機械、車輛運輸（汽機車／自行車零組件）、民生化工、生技與食品、紡織、創新服務。",
-            "easyTag": "🟢 彰化縣專屬 · 聯合最高 200 萬",
+            "easyTag": "彰化縣專屬 · 聯合最高 200 萬",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2684,7 +2722,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「南投縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：農業食品、觀光休憩、生活工藝、機械電子。",
-            "easyTag": "🟢 南投縣專屬 · 在地傳產升級",
+            "easyTag": "南投縣專屬 · 在地傳產升級",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2729,7 +2767,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「雲林縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：農業農產品加工、紡織、文創、工業 4.0 製造生產。",
-            "easyTag": "🟢 雲林縣專屬 · 工業 4.0 與農產加工",
+            "easyTag": "雲林縣專屬 · 工業 4.0 與農產加工",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2774,7 +2812,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「嘉義縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：精密機械、食品與生技、健康照護、跨域應用。",
-            "easyTag": "🟢 嘉義縣專屬 · 精密機械與生技",
+            "easyTag": "嘉義縣專屬 · 精密機械與生技",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2819,7 +2857,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「嘉義市」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：健康永續、文化創意、食品暨生物科技、精密機械。",
-            "easyTag": "🟢 嘉義市專屬 · 數位服務與文創食品",
+            "easyTag": "嘉義市專屬 · 數位服務與文創食品",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2864,7 +2902,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「臺南市」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度五大領域：綠色科技、數位轉型、金屬機械與民生化工、運動健康、創新設計（主題聯盟最高 500 萬）。",
-            "easyTag": "🟢 臺南市專屬 · 設有數位轉型專組",
+            "easyTag": "臺南市專屬 · 設有數位轉型專組",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2909,7 +2947,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「高雄市」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：創新設計及服務、民生化工、生技醫材、金屬機械、數位科技。",
-            "easyTag": "🟢 高雄市專屬 · 數位科技與金屬機械",
+            "easyTag": "高雄市專屬 · 數位科技與金屬機械",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2954,7 +2992,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「屏東縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：永續農業、數位科技、永續觀光。",
-            "easyTag": "🟢 屏東縣專屬 · 數位科技專項",
+            "easyTag": "屏東縣專屬 · 數位科技專項",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -2999,7 +3037,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「宜蘭縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：觀光、六級產業、文創、高齡友善、綠能。",
-            "easyTag": "🟢 宜蘭縣專屬 · 觀光文創與綠能",
+            "easyTag": "宜蘭縣專屬 · 觀光文創與綠能",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -3044,7 +3082,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「花蓮縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：大健康城市、智慧應用、石材石藝、農業生技。",
-            "easyTag": "🟢 花蓮縣專屬 · 智慧應用加分",
+            "easyTag": "花蓮縣專屬 · 智慧應用加分",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -3089,7 +3127,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「臺東縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：綠色永續、農業暨食品科技、觀光暨文創。",
-            "easyTag": "🟢 臺東縣專屬 · 在地特色研發",
+            "easyTag": "臺東縣專屬 · 在地特色研發",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -3134,7 +3172,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「澎湖縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：觀光旅遊、文化創意、健康長照、食品加工、數位應用。",
-            "easyTag": "🟢 澎湖縣專屬 · 含數位應用領域",
+            "easyTag": "澎湖縣專屬 · 含數位應用領域",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -3179,7 +3217,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「金門縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：食品加工、民生產業、文創觀光。",
-            "easyTag": "🟢 金門縣專屬 · 個別最高 100 萬",
+            "easyTag": "金門縣專屬 · 個別最高 100 萬",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -3224,7 +3262,7 @@
             "category": "rd_innov",
             "categoryLabel": "02 企業研發創新",
             "shortHighlight": "設籍「連江縣」企業專屬地方研發與數位升級補助！只與同縣市企業競爭，過件率高。115年度選定特色產業：綠色永續、農漁產品、觀光暨文創、數位應用。",
-            "easyTag": "🟢 連江縣(馬祖)專屬 · 含數位應用",
+            "easyTag": "連江縣(馬祖)專屬 · 含數位應用",
             "maxSubsidyMan": 100,
             "perEmployeeCapMan": null,
             "subsidyRatio": "個別申請最高補助 100 萬元（補助比例上限 50%）",
@@ -3313,10 +3351,10 @@
       } catch (_) {}
       const btn = document.getElementById("btn-large-text");
       if (btn) {
-        btn.textContent = isLarge ? "🔠 標準字體" : "🔠 長輩大字模式";
+        btn.textContent = isLarge ? "標準字體" : "大字模式";
         btn.setAttribute("aria-pressed", String(isLarge));
       }
-      showToast(isLarge ? "已開啟「長輩大字模式（1.25倍放大）」" : "已恢復「標準字體大小」");
+      showToast(isLarge ? "已開啟大字模式" : "已恢復標準字體");
     }
 
     // 將過件權重轉為高管直覺白話燈號
@@ -3324,19 +3362,19 @@
       const pct = Math.round((Number(easeWeight) || 0.6) * 100);
       if (pct >= 80) {
         return {
-          badgeClass: "bg-emerald-100 text-emerald-900 border-emerald-300",
-          label: `🟢 過件率極高（${pct}%）・免寫厚重計畫書`
+          badgeClass: "", tone: "is-green",
+          label: `過件率約 ${pct}%・免寫計畫書`
         };
       }
       if (pct >= 60) {
         return {
-          badgeClass: "bg-blue-100 text-blue-900 border-blue-300",
-          label: `🟢 過件率高（${pct}%）・備妥計畫即可送審`
+          badgeClass: "", tone: "is-green",
+          label: `過件率約 ${pct}%`
         };
       }
       return {
-        badgeClass: "bg-amber-100 text-amber-900 border-amber-300",
-        label: `🟡 過件率中等（${pct}%）・需完整研發計畫`
+        badgeClass: "", tone: "is-amber",
+        label: `過件率約 ${pct}%・需完整計畫書`
       };
     }
 
@@ -3344,27 +3382,27 @@
     function getSelfFundingShortBadge(subsidyRatioText) {
       const txt = String(subsidyRatioText || "");
       if (txt.includes("實報實銷") || txt.includes("全額") || txt.includes("免企業自籌")) {
-        return "💰 100% 實報實銷／免企業自籌款";
+        return "實報實銷，免企業自籌";
       }
       if (txt.includes("1/3")) {
-        return "💰 政府補助 1/3（企業自籌 2/3）";
+        return "政府補助 1/3（自籌 2/3）";
       }
       if (txt.includes("40%~50%")) {
-        return "💰 政府補助 40%～50%（企業自籌 50%～60%）";
+        return "政府補助 40%～50%";
       }
-      return "💰 政府補助上限 50%（企業需自籌 50%）";
+      return "政府補助上限 50%";
     }
 
     // 從申請期限文字提取首屏「申請時程狀態」高對比摘要
     function getDeadlineShortBadge(deadlineText, isExpired) {
       const txt = String(deadlineText || "");
       if (isExpired) {
-        return { cls: "bg-rose-100 text-rose-800 border-rose-300", text: `⛔ ${txt}` };
+        return { cls: "text-rose-700", text: `已截止・${txt}` };
       }
       if (txt.includes("隨到隨審") || txt.includes("常態")) {
-        return { cls: "bg-emerald-50 text-emerald-800 border-emerald-300", text: `🟢 ${txt}` };
+        return { cls: "text-emerald-700", text: txt };
       }
-      return { cls: "bg-amber-50 text-amber-900 border-amber-300", text: `⏳ ${txt}` };
+      return { cls: "text-amber-700", text: txt };
     }
 
     // ==================== 4. 財政部 8 碼統編檢核碼演算法（標準權重 [1,2,1,2,1,2,4,1]） ====================
@@ -3735,16 +3773,16 @@
       }
 
       const sectorBadge = state.sector === "manufacturing"
-        ? `<span class="px-2.5 py-0.5 rounded-lg bg-indigo-100 text-indigo-800 font-bold text-sm">🏭 製造業 (${state.hasFactoryReg ? "有工廠登記" : "無廠登"})</span>`
-        : `<span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-800 font-bold text-sm">💼 ${state.sectorLabel || "商業服務業"}</span>`;
+        ? `<span class="px-2.5 py-0.5 rounded-lg bg-indigo-100 text-indigo-800 font-bold text-sm">製造業 (${state.hasFactoryReg ? "有工廠登記" : "無廠登"})</span>`
+        : `<span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-800 font-bold text-sm">${state.sectorLabel || "商業服務業"}</span>`;
 
       pillsEl.innerHTML = `
-        <span class="font-extrabold text-slate-900 text-base">🏢 ${state.companyName}</span>
+        <span class="font-extrabold text-slate-900 text-base">${state.companyName}</span>
         <span class="px-2.5 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700 font-mono text-sm">${state.ubn ? "統編 " + state.ubn : "未指定統編"}</span>
-        <span class="px-2.5 py-0.5 rounded-lg bg-blue-100 text-blue-800 font-bold text-sm">📍 ${state.county}</span>
-        <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 font-bold text-sm">💰 資本額 ${state.paidInCapitalMan.toLocaleString()} 萬</span>
+        <span class="px-2.5 py-0.5 rounded-lg bg-blue-100 text-blue-800 font-bold text-sm">${state.county}</span>
+        <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 font-bold text-sm">資本額 ${state.paidInCapitalMan.toLocaleString()} 萬</span>
         ${sectorBadge}
-        <span class="px-2.5 py-0.5 rounded-lg bg-teal-100 text-teal-800 font-bold text-sm">👥 ${getEmpRangeShortLabel()}</span>
+        <span class="px-2.5 py-0.5 rounded-lg bg-teal-100 text-teal-800 font-bold text-sm">${getEmpRangeShortLabel()}</span>
       `;
 
       metaEl.innerHTML = `
@@ -3782,7 +3820,7 @@
       if (top3.length === 0) {
         stepsEl.innerHTML = `
           <div class="col-span-3 p-4 rounded-2xl bg-white/10 border border-white/15 text-center text-blue-100 text-base">
-            目前篩選條件下無符合計畫，請於上方切換「全部需求」或展開「⚙️ 檢視或修改工商與人數條件」調整設定。
+            目前篩選條件下無符合計畫，請於上方切換「全部需求」或展開「檢視或修改工商與人數條件」調整設定。
           </div>
         `;
         chartEl.innerHTML = `<div class="text-slate-400 text-sm">無符合資料可繪製圖表</div>`;
@@ -3790,27 +3828,18 @@
       }
 
       const stepTitles = [
-        "優先第 1 步｜最快拿錢・保底首選",
-        "優先第 2 步｜主力研發／數位升級",
-        "優先第 3 步｜人才培訓／行銷疊加"
+        "最快拿到經費",
+        "研發與數位升級",
+        "人才與行銷"
       ];
 
       stepsEl.innerHTML = top3.map((item, idx) => `
-        <div
-          onclick="scrollToAndExpandCard('${item.grant.id}')"
-          class="cursor-pointer p-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 transition flex flex-col justify-between gap-2.5"
-        >
-          <div class="space-y-1">
-            <div class="text-xs sm:text-sm font-extrabold text-teal-300 tracking-wide">${stepTitles[idx] || "推薦組合"}</div>
-            <div class="text-base sm:text-lg font-extrabold text-white leading-snug">${item.grant.title}</div>
-            <div class="text-xs sm:text-sm text-blue-200">${item.grant.authority}</div>
-          </div>
-          <div class="pt-2.5 border-t border-white/10 flex flex-wrap items-baseline justify-between gap-1">
-            <div>
-              <span class="text-xs sm:text-sm text-blue-200">最高補助</span>
-              <span class="text-lg sm:text-xl font-extrabold text-amber-300 font-mono ml-1">${item.dynamicMaxMan.toLocaleString()} 萬</span>
-            </div>
-            <span class="text-xs sm:text-sm font-bold text-emerald-300">🎯 預估入袋 ${item.expectedValueMan} 萬 ➔</span>
+        <div onclick="scrollToAndExpandCard('${item.grant.id}')" class="dti-step cursor-pointer flex gap-3">
+          <span class="dti-step-n">${idx + 1}</span>
+          <div class="space-y-0.5">
+            <div class="dti-sum-cap">${stepTitles[idx] || "推薦組合"}</div>
+            <div class="text-base font-bold text-white leading-snug">${item.grant.title}</div>
+            <div class="text-sm dti-sky">最高 ${item.dynamicMaxMan.toLocaleString()} 萬・預估 ${item.expectedValueMan} 萬</div>
           </div>
         </div>
       `).join("");
@@ -3874,12 +3903,12 @@
             onclick="event.stopPropagation()"
             class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 font-bold text-sm transition flex items-center gap-1"
           >
-            📄 查看官方作業要點 ↗
+            查看官方作業要點 ↗
           </a>
         ` : "";
 
         return `
-          <article id="card-${g.id}" ${animStyle} class="${animClass} bg-white rounded-3xl border-2 ${isExpanded ? 'border-blue-500 shadow-md' : 'border-slate-200/90 hover:border-blue-300'} p-5 sm:p-6 transition">
+          <article id="card-${g.id}" ${animStyle} class="${animClass} dti-card ${isExpanded ? 'is-open' : ''} p-5 sm:p-6">
             <!-- 卡片首屏主視覺區（整塊標題與金額區皆可點擊展開抽屜） -->
             <div
               onclick="toggleCardDetail('${g.id}')"
@@ -3887,45 +3916,33 @@
             >
               <div class="space-y-2 flex-1">
                 <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-3 py-0.5 rounded-lg text-sm font-bold ${g.level === 'central' ? 'bg-blue-100 text-blue-900' : 'bg-teal-100 text-teal-900'}">
-                    ${g.levelLabel || '政府補助'} · ${g.authority}
-                  </span>
-                  <span class="px-3 py-0.5 rounded-lg bg-slate-100 text-slate-800 font-bold text-sm">
-                    ${g.categoryLabel}
-                  </span>
-                  <span class="px-3 py-0.5 rounded-lg border font-bold text-sm ${approvalInfo.badgeClass}">
-                    ${approvalInfo.label}
-                  </span>
+                  <span class="dti-tag">${g.level === 'central' ? '中央' : '地方'}・${g.authority}</span>
+                  <span class="dti-tag">${String(g.categoryLabel || '').replace(/^\d+\s*/, '')}</span>
+                  <span class="dti-tag ${approvalInfo.tone}">${approvalInfo.label}</span>
                 </div>
 
-                <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 leading-snug hover:text-blue-700 transition">
-                  ${idx + 1}. ${g.title}
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900 leading-snug hover:text-blue-700 transition">
+                  ${g.title}
                 </h3>
 
-                <p class="grant-card-details text-base text-slate-800 font-medium leading-relaxed">
-                  💡 ${g.shortHighlight}
+                <p class="grant-card-details text-base text-slate-700 leading-relaxed">
+                  ${g.shortHighlight}
                 </p>
 
                 <!-- 首屏直接露出「自籌款比例」與「申請時程／截止狀態」高對比財務指標列 -->
-                <div class="flex flex-wrap items-center gap-2 pt-1">
-                  <span class="px-3 py-1 rounded-xl bg-indigo-50 text-indigo-950 border border-indigo-200 font-bold text-sm">
-                    ${selfFundingBadge}
-                  </span>
-                  <span class="px-3 py-1 rounded-xl border font-bold text-sm ${deadlineBadge.cls}">
-                    ${deadlineBadge.text}
-                  </span>
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-1 pt-1 text-sm">
+                  <span class="text-slate-600">${selfFundingBadge}</span>
+                  <span class="font-semibold ${deadlineBadge.cls}">${deadlineBadge.text}</span>
                 </div>
               </div>
 
               <!-- 右側金額、白話預估入袋與申辦／初審按鈕 -->
-              <div class="flex flex-col sm:flex-row md:flex-col items-stretch sm:items-center md:items-end justify-between gap-3 pt-3 md:pt-0 border-t md:border-t-0 border-slate-100 shrink-0">
+              <div class="dti-card-side flex flex-col sm:flex-row md:flex-col items-stretch sm:items-center md:items-end justify-between gap-3 pt-3 md:pt-0 shrink-0">
                 <div class="text-left md:text-right space-y-0.5">
-                  <div class="text-sm font-bold text-slate-600">最高補助上限</div>
-                  <div class="text-2xl sm:text-3xl font-extrabold text-emerald-700 font-mono">
-                    NT$ ${item.dynamicMaxMan.toLocaleString()} 萬元
-                  </div>
-                  <div class="text-sm font-bold text-slate-700 flex items-center md:justify-end gap-1">
-                    <span>🎯 預估入袋金額：約 <strong class="text-blue-700 font-mono">${item.expectedValueMan} 萬元</strong></span>
+                  <div class="text-xs text-slate-500">最高補助</div>
+                  <div class="dti-amt">${item.dynamicMaxMan.toLocaleString()}<small> 萬元</small></div>
+                  <div class="text-sm text-emerald-700 flex items-center md:justify-end gap-1">
+                    <span>預估入袋約 ${item.expectedValueMan} 萬</span>
                     <span
                       onclick="event.stopPropagation()"
                       class="inline-flex items-center justify-center w-4 h-4 rounded-full bg-slate-200 text-slate-700 text-xs font-bold cursor-help"
@@ -3939,70 +3956,63 @@
                     href="${g.officialUrl}"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm sm:text-base transition shadow-sm flex items-center justify-center gap-1.5 whitespace-nowrap"
+                    class="dti-btn-dark px-5 py-2.5 text-sm sm:text-base flex items-center justify-center gap-1.5 whitespace-nowrap"
                   >
-                    <span>🔗 前往計畫申辦入口</span>
+                    <span>前往申辦</span>
                     <span>↗</span>
                   </a>
-                  <button
-                    type="button"
-                    onclick="openConsultModal('${g.title.replace(/'/g, "\\'")}')"
-                    class="px-3.5 py-2.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 font-extrabold text-sm transition flex items-center justify-center gap-1 whitespace-nowrap"
-                  >
-                    <span>💬 預約顧問初審</span>
-                  </button>
                 </div>
               </div>
             </div>
 
             <!-- 手風琴展開切換按鈕列（48px 高觸控熱區） -->
-            <div class="mt-3.5 pt-2.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
               <button
                 type="button"
                 onclick="toggleCardDetail('${g.id}')"
-                class="accordion-trigger w-full sm:w-auto px-3 py-2 rounded-xl hover:bg-blue-50 text-base font-extrabold text-blue-700 hover:text-blue-900 flex items-center justify-between sm:justify-start gap-2 transition"
+                class="accordion-trigger dti-link-btn w-full sm:w-auto"
               >
-                <span>${isExpanded ? '➖ 收合「老闆決策重點 ＆ 幕僚送件檢核表」 ▴' : '➕ 點選展開：👔 老闆看重點 vs. 📋 幕僚看執行（應備文件勾選） ▾'}</span>
+                <span>${isExpanded ? '收合詳細資料 ▴' : '展開：老闆決策重點・幕僚送件檢核表 ▾'}</span>
               </button>
               <span class="text-sm font-semibold text-slate-600">
                 應備文件進度：<strong id="docProgressText-${g.id}" class="text-blue-700 font-mono">已備齊 ${checkedCount}/${docsList.length} 項</strong>
               </span>
             </div>
 
-            <!-- 點選展開：左右雙欄【左欄：👔 老闆決策重點｜右欄：📋 幕僚送件執行】 -->
-            <div class="grant-card-drawer ${isExpanded ? 'grid' : 'hidden'} grid-cols-1 lg:grid-cols-2 gap-4 mt-3.5 pt-4 border-t border-slate-200 bg-slate-50 p-4 sm:p-5 rounded-2xl">
+            <!-- 點選展開：左右雙欄【左欄：老闆決策重點｜右欄：幕僚送件執行】 -->
+            <div class="grant-card-drawer ${isExpanded ? 'grid' : 'hidden'} grid-cols-1 lg:grid-cols-2 gap-4 mt-4 bg-slate-50 p-4 sm:p-5 rounded-xl">
 
-              <!-- 左欄：👔 老闆決策重點 -->
+              <!-- 左欄：老闆決策重點 -->
               <div class="space-y-3">
-                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-900 text-white font-extrabold text-sm">
-                  👔 老闆決策重點（財務額度、時程與防雷紅線）
+                <div class="dti-drawer-h">
+                  老闆決策重點（財務額度、時程與防雷紅線）
                 </div>
 
                 <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1.5">
-                  <div class="text-sm font-bold text-slate-500">💰 補助比例與額度計算</div>
+                  <div class="text-sm font-bold text-slate-500">補助比例與額度計算</div>
                   <div class="grant-card-details font-bold text-slate-900">${g.subsidyRatio}</div>
                 </div>
 
                 <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1.5">
-                  <div class="text-sm font-bold text-slate-500">⏰ 申請期限與審查門檻</div>
+                  <div class="text-sm font-bold text-slate-500">申請期限與審查門檻</div>
                   <div class="grant-card-details font-bold text-slate-900">${g.deadline}</div>
                   <div class="text-sm text-slate-700 pt-0.5">審查門檻：${g.difficulty}</div>
                 </div>
 
-                <div class="p-4 rounded-xl bg-rose-50 border-2 border-rose-200 text-rose-950 space-y-1.5">
+                <div class="p-4 rounded-xl bg-white border border-amber-200 text-slate-800 space-y-1.5">
                   <div class="font-extrabold text-base flex items-center gap-1.5">
-                    <span>⚖️</span> 資格紅線與互斥條款提醒
+                    <span></span> 資格紅線與互斥條款提醒
                   </div>
-                  <p class="grant-card-details text-rose-900 font-medium">${g.mutualExclusionNote}</p>
+                  <p class="grant-card-details text-slate-700">${g.mutualExclusionNote}</p>
                 </div>
               </div>
 
-              <!-- 右欄：📋 幕僚送件執行 -->
+              <!-- 右欄：幕僚送件執行 -->
               <div class="flex flex-col justify-between space-y-3">
                 <div class="space-y-3">
                   <div class="flex items-center justify-between gap-2">
-                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-blue-700 text-white font-extrabold text-sm">
-                      📋 幕僚送件執行（應備文件自我檢核）
+                    <span class="dti-drawer-h">
+                      幕僚送件執行（應備文件自我檢核）
                     </span>
                     <span id="docBadgeInside-${g.id}" class="px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-900 font-mono font-extrabold text-sm">
                       已備齊 ${checkedCount}/${docsList.length} 項
@@ -4035,18 +4045,11 @@
                     href="${g.officialUrl}"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-sm sm:text-base transition shadow-sm flex items-center gap-1.5"
+                    class="dti-btn-dark px-5 py-2.5 text-sm sm:text-base flex items-center gap-1.5"
                   >
-                    🔗 前往本案專屬申辦入口 ↗
+                    前往本案申辦入口 ↗
                   </a>
                   ${secondaryLinkHtml}
-                  <button
-                    type="button"
-                    onclick="openConsultModal('${g.title.replace(/'/g, "\\'")}')"
-                    class="px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm sm:text-base transition shadow-sm flex items-center gap-1.5"
-                  >
-                    💬 沒空寫計畫書？預約顧問免費初審
-                  </button>
                 </div>
               </div>
 
@@ -4076,15 +4079,15 @@
       document.getElementById("excludedCountText").textContent = excluded.length;
       const excludedEl = document.getElementById("excludedGrantsContainer");
       excludedEl.innerHTML = excluded.map(item => `
-        <div class="exclusion-reason-box p-4 rounded-xl bg-white border border-rose-200 flex flex-col justify-between gap-2.5">
+        <div class="exclusion-reason-box p-4 rounded-xl bg-white border border-slate-200 flex flex-col justify-between gap-2.5">
           <div>
             <div class="flex items-center justify-between gap-2">
               <span class="font-bold text-slate-900 text-base">${item.grant.title}</span>
               <span class="text-sm font-mono px-2.5 py-0.5 rounded bg-slate-100 text-slate-700 shrink-0">上限 ${item.grant.maxSubsidyMan} 萬</span>
             </div>
             <div class="text-sm text-slate-600 mt-0.5">${item.grant.authority}</div>
-            <ul class="mt-2 space-y-1.5 text-sm sm:text-base text-rose-800 font-medium">
-              ${item.reasons.map(r => `<li>❌ ${r}</li>`).join("")}
+            <ul class="mt-2 space-y-1 text-sm text-rose-700">
+              ${item.reasons.map(r => `<li>・${r}</li>`).join("")}
             </ul>
           </div>
           <div class="pt-2 border-t border-slate-100 flex justify-end">
@@ -4108,7 +4111,7 @@
       document.getElementById("moreCountText").textContent = list.length;
       document.getElementById("moreTypeTabs").innerHTML = MORE_TYPES.map(([k, l]) => `
         <button type="button" data-more-type="${k}"
-          class="category-tab-pill relative text-sm sm:text-base px-4 py-2 rounded-xl border border-slate-300 bg-white font-semibold whitespace-nowrap shrink-0 transition ${moreType === k ? "pill-active" : "text-slate-700 hover:bg-slate-50"}">
+          class="goal-btn whitespace-nowrap shrink-0 ${moreType === k ? "pill-active" : ""}">
           ${l} <span class="goal-count-badge">${counts[k] || 0}</span>
         </button>`).join("");
       document.querySelectorAll("[data-more-type]").forEach(b => b.onclick = () => { moreType = b.dataset.moreType; moreShown = 6; renderMoreList(moreLast); });
@@ -4128,38 +4131,38 @@
         if (Array.isArray(r.allowedCounties) && !r.allowedCounties.includes("ALL")) known.push("限" + r.allowedCounties.join("、"));
         const dl = getDeadlineShortBadge(g.deadline, g.isExpired);
         return `
-          <div class="bg-white rounded-3xl border border-slate-200 p-4 sm:p-5 shadow-sm">
+          <div class="dti-card p-5 sm:p-6">
             <div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
               <div class="space-y-2 flex-1">
                 <div class="flex flex-wrap items-center gap-2">
-                  <span class="px-3 py-0.5 rounded-lg text-sm font-bold ${g.level === "central" ? "bg-blue-100 text-blue-900" : "bg-teal-100 text-teal-900"}">${esc(g.levelLabel)} · ${esc(g.authority)}</span>
-                  ${g.category !== "other" ? `<span class="px-3 py-0.5 rounded-lg bg-slate-100 text-slate-800 font-bold text-sm">${esc(g.categoryLabel)}</span>` : ""}
-                  <span class="px-3 py-0.5 rounded-lg text-sm font-bold ${g.isNotice ? "bg-emerald-100 text-emerald-900" : "bg-indigo-50 text-indigo-900"}">${g.isNotice ? "📢 受理中公告" : esc(g.resourceType)}</span>
+                  <span class="dti-tag">${g.level === "central" ? "中央" : "地方"}・${esc(g.authority)}</span>
+                  ${g.category !== "other" ? `<span class="dti-tag">${esc(String(g.categoryLabel || "").replace(/^\d+\s*/, ""))}</span>` : ""}
+                  <span class="dti-tag ${g.isNotice ? "is-green" : ""}">${g.isNotice ? "受理中公告" : esc(g.resourceType)}</span>
                 </div>
-                <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 leading-snug">${esc(g.title)}</h3>
-                ${g.shortHighlight && g.shortHighlight !== g.title ? `<p class="text-base text-slate-800 font-medium leading-relaxed">💡 ${esc(g.shortHighlight)}</p>` : ""}
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900 leading-snug">${esc(g.title)}</h3>
+                ${g.shortHighlight && g.shortHighlight !== g.title ? `<p class="text-base text-slate-700 leading-relaxed">${esc(g.shortHighlight)}</p>` : ""}
                 <div class="flex flex-wrap items-center gap-2 pt-1">
-                  <span class="px-3 py-1 rounded-xl border font-bold text-sm ${dl.cls}">${dl.text}</span>
-                  ${known.map(k => `<span class="px-3 py-1 rounded-xl bg-emerald-50 text-emerald-900 border border-emerald-200 font-bold text-sm">✓ ${esc(k)}</span>`).join("")}
-                  ${e.pending.map(k => `<span class="px-3 py-1 rounded-xl bg-amber-50 text-amber-900 border border-amber-200 font-bold text-sm">? 公告未註明${esc(k)}</span>`).join("")}
+                  <span class="text-sm font-semibold ${dl.cls}">${dl.text}</span>
+                  ${known.map(k => `<span class="dti-chip is-green">✓ ${esc(k)}</span>`).join("")}
+                  ${e.pending.map(k => `<span class="dti-chip is-amber">? 未註明${esc(k)}</span>`).join("")}
                 </div>
               </div>
               <div class="flex flex-col sm:flex-row md:flex-col items-stretch sm:items-center md:items-end justify-between gap-3 pt-3 md:pt-0 border-t md:border-t-0 border-slate-100 shrink-0">
                 <div class="text-left md:text-right space-y-0.5">
-                  <div class="text-sm font-bold text-slate-600">最高補助上限</div>
-                  <div class="${g.maxSubsidyMan ? "text-2xl sm:text-3xl font-extrabold text-emerald-700 font-mono" : "text-base font-bold text-slate-700"}">
-                    ${g.maxSubsidyMan ? `NT$ ${Number(g.maxSubsidyMan).toLocaleString()} 萬元` : "依申請須知"}
+                  <div class="text-xs text-slate-500">最高補助</div>
+                  <div class="${g.maxSubsidyMan ? "dti-amt" : "text-base font-semibold text-slate-600"}">
+                    ${g.maxSubsidyMan ? `${Number(g.maxSubsidyMan).toLocaleString()}<small> 萬元</small>` : "依申請須知"}
                   </div>
                 </div>
                 <a href="${esc(g.officialUrl)}" target="_blank" rel="noopener noreferrer"
-                  class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm sm:text-base transition shadow-sm flex items-center justify-center gap-1.5 whitespace-nowrap">
-                  <span>🔗 查看官方公告</span><span>↗</span>
+                  class="dti-btn-dark px-5 py-2.5 text-sm sm:text-base flex items-center justify-center gap-1.5 whitespace-nowrap">
+                  <span>查看官方公告</span><span>↗</span>
                 </a>
               </div>
             </div>
-            ${(g.attachments || []).length ? `<div class="mt-3 pt-3 border-t border-slate-100 flex flex-wrap gap-2">${g.attachments.map(a => `<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-xl hover:underline">📄 ${esc(a.name)}</a>`).join("")}</div>` : ""}
+            ${(g.attachments || []).length ? `<div class="mt-3 pt-3 border-t border-slate-100 flex flex-wrap gap-2">${g.attachments.map(a => `<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-700 hover:underline">${esc(a.name)} ↗</a>`).join("")}</div>` : ""}
           </div>`;
-      }).join("") || `<div class="bg-white rounded-3xl border border-slate-200 p-6 text-center text-base text-slate-600">這個類型目前沒有其他符合的資源，可以切換上方的類型看看。</div>`;
+      }).join("") || `<div class="dti-card p-6 text-center text-base text-slate-600">這個類型目前沒有其他符合的資源，可以切換上方的類型看看。</div>`;
 
       const moreBtn = document.getElementById("btnMoreGrants");
       moreBtn.classList.toggle("hidden", shown.length <= moreShown);
@@ -4261,7 +4264,7 @@
         ta.select();
         try { document.execCommand("copy"); } catch (_) {}
       }
-      showToast("✅ 已複製完整補助摘要！可直接於 LINE 對話視窗貼上 (Cmd+V / Ctrl+V)");
+      showToast("已複製完整補助摘要！可直接於 LINE 對話視窗貼上 (Cmd+V / Ctrl+V)");
     };
 
     function triggerLineShareDialog(message, shareUrl) {
@@ -4292,7 +4295,7 @@
         btnApp.onclick = () => {
           // 喚起 macOS / Windows 電腦版 LINE App 並帶入完整文字
           window.location.href = `line://msg/text/${encodeURIComponent(fullTextWithUrl)}`;
-          showToast("✅ 正在喚起電腦版 LINE App（亦已複製文字，可直接 Cmd+V 貼上）！");
+          showToast("正在喚起電腦版 LINE App（亦已複製文字，可直接 Cmd+V 貼上）！");
         };
       }
 
@@ -4308,7 +4311,7 @@
         };
       }
 
-      showToast("✅ 已複製分享摘要！可點選「喚起 LINE App」或直接於 LINE 貼上");
+      showToast("已複製分享摘要！可點選「喚起 LINE App」或直接於 LINE 貼上");
     }
 
     function getValidSharePageUrl(is3dPage) {
@@ -4336,14 +4339,14 @@
       const ubnDisplay = state.ubn ? `（統編：${state.ubn}）` : "";
       const message = [
         `【2026 政府補助快篩結果分享】`,
-        `🏢 評估單位：${state.companyName}${ubnDisplay}`,
-        `✅ 符合資格：共 ${shownEligible.length} 案`,
-        `💰 最高可申請總額：NT$ ${totalMaxWan.toLocaleString()} 萬元（依歷史過件率折算預估入袋約 ${totalExpectedWan.toLocaleString()} 萬元）`,
+        `評估單位：${state.companyName}${ubnDisplay}`,
+        `符合資格：共 ${shownEligible.length} 案`,
+        `最高可申請總額：NT$ ${totalMaxWan.toLocaleString()} 萬元（依歷史過件率折算預估入袋約 ${totalExpectedWan.toLocaleString()} 萬元）`,
         ``,
-        `📌 優先評估「黃金 3 步組合包」：`,
+        `優先評估「黃金 3 步組合包」：`,
         top3Text || "  （請點開連結調整篩選條件）",
         ``,
-        `👉 點此查看完整應備文件與防雷紅線檢核表：`
+        `點此查看完整應備文件與防雷紅線檢核表：`
       ].join("\n");
 
       triggerLineShareDialog(message, shareUrl);
@@ -4355,9 +4358,9 @@
       const summaryEl = document.getElementById("consultModalSummary");
       if (summaryEl) {
         summaryEl.innerHTML = `
-          <div><strong>🏢 申請單位：</strong>${state.companyName}（統編：${state.ubn}）</div>
-          <div><strong>📍 基本條件：</strong>${state.county} · 資本額 ${state.paidInCapitalMan.toLocaleString()} 萬 · 勞保約 ${state.exactEmpCount} 人</div>
-          <div><strong>🎯 諮詢標的：</strong><span class="text-blue-700 font-bold">${state.selectedConsultGrant}</span></div>
+          <div><strong>申請單位：</strong>${state.companyName}（統編：${state.ubn}）</div>
+          <div><strong>基本條件：</strong>${state.county} · 資本額 ${state.paidInCapitalMan.toLocaleString()} 萬 · 勞保約 ${state.exactEmpCount} 人</div>
+          <div><strong>諮詢標的：</strong><span class="text-blue-700 font-bold">${state.selectedConsultGrant}</span></div>
         `;
       }
       if (modal) modal.classList.remove("hidden");
@@ -4427,7 +4430,7 @@
       const btnEl = document.getElementById("btnLookupUbn");
 
       if (!rawInput) {
-        tagEl.textContent = "⚠️ 請輸入 8 碼統編 或 公司名稱關鍵字";
+        tagEl.textContent = "請輸入 8 碼統編 或 公司名稱關鍵字";
         tagEl.className = "text-sm px-3 py-1 rounded-full bg-amber-50 text-amber-800 font-semibold border border-amber-300";
         showToast("請輸入 8 碼統編或公司名稱關鍵字");
         return;
@@ -4435,7 +4438,7 @@
 
       // 支援「公司名稱關鍵字」直接檢索
       if (!/^\d{8}$/.test(digitsOnly) && !/^\d+$/.test(rawInput)) {
-        tagEl.textContent = `🔄 正在以關鍵字「${rawInput}」搜尋全國商工資料庫...`;
+        tagEl.textContent = `正在以關鍵字「${rawInput}」搜尋全國商工資料庫...`;
         tagEl.className = "text-sm px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-semibold border border-blue-200";
         btnEl.disabled = true;
         const kwResult = await searchCompanyByKeyword(rawInput);
@@ -4449,12 +4452,12 @@
           applyCompanyRecord(rec, `已找到「${rec.name}（${rec.ubn}）」，正在篩選適合案件...`, false);
           return;
         } else {
-          tagEl.textContent = `⚠️ 查無「${rawInput}」對應統編，已展開下方 30 秒三問快篩供您直接選填`;
+          tagEl.textContent = `查無「${rawInput}」對應統編，已展開下方 30 秒三問快篩供您直接選填`;
           tagEl.className = "text-sm px-3 py-1 rounded-full bg-amber-50 text-amber-800 font-semibold border border-amber-300";
           state.isDefaultPreview = false;
           state.companyName = rawInput;
           document.getElementById("companyDetailDrawer").classList.remove("hidden");
-          document.getElementById("companyDrawerBtnText").textContent = "⚙️ 收合工商與人數條件 ▴";
+          document.getElementById("companyDrawerBtnText").textContent = "收合工商與人數條件 ▴";
           renderAll(true);
           showToast(`已帶入「${rawInput}」並展開三問快篩面板`);
           return;
@@ -4463,7 +4466,7 @@
 
       const raw = digitsOnly;
       if (!/^\d{8}$/.test(raw)) {
-        tagEl.textContent = "⚠️ 統編須為 8 碼數字（或可直接輸入公司名稱關鍵字）";
+        tagEl.textContent = "統編須為 8 碼數字（或可直接輸入公司名稱關鍵字）";
         tagEl.className = "text-sm px-3 py-1 rounded-full bg-amber-50 text-amber-800 font-semibold border border-amber-300";
         showToast("請輸入完整 8 碼統編，或直接輸入公司名稱關鍵字");
         return;
@@ -4471,7 +4474,7 @@
 
       const isValidChecksum = validateTaiwanUBN(raw);
 
-      tagEl.textContent = "🔄 正在連線全國開放資料 API 查詢統編...";
+      tagEl.textContent = "正在連線全國開放資料 API 查詢統編...";
       tagEl.className = "text-sm px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-semibold border border-blue-200";
       btnEl.disabled = true;
 
@@ -4519,14 +4522,14 @@
 
       tagEl.textContent = isValidChecksum
         ? "✓ 統編檢核通過（查無公開登記，已帶入下方條件進行補助篩選）"
-        : "⚠️ 非標準檢核碼（已帶入下方條件進行模擬篩選）";
+        : "非標準檢核碼（已帶入下方條件進行模擬篩選）";
       tagEl.className = "text-sm px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-semibold border border-blue-200";
       state.isDefaultPreview = false;
       state.ubn = raw;
       state.companyName = `查詢組織／企業（統編 ${raw}）`;
       state.findbizUrl = `https://findbiz.nat.gov.tw/fts/company/${raw}`;
       document.getElementById("companyDetailDrawer").classList.remove("hidden");
-      document.getElementById("companyDrawerBtnText").textContent = "⚙️ 收合工商與人數條件 ▴";
+      document.getElementById("companyDrawerBtnText").textContent = "收合工商與人數條件 ▴";
       renderAll(true);
       showToast(`已帶入統編 ${raw} 並啟動補助篩選，可於展開面板微調縣市與業別`);
     }
@@ -4608,7 +4611,7 @@
           document.body.classList.add("large-text-mode");
           const btnLarge = document.getElementById("btn-large-text");
           if (btnLarge) {
-            btnLarge.textContent = "🔠 標準字體";
+            btnLarge.textContent = "標準字體";
             btnLarge.setAttribute("aria-pressed", "true");
           }
         }
@@ -4645,7 +4648,7 @@
               tagEl.className = "text-sm px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold border border-emerald-200";
               handleUbnLookup();
             } else {
-              tagEl.textContent = "⚠️ 統編檢核碼非常規（可按「立即查詢補助」強制檢索）";
+              tagEl.textContent = "統編檢核碼非常規（可按「立即查詢補助」強制檢索）";
               tagEl.className = "text-sm px-3 py-1 rounded-full bg-amber-50 text-amber-800 font-semibold border border-amber-300";
             }
           } else {
@@ -4653,7 +4656,7 @@
             tagEl.className = "text-sm px-3 py-1 rounded-full bg-slate-100 text-slate-600 font-semibold border border-slate-200";
           }
         } else if (val.length > 0) {
-          tagEl.textContent = `🏢 公司名稱關鍵字模式（請按「🔍 立即查詢補助」或 Enter）`;
+          tagEl.textContent = `公司名稱關鍵字模式（請按「立即查詢補助」或 Enter）`;
           tagEl.className = "text-sm px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-semibold border border-blue-200";
         }
       });
@@ -4669,10 +4672,10 @@
       document.getElementById("btnQuick3Questions").addEventListener("click", () => {
         const drawer = document.getElementById("companyDetailDrawer");
         drawer.classList.remove("hidden");
-        document.getElementById("companyDrawerBtnText").textContent = "⚙️ 收合工商與人數條件 ▴";
+        document.getElementById("companyDrawerBtnText").textContent = "收合工商與人數條件 ▴";
         drawer.scrollIntoView({ behavior: "smooth", block: "nearest" });
         document.getElementById("simSector").focus();
-        showToast("⚡ 已展開「30 秒三問快篩」：請選擇 1.產業別、2.有無工廠、3.員工人數！");
+        showToast("已展開「30 秒三問快篩」：請選擇 1.產業別、2.有無工廠、3.員工人數！");
       });
 
       // 工商、人數與進階條件手風琴切換
@@ -4680,8 +4683,8 @@
         const drawer = document.getElementById("companyDetailDrawer");
         const isHidden = drawer.classList.toggle("hidden");
         document.getElementById("companyDrawerBtnText").textContent = isHidden
-          ? "⚙️ 檢視或修改工商與人數條件 ▾"
-          : "⚙️ 收合工商與人數條件 ▴";
+          ? "檢視或修改工商與人數條件 ▾"
+          : "收合工商與人數條件 ▴";
       });
 
       // 工商模擬欄位變更
@@ -4758,8 +4761,8 @@
         const content = document.getElementById("chartDrawerContent");
         const isHidden = content.classList.toggle("hidden");
         document.getElementById("chartDrawerBtnText").textContent = isHidden
-          ? "📊 點此展開「各計畫最高上限 vs. 預估入袋金額」對比圖 ▾"
-          : "📊 收合「各計畫最高上限 vs. 預估入袋金額」對比圖 ▴";
+          ? "展開「最高補助 vs. 預估入袋」比較圖 ▾"
+          : "收合比較圖 ▴";
       });
 
       // 展開／收合全部卡片
@@ -4779,7 +4782,7 @@
         const el = document.getElementById("excludedDrawerContent");
         const isHidden = el.classList.toggle("hidden");
         document.getElementById("excludedDrawerArrow").textContent = isHidden
-          ? "點此展開查看剔除原因 ▾"
+          ? "查看原因 ▾"
           : "收合剔除清單 ▴";
       });
 
@@ -4794,16 +4797,16 @@
       document.getElementById("btnConfirmConsultLine").addEventListener("click", () => {
         const msg = [
           `【DTI 數位轉型學院｜預約政府補助顧問免費初審】`,
-          `🏢 諮詢單位：${state.companyName}（統編：${state.ubn}）`,
-          `📍 登記縣市：${state.county}｜實收資本額：${state.paidInCapitalMan.toLocaleString()} 萬元｜勞保人數：約 ${state.exactEmpCount} 人`,
-          `🎯 欲評估計畫：${state.selectedConsultGrant}`,
+          `諮詢單位：${state.companyName}（統編：${state.ubn}）`,
+          `登記縣市：${state.county}｜實收資本額：${state.paidInCapitalMan.toLocaleString()} 萬元｜勞保人數：約 ${state.exactEmpCount} 人`,
+          `欲評估計畫：${state.selectedConsultGrant}`,
           `請協助安排顧問進行 15 分鐘免費資格初審與送件規劃！`
         ].join("\n");
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(msg).catch(() => {});
         }
         window.closeConsultModal();
-        showToast("✅ 已複製「顧問免費初審預約單」！正在開啟 LINE 轉發...");
+        showToast("已複製「顧問免費初審預約單」！正在開啟 LINE 轉發...");
         triggerLineShareDialog(msg, getValidSharePageUrl(false));
       });
 
