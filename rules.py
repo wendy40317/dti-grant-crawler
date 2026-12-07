@@ -32,9 +32,11 @@ SVC_TITLE = re.compile(r"商業服務業|商圈|市集|餐飲|零售|服務業")
 
 
 def _text(g):
+    import attachments
     return (g.get("title", "") + "\n" +
             "\n".join(str(v) for k, v in (g.get("sections") or {}).items()
-                      if not any(c in k for c in ("聯絡", "窗口", "電話", "E-mail"))))
+                      if not any(c in k for c in ("聯絡", "窗口", "電話", "E-mail")))
+            + "\n" + attachments.text_for(g))          # 申請須知 PDF／Word 的文字（有讀到的話）
 
 
 def infer(g, county=""):

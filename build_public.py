@@ -23,8 +23,20 @@ COUNTIES = ["臺北市", "新北市", "基隆市", "桃園市", "新竹市", "�
             "金門縣", "連江縣"]
 
 
+CENTRAL = re.compile(r"國家發展委員會|國發會|經濟部|勞動部|數位發展部|文化部|農業部|環境部|國科會|國家科學及技術委員會|"
+                     r"衛生福利部|交通部|教育部|內政部|財政部|金融監督管理委員會|原住民族委員會|客家委員會")
+
+
 def county_of(g):
-    """地方政府的資源回傳縣市名稱；中央部會的回傳空字串（代表全國都適用）。"""
+    """地方政府的資源回傳縣市名稱；中央部會的回傳空字串（代表全國都適用）。
+    地方政府網站轉載的中央計畫（例如臺北市網站上的國發會地方創生補助）不算地方限定。"""
+    title = (g.get("title", "") or "").replace("台", "臺")
+    c = next((c for c in COUNTIES if c in title), "")
+    if c:
+        return c
+    body = " ".join(str(v) for v in (g.get("sections") or {}).values())[:300]
+    if CENTRAL.search(title + " " + body) or re.search(r"轉知|轉發|轉貼", title):
+        return ""
     for text in [g.get("authority", "")] + list(g.get("foundIn") or []):
         t = (text or "").replace("台", "臺")
         if "部" in t:          # 中央部會（經濟部、勞動部…）
@@ -74,7 +86,7 @@ def main():
     data = {
         "updated": (d.get("generatedAt") or datetime.now().strftime("%Y-%m-%d"))[:10],
         "since30": (datetime.now() - timedelta(days=30)).strftime("%Y-%m-%d"),
-        "sourceCount": len(sources),
+        "sourceCount": len([x for x in sources if not x.get("disabled")]),
         "notices": [{
             "title": n.get("title", ""), "url": n.get("officialUrl", ""), "authority": n.get("authority", ""),
             "status": n.get("statusHint", ""), "deadline": n.get("deadlineDate", ""),

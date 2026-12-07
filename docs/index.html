@@ -350,7 +350,8 @@
               </div>
               <div>
                 <label for="simCapital" class="block text-sm font-bold text-slate-700 mb-1">實收資本額 (萬元)</label>
-                <input id="simCapital" type="number" value="100" class="w-full p-2.5 rounded-xl border border-slate-300 bg-slate-50 font-mono font-bold" />
+                <input id="simCapital" type="text" inputmode="numeric" autocomplete="off" value="100" class="w-full p-2.5 rounded-xl border border-slate-300 bg-slate-50 font-semibold" style="font-variant-numeric:tabular-nums" />
+                <p id="simCapitalHint" class="text-xs text-slate-500 mt-1"></p>
               </div>
               <div>
                 <label for="simSector" class="block text-sm font-bold text-slate-700 mb-1">主要產業別（三問之 1）</label>
@@ -4099,6 +4100,22 @@
       `).join("");
     }
 
+    // 實收資本額：千分位顯示（4,407,147），下方換算成億元／萬元
+    function updateCapitalHint(man) {
+      const el = document.getElementById("simCapitalHint");
+      if (!el) return;
+      if (!man) { el.textContent = ""; return; }
+      const yi = man / 10000;
+      el.textContent = man >= 10000
+        ? `約新臺幣 ${yi >= 100 ? Math.round(yi).toLocaleString("en-US") : yi.toFixed(1).replace(/\.0$/, "")} 億元（超過 1 億元）`
+        : `新臺幣 ${man.toLocaleString("en-US")} 萬元（1 億元以下）`;
+    }
+    function setCapitalInput(man) {
+      const el = document.getElementById("simCapital");
+      if (el) el.value = Number(man).toLocaleString("en-US");
+      updateCapitalHint(Number(man));
+    }
+
     // ==================== 8-1. 更多可能符合的資源（每月自動彙整，條件由系統初判） ====================
     const MORE_TYPES = [["補助", "補助"], ["輔導", "輔導"], ["人才培訓", "人才培訓"], ["融資", "融資／投資"], ["all", "全部"]];
     let moreType = "補助", moreShown = 6, moreLast = [];
@@ -4410,7 +4427,7 @@
 
       document.getElementById("ubnInput").value = state.ubn;
       document.getElementById("simCounty").value = state.county;
-      document.getElementById("simCapital").value = state.paidInCapitalMan;
+      setCapitalInput(state.paidInCapitalMan);
       document.getElementById("simSector").value = state.sector;
       document.getElementById("simFactory").value = String(state.hasFactoryReg);
       document.getElementById("exactEmpCount").value = state.exactEmpCount;
@@ -4605,6 +4622,7 @@
     }
 
     document.addEventListener("DOMContentLoaded", async () => {
+      updateCapitalHint(state.paidInCapitalMan || 100);
       // 1. 初始化讀取長輩大字模式狀態
       try {
         if (localStorage.getItem("dti_large_text_mode") === "1") {
@@ -4695,7 +4713,10 @@
       });
       document.getElementById("simCapital").addEventListener("input", (e) => {
         state.isDefaultPreview = false;
-        state.paidInCapitalMan = Math.max(1, parseInt(e.target.value, 10) || 100);
+        const digits = e.target.value.replace(/[^\d]/g, "");
+        state.paidInCapitalMan = Math.max(1, parseInt(digits, 10) || 100);
+        e.target.value = digits ? Number(digits).toLocaleString("en-US") : "";
+        updateCapitalHint(digits ? Number(digits) : null);
         renderAll(true);
       });
       document.getElementById("simSector").addEventListener("change", (e) => {
@@ -4831,7 +4852,7 @@
         state.exactEmpCount = 15;
         document.getElementById("ubnInput").value = "";
         document.getElementById("simCounty").value = "臺北市";
-        document.getElementById("simCapital").value = 100;
+        setCapitalInput(100);
         document.getElementById("simSector").value = "service";
         document.getElementById("simFactory").value = "false";
         document.getElementById("exactEmpCount").value = 15;
@@ -4856,7 +4877,7 @@
         state.exactEmpCount = 15;
         document.getElementById("ubnInput").value = "";
         document.getElementById("simCounty").value = "臺北市";
-        document.getElementById("simCapital").value = 100;
+        setCapitalInput(100);
         document.getElementById("simSector").value = "service";
         document.getElementById("simFactory").value = "false";
         document.getElementById("exactEmpCount").value = 15;

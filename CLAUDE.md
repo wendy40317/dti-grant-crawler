@@ -68,6 +68,12 @@ python crawler.py --only 產發署     # 只跑特定來源
   docs/index.html 有改：evaluateGrant 多了 largeOnly、maxCapitalMan；auto 的資源顯示在「更多可能符合的資源」區（預設只顯示補助，可切換類型），不進主要結果與預估入袋金額。
   rules_confirmed.json（網址為 key）可人工覆寫程式判斷的條件。
 
+- 附件（2026-12-07）：attachments.py 讀公告附件（申請須知 PDF／docx／odt）找截止日與「每案最高補助」，不用 AI。
+  PDF 需要 pypdf（安裝PDF套件.bat）；讀過的文字存在 attachment_text/（gitignore，同一網址不重讀）。
+  crawler 在網頁沒寫截止日時用附件的截止日（deadlineFrom=附件），附件找到的金額存在 maxSubsidyMan；rules.py 判斷條件時也會看附件文字。
+  縣市判斷：標題有縣市名→地方；標題或內文開頭提到中央部會、或標題有「轉知」→全國。
+  sources.json 的 "disabled": true 可暫停來源（目前澎湖 SBIR 網站掛了）。
+
 ## 待辦
 - 驗證商發署 publicList/2 公告抓取（剛修正網址）
 - 截止日多在申請須知 PDF 裡，之後可考慮讀 PDF 文字（需安裝 pypdf）

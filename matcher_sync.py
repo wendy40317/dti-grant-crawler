@@ -55,7 +55,7 @@ def auto_entry(g, is_notice):
     if r["sectors"] is None:
         unknown.append("產業別")
     dl = g.get("deadlineDate", "")
-    amount = site_sync.amount_man(g)
+    amount = g.get("maxSubsidyMan") or site_sync.amount_man(g)     # 優先用申請須知裡的「每案最高補助」
     cat = g.get("category") if g.get("category") in CAT_CODES else "other"
     gid = "AUTO-" + hashlib.md5(url.encode("utf-8")).hexdigest()[:10].upper()
     return {

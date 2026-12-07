@@ -31,6 +31,7 @@ import urllib.request
 from datetime import datetime
 from pathlib import Path
 
+import attachments
 from classify import classify
 
 HERE = Path(__file__).resolve().parent
@@ -81,6 +82,7 @@ if hasattr(ssl, "VERIFY_X509_STRICT"):
     SSL_CONTEXT.verify_flags &= ~ssl.VERIFY_X509_STRICT
 
 FETCH_ERRORS = {}   # 網址 -> 抓不到的原因，寫進報告
+ATT_STATS = {}      # 附件讀取統計（寫進報告）
 
 
 # ---------------------------------------------------------------- 抓網頁
@@ -804,6 +806,7 @@ def run(args):
     DEBUG_SAVE_HTML = not args.no_save_html
 
     sources = json.loads(SOURCES_PATH.read_text(encoding="utf-8"))["sources"]
+    sources = [s for s in sources if not s.get("disabled")]      # 暫停的來源不抓
     if args.only:
         keys = [k.strip() for k in args.only.split(",") if k.strip()]
         sources = [s for s in sources if any(k in s["name"] for k in keys)]
@@ -881,6 +884,18 @@ def run(args):
             dl = find_deadline_date(d.get("fullText", ""))
             d["kind"], d["deadlineDate"] = "program", dl
             d["statusHint"] = status_from(dl, d.get("fullText", ""))
+        # 讀附件（申請須知 PDF／Word）：補上網頁沒寫的截止日和補助金額
+        if d.get("attachments"):
+            att_text = attachments.fetch_texts(d["attachments"], sys.modules[__name__], ATT_STATS)
+            if att_text:
+                if not d.get("deadlineDate"):
+                    adl = find_deadline_date(att_text)
+                    if adl:
+                        d["deadlineDate"], d["deadlineFrom"] = adl, "附件"
+                        d["statusHint"] = status_from(adl, d["title"])
+                amt = attachments.max_subsidy_man(att_text)
+                if amt:
+                    d["maxSubsidyMan"] = amt
         label = ("[新補助公告] " if meta["kind"] == "notice" else "") + d["title"]
         if not d["sections"] and meta["kind"] == "program":
             failures.append(f"計畫頁沒解析出任何欄位（請看 raw_html）：{u}")
@@ -954,6 +969,8 @@ def export_json(con, now):
             "kind": d.get("kind", "program"),
             "publishDate": d.get("publishDate", ""),
             "deadlineDate": d.get("deadlineDate", ""),
+            "deadlineFrom": d.get("deadlineFrom", ""),
+            "maxSubsidyMan": d.get("maxSubsidyMan"),
             "sourceCategories": json.loads(cats),
             "officialUrl": url,
             "programWebsite": d.get("website", ""),
@@ -989,12 +1006,15 @@ def write_report(now, new, changed, removed, unchanged, failures):
             return f"## {title}（0）\n\n無\n"
         return f"## {title}（{len(items)}）\n\n" + "\n".join(f"- {x}" for x in items) + "\n"
 
+    att = (f"附件（申請須知）：這次新讀 {ATT_STATS.get('read', 0)} 個、沿用存檔 {ATT_STATS.get('cached', 0)} 個"
+           + ("" if attachments.HAS_PDF else "；**尚未安裝 PDF 套件，PDF 附件沒有讀取（請點「安裝PDF套件.bat」）**")
+           + "\n\n")
     text = (f"# 補助資料更新報告｜{now}\n\n"
-            f"無變化：{unchanged} 筆\n\n"
+            f"無變化：{unchanged} 筆\n\n" + att
             + block("新增的計畫（請確認是否要加進網站）", new) + "\n"
             + block("內容有變動的計畫（請確認金額、截止日）", changed) + "\n"
             + block("這次沒找到的計畫（可能已下架）", removed) + "\n"
-            + block("抓取問題", failures) + "\n"
+            + block("抓取問題", failures + [f"附件讀不到：{x}" for x in ATT_STATS.get("failed", [])]) + "\n"
             + "> 截止日與金額是程式從文字中找出的提示，上網站前請以官方頁面為準。\n")
     path.write_text(text, encoding="utf-8")
     return path
